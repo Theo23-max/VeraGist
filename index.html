@@ -69,9 +69,22 @@ main{padding:20px max(5vw,16px) 56px}
 .src{font-size:13px;color:var(--mut)}
 .src a{color:var(--link);font-weight:600}
 .empty{padding:40px 0;color:var(--mut)}
+details.story{display:block}
+details.story summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 16px;align-items:start}
+details.story summary::-webkit-details-marker{display:none}
+details.story summary:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:8px}
+.tap{display:inline-flex;align-items:center;gap:6px;font:700 13px "Plus Jakarta Sans",sans-serif;color:var(--red);margin-top:2px}
+.tap::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+details[open] .tap::after{transform:rotate(-135deg) translateY(-1px)}
+.panel{margin:12px 0 4px 80px;padding:16px 18px;border-left:3px solid var(--red);background:light-dark(#f4f6fa,#111a2d);border-radius:0 12px 12px 0}
+.panel h4{margin:0 0 8px;font:700 13px "Plus Jakarta Sans",sans-serif;color:var(--mut)}
+.panel ul{margin:0 0 10px;padding-left:20px}.panel li{margin-bottom:6px}
+.why{margin:0 0 12px}
+.read{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;font:700 14px "Plus Jakarta Sans",sans-serif;padding:11px 16px;border-radius:10px;margin-bottom:10px;min-height:44px}
+@media (prefers-reduced-motion:reduce){.tap::after{transition:none}}
 footer{border-top:1px solid var(--line);padding:22px max(5vw,16px) 40px;font-size:13px;color:var(--mut)}
 footer p{max-width:860px;margin:0 auto 8px}
-@media(max-width:600px){.date{text-align:left}.right{align-items:flex-start}.story{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}.pic{width:52px;height:52px}.pic svg{width:28px;height:28px}}
+@media(max-width:600px){.date{text-align:left}.right{align-items:flex-start}.story{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}.pic{width:52px;height:52px}details.story summary{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}.panel{margin-left:0}.pic svg{width:28px;height:28px}}
 </style>
 </head>
 <body>
@@ -149,8 +162,17 @@ function renderList(cur){
   $('list').innerHTML = Object.keys(days).sort().reverse().map(d =>
     '<section class="day"><div class="dayhead"><h2>'+esc(fmtDate(d))+'</h2>'+(d===lagosISO()?'<span class="today">Today</span>':'')+'</div>'+
     days[d].map((p,i) => { const u = safeUrl(p.url);
-      return '<article class="story"><div class="pic">'+(ICONS[p.tab]||ICONS._)+'<i>'+(i+1)+'</i></div><div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p><div class="src">Source: '+
-        (u ? '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(p.src)+'</a>' : esc(p.src))+'</div></div></article>'; }).join('')+
+      const pts = Array.isArray(p.points) ? p.points : [];
+      const more = pts.length || p.why;
+      const src = 'Source: ' + (u ? '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(p.src)+'</a>' : esc(p.src));
+      const head = '<div class="pic">'+(ICONS[p.tab]||ICONS._)+'<i>'+(i+1)+'</i></div><div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p>';
+      if(!more) return '<article class="story">'+head+'<div class="src">'+src+'</div></div></article>';
+      return '<details class="story"><summary>'+head+'<span class="tap">Key points</span></div></summary><div class="panel">'+
+        '<h4>Key points</h4><ul>'+pts.map(x => '<li>'+esc(x)+'</li>').join('')+'</ul>'+
+        (p.why ? '<p class="why"><b>Why it matters:</b> '+esc(p.why)+'</p>' : '')+
+        (u ? '<a class="read" href="'+esc(u)+'" target="_blank" rel="noopener">Read the full story on '+esc(p.src)+'</a>' : '')+
+        '<div class="src">'+src+'</div></div></details>';
+}).join('')+
     '</section>').join('');
 }
 
