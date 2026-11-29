@@ -9,55 +9,59 @@
 <meta property="og:description" content="Daily sourced news from Nigeria and the world. Every story links to its source.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f4b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='white' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--ink:light-dark(#0f1a2e,#e8edf6);--mut:light-dark(#4d5a70,#9aa7bd);--line:light-dark(#dfe4ec,#24304a);--navy:#0b1f4b;--navy2:#132b63;--red:#c8102e;--link:light-dark(#0b1f4b,#9ec1ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .wrap{max-width:860px;margin:0 auto}
 .mast{background:var(--navy);color:#fff;padding:clamp(22px,4vw,40px) max(5vw,16px) 0}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 16px}
-.brand h1{font:700 clamp(36px,7vw,56px)/1 "Source Serif 4",Georgia,serif;margin:0;letter-spacing:-.5px}
-.brand h1 span{color:#ff9aa8}
+.brand h1{font:800 clamp(40px,8vw,62px)/1 Fraunces,Georgia,serif;margin:0;letter-spacing:-1px}
+.brand h1 span{color:#ff9aa8;font-style:italic;font-weight:600}
+.right{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.theme{display:inline-flex;align-items:center;gap:8px;font:600 14px "Plus Jakarta Sans",sans-serif;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.theme svg{width:18px;height:18px}
 .brand p{margin:8px 0 0;color:#c9d3e6;font-size:15px}
 .date{font-size:14px;color:#c9d3e6;text-align:right}
 .date b{color:#fff;font-weight:600;display:block}
 .count{margin-top:16px;padding:12px 0;border-top:1px solid rgba(255,255,255,.22);display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:#c9d3e6}
-.count strong{font:700 30px/1 "Source Serif 4",serif;color:#fff}
+.count strong{font:800 32px/1 Fraunces,serif;color:#fff}
 .count a{color:#fff}
 .sections{display:flex;gap:8px;padding:14px 0 0}
-.sections button{flex:1 1 0;max-width:200px;font:600 16px Inter,sans-serif;min-height:46px;border-radius:10px 10px 0 0;border:0;background:var(--navy2);color:#c9d3e6;cursor:pointer}
+.sections button{flex:1 1 0;max-width:200px;font:700 16px "Plus Jakarta Sans",sans-serif;min-height:46px;border-radius:10px 10px 0 0;border:0;background:var(--navy2);color:#c9d3e6;cursor:pointer}
 .sections button[aria-selected=true]{background:var(--bg);color:var(--ink)}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 .tabs{max-width:860px;margin:0 auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;background:none;border:0;color:var(--mut);font:500 15px Inter,sans-serif;padding:13px 12px;min-height:48px;cursor:pointer;border-bottom:3px solid transparent}
+.tabs button{flex:none;background:none;border:0;color:var(--mut);font:500 15px "Plus Jakarta Sans",sans-serif;padding:13px 12px;min-height:48px;cursor:pointer;border-bottom:3px solid transparent}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red);font-weight:600}
 button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 main{padding:20px max(5vw,16px) 56px}
-.tools input{width:100%;font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.tools input{width:100%;font:16px "Plus Jakarta Sans",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
 .day{margin-top:26px}
 .dayhead{border-bottom:2px solid var(--ink);padding-bottom:8px;display:flex;align-items:baseline;gap:10px}
-.dayhead h2{font:700 22px/1.2 "Source Serif 4",serif;margin:0}
-.today{color:var(--red);font:600 13px Inter,sans-serif}
+.dayhead h2{font:800 23px/1.2 Fraunces,serif;margin:0}
+.today{color:var(--red);font:700 13px "Plus Jakarta Sans",sans-serif}
 .story{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px 10px}
-.num{font:700 20px/1.3 "Source Serif 4",serif;color:var(--mut)}
-.story h3{font:700 19px/1.3 "Source Serif 4",serif;margin:0 0 4px}
+.num{font:800 21px/1.3 Fraunces,serif;color:var(--mut)}
+.story h3{font:700 20px/1.3 Fraunces,serif;margin:0 0 4px}
 .story p{margin:0 0 6px}
 .src{font-size:13px;color:var(--mut)}
 .src a{color:var(--link);font-weight:600}
 .empty{padding:40px 0;color:var(--mut)}
 footer{border-top:1px solid var(--line);padding:22px max(5vw,16px) 40px;font-size:13px;color:var(--mut)}
 footer p{max-width:860px;margin:0 auto 8px}
-@media(max-width:600px){.date{text-align:left}.story{grid-template-columns:1.5em minmax(0,1fr)}}
+@media(max-width:600px){.date{text-align:left}.right{align-items:flex-start}.story{grid-template-columns:1.5em minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header class="mast"><div class="wrap">
   <div class="top">
     <div class="brand"><h1>Vera<span>Gist</span></h1><p>The true gist. Nigeria and the world, every morning. Every story sourced.</p></div>
-    <div class="date" id="today"></div>
+    <div class="right"><button class="theme" id="theme" type="button" aria-label="Switch colour theme"></button><div class="date" id="today"></div></div>
   </div>
   <div class="count"><strong id="days">--</strong><span>days to Nigeria's Presidential and National Assembly elections, 16 January 2027 (INEC timetable; confirm on <a href="https://inecnigeria.org" target="_blank" rel="noopener">inecnigeria.org</a>)</span></div>
   <div class="sections" id="sections" role="tablist" aria-label="Regions"></div>
@@ -74,6 +78,14 @@ footer p{max-width:860px;margin:0 auto 8px}
 <script>
 {
 let data = null;
+const root = document.documentElement;
+const sun = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
+const moon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+function paintTheme(){ const d = isDark(); document.getElementById('theme').innerHTML = (d ? sun : moon) + '<span>' + (d ? 'Light mode' : 'Dark mode') + '</span>'; }
+try { const saved = localStorage.getItem('vg-theme'); if(saved) root.dataset.theme = saved; } catch(e) {}
+paintTheme();
+document.getElementById('theme').addEventListener('click', () => { const next = isDark() ? 'light' : 'dark'; root.dataset.theme = next; try { localStorage.setItem('vg-theme', next); } catch(e) {} paintTheme(); });
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//i.test(String(u||'')) ? u : '';
