@@ -6,8 +6,21 @@
 <title>VeraGist | The true gist</title>
 <meta name="description" content="The true gist. Daily sourced news from Nigeria and the world: elections, economy, education, oil and gas, power, jobs, world news, markets, energy and tech.">
 <meta property="og:title" content="VeraGist | The true gist">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theo23-max.github.io/VeraGist/">
+<meta property="og:site_name" content="VeraGist">
+<meta property="og:image" content="https://theo23-max.github.io/VeraGist/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VeraGist: the true gist. Nigeria and the world, every morning.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VeraGist | The true gist">
+<meta name="twitter:description" content="Daily sourced news from Nigeria and the world.">
+<meta name="twitter:image" content="https://theo23-max.github.io/VeraGist/og-image.jpg">
+<meta name="theme-color" content="#0b1f4b">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:description" content="Daily sourced news from Nigeria and the world. Every story links to its source.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f4b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='white' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -20,6 +33,7 @@ a{color:inherit}
 .mast{background:var(--navy);color:#fff;padding:clamp(22px,4vw,40px) max(5vw,16px) 0}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 16px}
 .brand h1{font:800 clamp(40px,8vw,62px)/1 Fraunces,Georgia,serif;margin:0;letter-spacing:-1px}
+.lockup{display:flex;align-items:center;gap:14px}.lockup img{width:clamp(44px,8vw,60px);height:auto;border-radius:14px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
 .brand h1 span{color:#ff9aa8;font-style:italic;font-weight:600}
 .right{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
 .theme{display:inline-flex;align-items:center;gap:8px;font:600 14px "Plus Jakarta Sans",sans-serif;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
@@ -45,7 +59,10 @@ main{padding:20px max(5vw,16px) 56px}
 .dayhead{border-bottom:2px solid var(--ink);padding-bottom:8px;display:flex;align-items:baseline;gap:10px}
 .dayhead h2{font:800 23px/1.2 Fraunces,serif;margin:0}
 .today{color:var(--red);font:700 13px "Plus Jakarta Sans",sans-serif}
-.story{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px 10px}
+.story{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 16px;align-items:start}
+.pic{width:64px;height:64px;border-radius:14px;background:linear-gradient(145deg,#132b63,#0b1f4b);display:grid;place-items:center;position:relative}
+.pic svg{width:34px;height:34px;color:#fff}
+.pic i{position:absolute;right:-6px;top:-6px;min-width:22px;height:22px;border-radius:11px;background:var(--red);color:#fff;font:700 12px/22px "Plus Jakarta Sans",sans-serif;text-align:center;font-style:normal;padding:0 5px}
 .num{font:800 21px/1.3 Fraunces,serif;color:var(--mut)}
 .story h3{font:700 20px/1.3 Fraunces,serif;margin:0 0 4px}
 .story p{margin:0 0 6px}
@@ -54,13 +71,13 @@ main{padding:20px max(5vw,16px) 56px}
 .empty{padding:40px 0;color:var(--mut)}
 footer{border-top:1px solid var(--line);padding:22px max(5vw,16px) 40px;font-size:13px;color:var(--mut)}
 footer p{max-width:860px;margin:0 auto 8px}
-@media(max-width:600px){.date{text-align:left}.right{align-items:flex-start}.story{grid-template-columns:1.5em minmax(0,1fr)}}
+@media(max-width:600px){.date{text-align:left}.right{align-items:flex-start}.story{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}.pic{width:52px;height:52px}.pic svg{width:28px;height:28px}}
 </style>
 </head>
 <body>
 <header class="mast"><div class="wrap">
   <div class="top">
-    <div class="brand"><h1>Vera<span>Gist</span></h1><p>The true gist. Nigeria and the world, every morning. Every story sourced.</p></div>
+    <div class="brand"><div class="lockup"><img src="logo.svg" alt="" width="56" height="56"><h1>Vera<span>Gist</span></h1></div><p>The true gist. Nigeria and the world, every morning. Every story sourced.</p></div>
     <div class="right"><button class="theme" id="theme" type="button" aria-label="Switch colour theme"></button><div class="date" id="today"></div></div>
   </div>
   <div class="count"><strong id="days">--</strong><span>days to Nigeria's Presidential and National Assembly elections, 16 January 2027 (INEC timetable; confirm on <a href="https://inecnigeria.org" target="_blank" rel="noopener">inecnigeria.org</a>)</span></div>
@@ -96,6 +113,20 @@ $('today').innerHTML = '<b>' + esc(new Date().toLocaleDateString('en-GB',{weekda
 const ms = new Date('2027-01-16T08:00:00+01:00') - new Date();
 $('days').textContent = ms > 0 ? Math.ceil(ms / 86400000) : '0';
 
+const S = (d) => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
+const ICONS = {
+  elections: S('<rect x="4" y="11" width="16" height="9" rx="1.5"/><path d="M8 11V5.5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1V11"/><path d="M10 8l1.5 1.5L14.5 6.5"/><path d="M8 15h8"/>'),
+  economy: S('<path d="M4 19h16"/><path d="M6 16V11M10 16V8M14 16v-5M18 16V6"/><path d="M5 8l4-3 4 3 6-4"/>'),
+  education: S('<path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5V16c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-4.5"/><path d="M21.5 9.5V15"/>'),
+  oilgas: S('<path d="M12 3c3 4 5.5 7 5.5 10.2A5.5 5.5 0 0 1 12 19a5.5 5.5 0 0 1-5.5-5.8C6.5 10 9 7 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>'),
+  power: S('<path d="M13 2.5L5.5 13.5h5.5L10 21.5l8-11.5h-5.5z"/>'),
+  jobs: S('<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3.5 12.5h17"/><path d="M11 12.5h2v2h-2z"/>'),
+  world: S('<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.6 3.6 5.4 3.6 8.5s-1.2 5.9-3.6 8.5c-2.4-2.6-3.6-5.4-3.6-8.5S9.6 6.1 12 3.5z"/>'),
+  markets: S('<path d="M7 4v16M12 7v12M17 3v14"/><rect x="5.5" y="8" width="3" height="7" rx=".6"/><rect x="10.5" y="10" width="3" height="5" rx=".6"/><rect x="15.5" y="6" width="3" height="6" rx=".6"/>'),
+  energy: S('<path d="M4 20h16"/><path d="M6.5 20V11l5.5-3 5.5 3v9"/><path d="M12 8V4M10 5h4"/><path d="M9.5 15h5M9.5 17.5h5"/>'),
+  tech: S('<rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9.5 3.5v3M14.5 3.5v3M9.5 17.5v3M14.5 17.5v3M3.5 9.5h3M3.5 14.5h3M17.5 9.5h3M17.5 14.5h3"/>'),
+  _: S('<path d="M5 5h14v14H5z"/><path d="M8 9h8M8 12h8M8 15h5"/>')
+};
 function allTabs(){ return data.sections.flatMap(s => s.tabs.map(t => ({...t, section:s.id}))); }
 function currentTab(){ const h = location.hash.slice(1); const all = allTabs(); return (all.find(t => t.id === h) || all[0]); }
 
@@ -118,7 +149,7 @@ function renderList(cur){
   $('list').innerHTML = Object.keys(days).sort().reverse().map(d =>
     '<section class="day"><div class="dayhead"><h2>'+esc(fmtDate(d))+'</h2>'+(d===lagosISO()?'<span class="today">Today</span>':'')+'</div>'+
     days[d].map((p,i) => { const u = safeUrl(p.url);
-      return '<article class="story"><span class="num">'+(i+1)+'</span><div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p><div class="src">Source: '+
+      return '<article class="story"><div class="pic">'+(ICONS[p.tab]||ICONS._)+'<i>'+(i+1)+'</i></div><div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p><div class="src">Source: '+
         (u ? '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(p.src)+'</a>' : esc(p.src))+'</div></div></article>'; }).join('')+
     '</section>').join('');
 }

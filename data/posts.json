@@ -1,61 +1,682 @@
 {
 "sections": [
-  {"id":"nigeria","name":"Nigeria","tabs":[
-    {"id":"elections","name":"Elections 2027"},
-    {"id":"economy","name":"Economy & Investment"},
-    {"id":"education","name":"Education"},
-    {"id":"oilgas","name":"Oil & Gas"},
-    {"id":"power","name":"Power & Electricity"},
-    {"id":"jobs","name":"Jobs & Opportunities"}]},
-  {"id":"global","name":"Global","tabs":[
-    {"id":"world","name":"World News"},
-    {"id":"markets","name":"Global Markets"},
-    {"id":"energy","name":"Energy & Engineering"},
-    {"id":"tech","name":"Tech & AI"}]}
+{
+"id": "nigeria",
+"name": "Nigeria",
+"tabs": [
+{
+"id": "elections",
+"name": "Elections 2027"
+},
+{
+"id": "economy",
+"name": "Economy & Investment"
+},
+{
+"id": "education",
+"name": "Education"
+},
+{
+"id": "oilgas",
+"name": "Oil & Gas"
+},
+{
+"id": "power",
+"name": "Power & Electricity"
+},
+{
+"id": "jobs",
+"name": "Jobs & Opportunities"
+}
+]
+},
+{
+"id": "global",
+"name": "Global",
+"tabs": [
+{
+"id": "world",
+"name": "World News"
+},
+{
+"id": "markets",
+"name": "Global Markets"
+},
+{
+"id": "energy",
+"name": "Energy & Engineering"
+},
+{
+"id": "tech",
+"name": "Tech & AI"
+}
+]
+}
 ],
 "posts": [
-{"tab":"elections","date":"2026-11-29","title":"Tinubu takes APC campaign to Enugu, pledges rail and gas projects","summary":"At Saturday's APC presidential rally in Enugu, President Tinubu promised railway and gas infrastructure, urged South-East voters to collect their PVCs and said opposition parties have no plans for the country. Imo Governor Hope Uzodimma declared the South-East governors' support for his re-election.","src":"Premium Times","url":"https://premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html"},
-{"tab":"elections","date":"2026-11-29","title":"Observers flag gaps in INEC's mock election","summary":"Independent observers reported discrepancies in INEC's polling-unit records, delays in deploying personnel and difficulty uploading simulated results during Saturday's mock election. Premium Times puts the polling-unit discrepancy at 453 units.","src":"Premium Times","url":"https://premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html"},
-{"tab":"elections","date":"2026-11-29","title":"Makinde campaign rules out withdrawal ahead of opposition summit","summary":"The Makinde-Daura Presidential Campaign Organisation (APM) dismissed reports that Governor Seyi Makinde is negotiating to step down for another candidate, saying he remains in the race on his RESET Nigeria agenda. An opposition summit is expected on Monday.","src":"Vanguard","url":"https://www.vanguardngr.com/2026/11/2027-makinde-wont-step-down-from-presidential-race-campaign/"},
-{"tab":"elections","date":"2026-11-29","title":"Defections and funding strain Obi's NDC campaign, Sunday PUNCH reports","summary":"Sunday PUNCH reports that a wave of defections by prominent members and complaints about campaign funding are testing the party structure behind Peter Obi's NDC presidential bid.","src":"KioskNews (summarising Sunday PUNCH)","url":"https://kiosknews.app/article/da26d8a5036b7d0f"},
-{"tab":"elections","date":"2026-11-29","title":"Delta police arrest four over violence at NDC campaign","summary":"Police in Delta State announced four arrests over violence at a Nigeria Democratic Congress campaign event and declared 14 others wanted.","src":"Premium Times","url":"https://premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html"},
-{"tab":"elections","date":"2026-11-29","title":"SDP's Adebayo campaigns in Nasarawa","summary":"SDP presidential candidate Adewole Adebayo took his campaign to Nasarawa State, repeating his pledges of 40 million jobs and N200 petrol alongside plans on insecurity and poverty.","src":"TheGeniusMedia","url":"https://www.thegeniusmedia.com.ng/2026/11/29/2027-adebayo-takes-presidential-campaign-to-nasarawa-reiterates-40m-jobs-n200-petrol-agenda/"},
-{"tab":"elections","date":"2026-11-29","title":"Emeka Ike moves from NDC to ADC, joins Atiku campaign","summary":"Actor Emeka Ike left the NDC after losing its House of Representatives primary and has been named Deputy State Coordinator (FCT) of Atiku Abubakar's ADC presidential campaign council.","src":"FellowPress","url":"https://www.fellowpress.com/emeka-ike-dumps-ndc-for-adc-backs-atikus-2027-presidential-bid/"},
-{"tab":"elections","date":"2026-11-29","title":"Shettima says no region can win the presidency alone","summary":"Vice President Kashim Shettima said neither Atiku Abubakar nor Peter Obi can win without broad alliances across the country, and accused both of divisive campaign strategies.","src":"The Sun","url":"https://thesun.ng/shettima-dismisses-atiku-obis-chances-in-2027"},
-{"tab":"economy","date":"2026-11-29","title":"Naira ends the week stronger at about N1,376/$","summary":"The naira closed Friday at N1,376/$ at the official market, a two-session gain of about N21 after the CBN stepped up dollar sales. Earlier in November it had slipped past N1,400/$, its weakest level in eight months.","src":"PM News","url":"https://pmnewsnigeria.com/2026/11/28/naira-rebounds-to-n1376-as-cbn-steps-up-dollar-interventions/"},
-{"tab":"economy","date":"2026-11-29","title":"CBN lets banks sell up to $1m cash to BDCs","summary":"From 25 November the CBN authorised banks to sell up to $1 million in cash to Bureau De Change operators. The naira recorded its biggest daily gain in over three months the next day, closing at N1,378/$.","src":"Nairametrics","url":"https://nairametrics.com/2026/11/27/naira-records-biggest-daily-gain-in-three-months-to-n1378-after-cbns-intervention/"},
-{"tab":"economy","date":"2026-11-29","title":"Parallel market still well above official rate","summary":"Street dealers were selling the dollar at about N1,460 on Sunday, against N1,367.45 at the official NFEM window.","src":"WithinNigeria","url":"https://www.withinnigeria.com/2026/11/29/dollar-to-naira-today-november-29-2026-nfem-cbn-and-black-market-rates-as-naira-ends-week-stronger/"},
-{"tab":"economy","date":"2026-11-29","title":"Dangote refinery shares start trading on NGX on Tuesday","summary":"After the SEC approved the allotment of its oversubscribed IPO, Dangote Petroleum Refinery says its shares begin trading on the Nigerian Exchange on 1 December 2026. Proceeds are earmarked for an expansion toward about 1.4 million bpd.","src":"The Energy Year","url":"https://theenergyyear.com/news/dangote-refinery-shares-to-start-trading-on-december-1/"},
-{"tab":"economy","date":"2026-11-29","title":"Cardoso: borrowing costs still high despite rate cut","summary":"CBN Governor Olayemi Cardoso said borrowing costs remain high despite September's interest rate reduction, putting Nigeria's real interest rate spread at about nine percentage points, among the highest in the world.","src":"PM News","url":"https://pmnewsnigeria.com/2026/11/26/cbn-moves-to-rescue-naira-after-dollar-exchange-rate-crosses-n1400/"},
-{"tab":"education","date":"2026-11-29","title":"Private universities' admission deadline is 30 November","summary":"JAMB gave private universities until 30 November 2026 to complete their admissions. Candidates must accept offers within four weeks or risk losing them.","src":"Legit.ng","url":"https://www.legit.ng/nigeria/1709552-breaking-jamb-announces-deadline-university-admissions/"},
-{"tab":"education","date":"2026-11-29","title":"Universities have filled under half of 2026 admission quota","summary":"JAMB says universities have made 650,492 admissions out of 1,352,297 approved places for the 2026 session, leaving 701,805 spaces unused.","src":"Edugist","url":"https://edugist.org/jamb-nigerian-universities-leave-over-700000-admission-slots-unfilled-in-2026/"},
-{"tab":"education","date":"2026-11-29","title":"LAUTECH lecturers remain on indefinite strike","summary":"ASUU's LAUTECH branch declared a total, indefinite strike in late October over non-implementation of the 2025 FG-ASUU agreement, including arrears from January 2026.","src":"SaharaReporters","url":"https://saharareporters.com/2026/10/29/asuu-says-lautech-among-two-south-west-universities-yet-implement-2025-agreement"},
-{"tab":"education","date":"2026-11-29","title":"ASUU still warns of a nationwide strike","summary":"Since its September NEC meeting, ASUU has said it could reactivate its suspended nationwide strike without further notice if outstanding salary and agreement issues are not resolved.","src":"Leadership","url":"https://leadership.ng/asuus-fresh-strike-threat-what-has-gone-wrong-since-the-2025-agreement/"},
-{"tab":"oilgas","date":"2026-11-29","title":"Dangote cuts diesel gate price by 7.3%","summary":"Dangote Refinery cut its diesel loading price by N125 per litre on 26 November. Pump prices will only fall if marketers pass the cut on.","src":"The Rio Times","url":"https://www.riotimesonline.com/dangote-refinery-cuts-diesel-price-november-2026/"},
-{"tab":"oilgas","date":"2026-11-29","title":"Dangote crude intake hits record 735,000 b/d","summary":"The refinery's crude receipts reached a record 735,000 b/d in October. NUPRC data show domestic refineries received 53.7 million barrels in Q2 2026, with Dangote taking about 98% of it.","src":"Discovery Alert","url":"https://discoveryalert.com/analysis/dangote-refinery-nigerian-crude-flows-november-2026/"},
-{"tab":"oilgas","date":"2026-11-29","title":"Dangote IPO clears final SEC approval","summary":"The SEC approved the share allotment plan for the refinery's heavily oversubscribed IPO on 23 November, clearing the way for its stock market debut.","src":"AllAfrica","url":"https://allafrica.com/stories/202611260207.html"},
-{"tab":"power","date":"2026-11-29","title":"Grid output slipped to about 3,180MW last week","summary":"NISO data showed generation on the national grid fell from 3,743MW around midnight on 18 November to 3,179MW by 6am, with the 11 DisCos allocated a combined 2,885MW.","src":"TechEconomy","url":"https://techeconomy.ng/power-generation-drops-to-3180mw"},
-{"tab":"power","date":"2026-11-29","title":"TCN says political will and viable tariffs needed to fix power","summary":"TCN chief Sule Abdulaziz said installed generation capacity is 13,625MW, but the most ever delivered to the grid was 5,801.84MW, and called for stronger laws and cost-reflective tariffs.","src":"Arise News","url":"https://www.arise.tv/tcn-pushes-cost-reflective-tariffs-says-political-will-key-to-fixing-power-sector/"},
-{"tab":"power","date":"2026-11-29","title":"NERC opens Tranche C of the Meter Acquisition Fund","summary":"NERC announced the operationalisation of Tranche C of its Meter Acquisition Fund, effective 2 November 2026.","src":"Daily Trust","url":"https://dailytrust.com/?p=1975010"},
-{"tab":"jobs","date":"2026-11-29","title":"Last day tomorrow: NNPC/SNEPCo university scholarship","summary":"Applications for the 2026 NNPC/SNEPCo National University Scholarship close on 30 November. It is for 200-level students in public universities with at least a 3.5 CGPA. Applying is free; ignore anyone asking for payment.","src":"Nigeria Startup Act News","url":"https://www.nigeriastartupact.ng/?p=33550"},
-{"tab":"jobs","date":"2026-11-29","title":"NNPC/TotalEnergies scholarship to study in France","summary":"Registration opened on 3 November and closes on 31 January 2027, according to the official TotalEnergies scholarship portal.","src":"Nigeria Startup Act News","url":"https://www.nigeriastartupact.ng/?p=34141"},
-{"tab":"jobs","date":"2026-11-29","title":"Commonwealth Shared Scholarships 2027/28 now open","summary":"Nigerian candidates can apply for the 2027/28 Commonwealth Shared Scholarships for master's study in the UK. Check eligibility and each university's course deadline carefully.","src":"CrispNG","url":"https://crispng.com/commonwealth-shared-scholarships-2027-28-nigeria/"},
-{"tab":"jobs","date":"2026-11-29","title":"Drawbridge Grant for small businesses closes 30 November","summary":"ProMoat Capital's Drawbridge Grant for small and young businesses closes on 30 November, with winners to be announced and paid by the end of January 2027.","src":"MSME Africa","url":"https://msmeafricaonline.com/?p=76807"},
-{"tab":"jobs","date":"2026-11-29","title":"Bet9ja Foundation undergraduate scholarship open till 20 December","summary":"The scholarship offers full tuition support to third and fourth-year students in public universities with a CGPA of at least 4.0. There is no application fee.","src":"Nigeria Startup Act News","url":"https://www.nigeriastartupact.ng/?p=33753"},
-{"tab":"world","date":"2026-11-29","title":"UN climate talks collapse over fossil fuel wording","summary":"The UN climate talks ended without agreement after several countries and the EU refused a final text that did not mention fossil fuels.","src":"NPR","url":"https://www.npr.org/sections/news/"},
-{"tab":"world","date":"2026-11-29","title":"Taiwan votes to end its nuclear-free policy","summary":"Taiwan's voters decided to scrap the policy that phased out nuclear power plants, reopening the door to nuclear energy. China responded to the island's local elections with a fresh call for reunification.","src":"US News (AP and Reuters)","url":"https://www.usnews.com/news/world"},
-{"tab":"world","date":"2026-11-29","title":"Brazil police arrest former Banco Master CEO","summary":"Brazilian police arrested the former chief executive of Banco Master, according to sources cited by Reuters.","src":"US News (Reuters)","url":"https://www.usnews.com/news/world"},
-{"tab":"world","date":"2026-11-29","title":"Amazon workers stage global protests from Black Friday","summary":"Amazon workers in about 20 countries joined protests from Black Friday through Monday over working conditions.","src":"Euronews","url":"https://www.euronews.com/2026/11/28"},
-{"tab":"markets","date":"2026-11-29","title":"Gold rebounds but remains far below January high","summary":"Gold rose 1.94% to $3,637 an ounce on Friday after touching a 12-month low the previous week, but it is still about a third below its January peak. Silver slipped 0.5% to $41.35.","src":"The Rio Times","url":"https://www.riotimesonline.com/gold-silver-precious-metals-friday-november-27-2026/"},
-{"tab":"markets","date":"2026-11-29","title":"Wall Street mixed in shortened post-Thanksgiving session","summary":"The Dow closed up 0.33% at 50,182.95 while the S&P 500 fell 0.25% and the Nasdaq lost 0.62% after a volatile day for tech stocks.","src":"Eurasia Business News","url":"https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/"},
-{"tab":"markets","date":"2026-11-29","title":"Brent heads for steep monthly fall","summary":"Brent settled at $95.44 a barrel on Friday, its first weekly gain in November, but is on track for a monthly decline of nearly 16%.","src":"The National","url":"https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"},
-{"tab":"energy","date":"2026-11-29","title":"OPEC+ meets today to set 2027 output","summary":"OPEC+ ministers meet on Sunday 29 November to decide the 2027 production framework. Sources expect output targets to be held steady at least through March 2027.","src":"Nation Thailand","url":"https://www.nationthailand.com/news/world/40073981"},
-{"tab":"energy","date":"2026-11-29","title":"Attacks in the Gulf keep oil supply risk in focus","summary":"Attacks on Saudi energy facilities and ships in the Strait of Hormuz this week lifted Brent to its first weekly gain of the month, even as prices head for a sharp monthly fall.","src":"The National","url":"https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"},
-{"tab":"energy","date":"2026-11-29","title":"Petronas and Staatsolie take FID on Suriname FLNG project","summary":"The partners approved the $1.6 billion Sloanea gas field development in offshore Block 52, which includes a floating LNG facility.","src":"LNG Prime","url":"https://lngprime.com/americas/petronas-takes-fid-on-suriname-flng-project/200638/"},
-{"tab":"energy","date":"2026-11-29","title":"Argentina LNG nears FID after tax-regime approval","summary":"The $29 billion first phase of the YPF, Eni and XRG project won approval under Argentina's RIGI investment regime on 20 November, with FID targeted for 30 November. The plan uses two 6 mtpa floating LNG units offshore Rio Negro.","src":"Construction Review Online","url":"https://constructionreviewonline.com/argentina-lng-rigi-approval-29b-project-nears-fid/"},
-{"tab":"energy","date":"2026-11-29","title":"Novatek to supply LNG to Turkey as EU ban nears","summary":"Russia's Novatek will start LNG supplies to Turkey in January 2027, when the EU ban on Russian LNG imports comes into force.","src":"Energy Intelligence","url":"https://energyintel.com/000001a2-1df7-d9cc-a1ff-7ff738110000"},
-{"tab":"tech","date":"2026-11-29","title":"SpaceX cleared to launch up to a million AI computing satellites","summary":"SpaceX received conditional approval to deploy up to one million satellites designed as orbiting AI data centres, an attempt to tackle AI's growing energy demand.","src":"The Neuron","url":"https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"},
-{"tab":"tech","date":"2026-11-29","title":"Canada expands its AI compute fund to C$1 billion","summary":"Canada has topped up its public AI compute fund, bringing it to about C$1 billion to give local researchers and companies more computing power.","src":"The Neuron","url":"https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"},
-{"tab":"tech","date":"2026-11-29","title":"OpenAI fixes billing error on its newest model","summary":"OpenAI corrected a GPT-6.2 billing mistake that made some users hit their usage limits about 40% faster than intended.","src":"Sam on AI","url":"https://samonai.substack.com/p/ai-brief-november-27-2026"}
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "Tinubu takes APC campaign to Enugu, pledges rail and gas projects",
+"summary": "At Saturday's APC presidential rally in Enugu, President Tinubu promised railway and gas infrastructure, urged South-East voters to collect their PVCs and said opposition parties have no plans for the country. Imo Governor Hope Uzodimma declared the South-East governors' support for his re-election.",
+"src": "Premium Times",
+"url": "https://premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html"
+},
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "Observers flag gaps in INEC's mock election",
+"summary": "Independent observers reported discrepancies in INEC's polling-unit records, delays in deploying personnel and difficulty uploading simulated results during Saturday's mock election. Premium Times puts the polling-unit discrepancy at 453 units.",
+"src": "Premium Times",
+"url": "https://premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html"
+},
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "Makinde campaign rules out withdrawal ahead of opposition summit",
+"summary": "The Makinde-Daura Presidential Campaign Organisation (APM) dismissed reports that Governor Seyi Makinde is negotiating to step down for another candidate, saying he remains in the race on his RESET Nigeria agenda. An opposition summit is expected on Monday.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/11/2027-makinde-wont-step-down-from-presidential-race-campaign/"
+},
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "Defections and funding strain Obi's NDC campaign, Sunday PUNCH reports",
+"summary": "Sunday PUNCH reports that a wave of defections by prominent members and complaints about campaign funding are testing the party structure behind Peter Obi's NDC presidential bid.",
+"src": "KioskNews (summarising Sunday PUNCH)",
+"url": "https://kiosknews.app/article/da26d8a5036b7d0f"
+},
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "Delta police arrest four over violence at NDC campaign",
+"summary": "Police in Delta State announced four arrests over violence at a Nigeria Democratic Congress campaign event and declared 14 others wanted.",
+"src": "Premium Times",
+"url": "https://premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html"
+},
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "SDP's Adebayo campaigns in Nasarawa",
+"summary": "SDP presidential candidate Adewole Adebayo took his campaign to Nasarawa State, repeating his pledges of 40 million jobs and N200 petrol alongside plans on insecurity and poverty.",
+"src": "TheGeniusMedia",
+"url": "https://www.thegeniusmedia.com.ng/2026/11/29/2027-adebayo-takes-presidential-campaign-to-nasarawa-reiterates-40m-jobs-n200-petrol-agenda/"
+},
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "Emeka Ike moves from NDC to ADC, joins Atiku campaign",
+"summary": "Actor Emeka Ike left the NDC after losing its House of Representatives primary and has been named Deputy State Coordinator (FCT) of Atiku Abubakar's ADC presidential campaign council.",
+"src": "FellowPress",
+"url": "https://www.fellowpress.com/emeka-ike-dumps-ndc-for-adc-backs-atikus-2027-presidential-bid/"
+},
+{
+"tab": "elections",
+"date": "2026-11-29",
+"title": "Shettima says no region can win the presidency alone",
+"summary": "Vice President Kashim Shettima said neither Atiku Abubakar nor Peter Obi can win without broad alliances across the country, and accused both of divisive campaign strategies.",
+"src": "The Sun",
+"url": "https://thesun.ng/shettima-dismisses-atiku-obis-chances-in-2027"
+},
+{
+"tab": "economy",
+"date": "2026-11-29",
+"title": "Naira ends the week stronger at about N1,376/$",
+"summary": "The naira closed Friday at N1,376/$ at the official market, a two-session gain of about N21 after the CBN stepped up dollar sales. Earlier in November it had slipped past N1,400/$, its weakest level in eight months.",
+"src": "PM News",
+"url": "https://pmnewsnigeria.com/2026/11/28/naira-rebounds-to-n1376-as-cbn-steps-up-dollar-interventions/"
+},
+{
+"tab": "economy",
+"date": "2026-11-29",
+"title": "CBN lets banks sell up to $1m cash to BDCs",
+"summary": "From 25 November the CBN authorised banks to sell up to $1 million in cash to Bureau De Change operators. The naira recorded its biggest daily gain in over three months the next day, closing at N1,378/$.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/27/naira-records-biggest-daily-gain-in-three-months-to-n1378-after-cbns-intervention/"
+},
+{
+"tab": "economy",
+"date": "2026-11-29",
+"title": "Parallel market still well above official rate",
+"summary": "Street dealers were selling the dollar at about N1,460 on Sunday, against N1,367.45 at the official NFEM window.",
+"src": "WithinNigeria",
+"url": "https://www.withinnigeria.com/2026/11/29/dollar-to-naira-today-november-29-2026-nfem-cbn-and-black-market-rates-as-naira-ends-week-stronger/"
+},
+{
+"tab": "economy",
+"date": "2026-11-29",
+"title": "Dangote refinery shares start trading on NGX on Tuesday",
+"summary": "After the SEC approved the allotment of its oversubscribed IPO, Dangote Petroleum Refinery says its shares begin trading on the Nigerian Exchange on 1 December 2026. Proceeds are earmarked for an expansion toward about 1.4 million bpd.",
+"src": "The Energy Year",
+"url": "https://theenergyyear.com/news/dangote-refinery-shares-to-start-trading-on-december-1/"
+},
+{
+"tab": "economy",
+"date": "2026-11-29",
+"title": "Cardoso: borrowing costs still high despite rate cut",
+"summary": "CBN Governor Olayemi Cardoso said borrowing costs remain high despite September's interest rate reduction, putting Nigeria's real interest rate spread at about nine percentage points, among the highest in the world.",
+"src": "PM News",
+"url": "https://pmnewsnigeria.com/2026/11/26/cbn-moves-to-rescue-naira-after-dollar-exchange-rate-crosses-n1400/"
+},
+{
+"tab": "education",
+"date": "2026-11-29",
+"title": "Private universities' admission deadline is 30 November",
+"summary": "JAMB gave private universities until 30 November 2026 to complete their admissions. Candidates must accept offers within four weeks or risk losing them.",
+"src": "Legit.ng",
+"url": "https://www.legit.ng/nigeria/1709552-breaking-jamb-announces-deadline-university-admissions/"
+},
+{
+"tab": "education",
+"date": "2026-11-29",
+"title": "Universities have filled under half of 2026 admission quota",
+"summary": "JAMB says universities have made 650,492 admissions out of 1,352,297 approved places for the 2026 session, leaving 701,805 spaces unused.",
+"src": "Edugist",
+"url": "https://edugist.org/jamb-nigerian-universities-leave-over-700000-admission-slots-unfilled-in-2026/"
+},
+{
+"tab": "education",
+"date": "2026-11-29",
+"title": "LAUTECH lecturers remain on indefinite strike",
+"summary": "ASUU's LAUTECH branch declared a total, indefinite strike in late October over non-implementation of the 2025 FG-ASUU agreement, including arrears from January 2026.",
+"src": "SaharaReporters",
+"url": "https://saharareporters.com/2026/10/29/asuu-says-lautech-among-two-south-west-universities-yet-implement-2025-agreement"
+},
+{
+"tab": "education",
+"date": "2026-11-29",
+"title": "ASUU still warns of a nationwide strike",
+"summary": "Since its September NEC meeting, ASUU has said it could reactivate its suspended nationwide strike without further notice if outstanding salary and agreement issues are not resolved.",
+"src": "Leadership",
+"url": "https://leadership.ng/asuus-fresh-strike-threat-what-has-gone-wrong-since-the-2025-agreement/"
+},
+{
+"tab": "oilgas",
+"date": "2026-11-29",
+"title": "Dangote cuts diesel gate price by 7.3%",
+"summary": "Dangote Refinery cut its diesel loading price by N125 per litre on 26 November. Pump prices will only fall if marketers pass the cut on.",
+"src": "The Rio Times",
+"url": "https://www.riotimesonline.com/dangote-refinery-cuts-diesel-price-november-2026/"
+},
+{
+"tab": "oilgas",
+"date": "2026-11-29",
+"title": "Dangote crude intake hits record 735,000 b/d",
+"summary": "The refinery's crude receipts reached a record 735,000 b/d in October. NUPRC data show domestic refineries received 53.7 million barrels in Q2 2026, with Dangote taking about 98% of it.",
+"src": "Discovery Alert",
+"url": "https://discoveryalert.com/analysis/dangote-refinery-nigerian-crude-flows-november-2026/"
+},
+{
+"tab": "oilgas",
+"date": "2026-11-29",
+"title": "Dangote IPO clears final SEC approval",
+"summary": "The SEC approved the share allotment plan for the refinery's heavily oversubscribed IPO on 23 November, clearing the way for its stock market debut.",
+"src": "AllAfrica",
+"url": "https://allafrica.com/stories/202611260207.html"
+},
+{
+"tab": "power",
+"date": "2026-11-29",
+"title": "Grid output slipped to about 3,180MW last week",
+"summary": "NISO data showed generation on the national grid fell from 3,743MW around midnight on 18 November to 3,179MW by 6am, with the 11 DisCos allocated a combined 2,885MW.",
+"src": "TechEconomy",
+"url": "https://techeconomy.ng/power-generation-drops-to-3180mw"
+},
+{
+"tab": "power",
+"date": "2026-11-29",
+"title": "TCN says political will and viable tariffs needed to fix power",
+"summary": "TCN chief Sule Abdulaziz said installed generation capacity is 13,625MW, but the most ever delivered to the grid was 5,801.84MW, and called for stronger laws and cost-reflective tariffs.",
+"src": "Arise News",
+"url": "https://www.arise.tv/tcn-pushes-cost-reflective-tariffs-says-political-will-key-to-fixing-power-sector/"
+},
+{
+"tab": "power",
+"date": "2026-11-29",
+"title": "NERC opens Tranche C of the Meter Acquisition Fund",
+"summary": "NERC announced the operationalisation of Tranche C of its Meter Acquisition Fund, effective 2 November 2026.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/?p=1975010"
+},
+{
+"tab": "jobs",
+"date": "2026-11-29",
+"title": "Last day tomorrow: NNPC/SNEPCo university scholarship",
+"summary": "Applications for the 2026 NNPC/SNEPCo National University Scholarship close on 30 November. It is for 200-level students in public universities with at least a 3.5 CGPA. Applying is free; ignore anyone asking for payment.",
+"src": "Nigeria Startup Act News",
+"url": "https://www.nigeriastartupact.ng/?p=33550"
+},
+{
+"tab": "jobs",
+"date": "2026-11-29",
+"title": "NNPC/TotalEnergies scholarship to study in France",
+"summary": "Registration opened on 3 November and closes on 31 January 2027, according to the official TotalEnergies scholarship portal.",
+"src": "Nigeria Startup Act News",
+"url": "https://www.nigeriastartupact.ng/?p=34141"
+},
+{
+"tab": "jobs",
+"date": "2026-11-29",
+"title": "Commonwealth Shared Scholarships 2027/28 now open",
+"summary": "Nigerian candidates can apply for the 2027/28 Commonwealth Shared Scholarships for master's study in the UK. Check eligibility and each university's course deadline carefully.",
+"src": "CrispNG",
+"url": "https://crispng.com/commonwealth-shared-scholarships-2027-28-nigeria/"
+},
+{
+"tab": "jobs",
+"date": "2026-11-29",
+"title": "Drawbridge Grant for small businesses closes 30 November",
+"summary": "ProMoat Capital's Drawbridge Grant for small and young businesses closes on 30 November, with winners to be announced and paid by the end of January 2027.",
+"src": "MSME Africa",
+"url": "https://msmeafricaonline.com/?p=76807"
+},
+{
+"tab": "jobs",
+"date": "2026-11-29",
+"title": "Bet9ja Foundation undergraduate scholarship open till 20 December",
+"summary": "The scholarship offers full tuition support to third and fourth-year students in public universities with a CGPA of at least 4.0. There is no application fee.",
+"src": "Nigeria Startup Act News",
+"url": "https://www.nigeriastartupact.ng/?p=33753"
+},
+{
+"tab": "world",
+"date": "2026-11-29",
+"title": "UN climate talks collapse over fossil fuel wording",
+"summary": "The UN climate talks ended without agreement after several countries and the EU refused a final text that did not mention fossil fuels.",
+"src": "NPR",
+"url": "https://www.npr.org/sections/news/"
+},
+{
+"tab": "world",
+"date": "2026-11-29",
+"title": "Taiwan votes to end its nuclear-free policy",
+"summary": "Taiwan's voters decided to scrap the policy that phased out nuclear power plants, reopening the door to nuclear energy. China responded to the island's local elections with a fresh call for reunification.",
+"src": "US News (AP and Reuters)",
+"url": "https://www.usnews.com/news/world"
+},
+{
+"tab": "world",
+"date": "2026-11-29",
+"title": "Brazil police arrest former Banco Master CEO",
+"summary": "Brazilian police arrested the former chief executive of Banco Master, according to sources cited by Reuters.",
+"src": "US News (Reuters)",
+"url": "https://www.usnews.com/news/world"
+},
+{
+"tab": "world",
+"date": "2026-11-29",
+"title": "Amazon workers stage global protests from Black Friday",
+"summary": "Amazon workers in about 20 countries joined protests from Black Friday through Monday over working conditions.",
+"src": "Euronews",
+"url": "https://www.euronews.com/2026/11/28"
+},
+{
+"tab": "markets",
+"date": "2026-11-29",
+"title": "Gold rebounds but remains far below January high",
+"summary": "Gold rose 1.94% to $3,637 an ounce on Friday after touching a 12-month low the previous week, but it is still about a third below its January peak. Silver slipped 0.5% to $41.35.",
+"src": "The Rio Times",
+"url": "https://www.riotimesonline.com/gold-silver-precious-metals-friday-november-27-2026/"
+},
+{
+"tab": "markets",
+"date": "2026-11-29",
+"title": "Wall Street mixed in shortened post-Thanksgiving session",
+"summary": "The Dow closed up 0.33% at 50,182.95 while the S&P 500 fell 0.25% and the Nasdaq lost 0.62% after a volatile day for tech stocks.",
+"src": "Eurasia Business News",
+"url": "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/"
+},
+{
+"tab": "markets",
+"date": "2026-11-29",
+"title": "Brent heads for steep monthly fall",
+"summary": "Brent settled at $95.44 a barrel on Friday, its first weekly gain in November, but is on track for a monthly decline of nearly 16%.",
+"src": "The National",
+"url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
+},
+{
+"tab": "energy",
+"date": "2026-11-29",
+"title": "OPEC+ meets today to set 2027 output",
+"summary": "OPEC+ ministers meet on Sunday 29 November to decide the 2027 production framework. Sources expect output targets to be held steady at least through March 2027.",
+"src": "Nation Thailand",
+"url": "https://www.nationthailand.com/news/world/40073981"
+},
+{
+"tab": "energy",
+"date": "2026-11-29",
+"title": "Attacks in the Gulf keep oil supply risk in focus",
+"summary": "Attacks on Saudi energy facilities and ships in the Strait of Hormuz this week lifted Brent to its first weekly gain of the month, even as prices head for a sharp monthly fall.",
+"src": "The National",
+"url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
+},
+{
+"tab": "energy",
+"date": "2026-11-29",
+"title": "Petronas and Staatsolie take FID on Suriname FLNG project",
+"summary": "The partners approved the $1.6 billion Sloanea gas field development in offshore Block 52, which includes a floating LNG facility.",
+"src": "LNG Prime",
+"url": "https://lngprime.com/americas/petronas-takes-fid-on-suriname-flng-project/200638/"
+},
+{
+"tab": "energy",
+"date": "2026-11-29",
+"title": "Argentina LNG nears FID after tax-regime approval",
+"summary": "The $29 billion first phase of the YPF, Eni and XRG project won approval under Argentina's RIGI investment regime on 20 November, with FID targeted for 30 November. The plan uses two 6 mtpa floating LNG units offshore Rio Negro.",
+"src": "Construction Review Online",
+"url": "https://constructionreviewonline.com/argentina-lng-rigi-approval-29b-project-nears-fid/"
+},
+{
+"tab": "energy",
+"date": "2026-11-29",
+"title": "Novatek to supply LNG to Turkey as EU ban nears",
+"summary": "Russia's Novatek will start LNG supplies to Turkey in January 2027, when the EU ban on Russian LNG imports comes into force.",
+"src": "Energy Intelligence",
+"url": "https://energyintel.com/000001a2-1df7-d9cc-a1ff-7ff738110000"
+},
+{
+"tab": "tech",
+"date": "2026-11-29",
+"title": "SpaceX cleared to launch up to a million AI computing satellites",
+"summary": "SpaceX received conditional approval to deploy up to one million satellites designed as orbiting AI data centres, an attempt to tackle AI's growing energy demand.",
+"src": "The Neuron",
+"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"
+},
+{
+"tab": "tech",
+"date": "2026-11-29",
+"title": "Canada expands its AI compute fund to C$1 billion",
+"summary": "Canada has topped up its public AI compute fund, bringing it to about C$1 billion to give local researchers and companies more computing power.",
+"src": "The Neuron",
+"url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"
+},
+{
+"tab": "tech",
+"date": "2026-11-29",
+"title": "OpenAI fixes billing error on its newest model",
+"summary": "OpenAI corrected a GPT-6.2 billing mistake that made some users hit their usage limits about 40% faster than intended.",
+"src": "Sam on AI",
+"url": "https://samonai.substack.com/p/ai-brief-november-27-2026"
+},
+{
+"tab": "elections",
+"date": "2026-11-18",
+"title": "Tinubu to attend 20 rallies, drops Bauchi from his own schedule",
+"summary": "A revised APC timetable shows President Tinubu personally attending 20 rallies, including the FCT, between 24 October and 13 January. He has already been to Uyo, Port Harcourt, Dutse and Birnin Kebbi.",
+"src": "SaharaReporters",
+"url": "https://saharareporters.com/2026/11/18/tinubu-expands-campaign-rally-19-states-drops-bauchi-personal-itinerary"
+},
+{
+"tab": "elections",
+"date": "2026-11-18",
+"title": "NDC alleges attacks on its members in Enugu and Lagos",
+"summary": "Peter Obi's NDC accused the APC of spreading political violence, citing an attack on its Enugu campaign office in October and the disruption of a town hall meeting in Lagos on 12 November.",
+"src": "SaharaReporters",
+"url": "https://saharareporters.com/2026/11/18/2027-peter-obis-ndc-accuses-tinubu-apc-exporting-lagos-style-political-violence"
+},
+{
+"tab": "elections",
+"date": "2026-11-14",
+"title": "Atiku takes ADC campaign to Bauchi",
+"summary": "Supporters lined the route from the airport as Atiku Abubakar launched the North-East leg of his ADC campaign in Bauchi, where he spoke about the cost of living.",
+"src": "Legit.ng",
+"url": "https://www.legit.ng/politics/1741444-2027-election-atiku-takes-adc-presidential-campaign-bauchi/"
+},
+{
+"tab": "elections",
+"date": "2026-11-14",
+"title": "Amaechi says ADC will compete hard in South-South and North-Central",
+"summary": "Speaking at the Bauchi rally, ADC running mate Rotimi Amaechi argued that his party has a stronger regional presence than the APC in those zones.",
+"src": "SaharaReporters",
+"url": "https://saharareporters.com/2026/11/14/amaechi-boasts-well-fight-tinubu-south-south-north-central-adc-will-claim-them-all"
+},
+{
+"tab": "elections",
+"date": "2026-11-13",
+"title": "INEC tightens result portal safeguards",
+"summary": "INEC introduced technical checks to stop inaccurate figures, including over-voting, from being uploaded to its IReV result viewing portal ahead of 2027.",
+"src": "Leadership",
+"url": "https://leadership.ng/?p=756149"
+},
+{
+"tab": "elections",
+"date": "2026-11-11",
+"title": "Tinubu holds APC rally in Jigawa",
+"summary": "At the APC presidential rally in Dutse, President Tinubu vowed to defeat those he called enemies of Nigeria's unity. Campaign DG Abdul'aziz Yari dismissed claims that Tinubu would not be welcome in the North.",
+"src": "AllAfrica (Vanguard)",
+"url": "https://allafrica.com/stories/202611110271.html"
+},
+{
+"tab": "elections",
+"date": "2026-11-06",
+"title": "INEC suspends annual leave for staff",
+"summary": "INEC Chairman Joash Amupitan halted annual leave for all staff as the commission steps up preparations for the general election.",
+"src": "The Guardian",
+"url": "https://guardian.ng/?p=2950496"
+},
+{
+"tab": "elections",
+"date": "2026-11-04",
+"title": "ADC flags off Atiku campaign in Sokoto after venue dispute",
+"summary": "The ADC held its presidential campaign flag-off in Sokoto after days of uncertainty over the venue. The party alleged that some supporters were attacked on their way to the rally.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/?p=1973008"
+},
+{
+"tab": "elections",
+"date": "2026-11-04",
+"title": "Anambra NDC inaugurates Obi campaign council",
+"summary": "The NDC's Anambra chapter inaugurated its state campaign council for the Obi-Kwankwaso ticket in Awka and set a target of 98% of the state's votes.",
+"src": "Legit.ng",
+"url": "https://www.legit.ng/politics/1739780-2027-election-ndc-campaign-council-told-win-98-anambra-votes-peter-obi/"
+},
+{
+"tab": "elections",
+"date": "2026-11-04",
+"title": "INEC names foreign disinformation as a major threat",
+"summary": "INEC asked the UN and the UK to help it counter foreign-driven disinformation, which the chairman called one of the gravest threats to the 2027 election.",
+"src": "TechEconomy",
+"url": "https://techeconomy.ng/amupitan-inec-faced-with-foreign-disinformation-ahead-2027-elections"
+},
+{
+"tab": "economy",
+"date": "2026-11-29",
+"title": "Tinubu to present 2027 budget before year end",
+"summary": "The Minister of State for Budget, Doris Uzoka-Anite, said the President will present the 2027 Appropriation Bill to the National Assembly before the end of 2026.",
+"src": "Business Post",
+"url": "https://businesspost.ng/economy/tinubu-to-present-2027-budget-before-year-end-uzoka-anite/"
+},
+{
+"tab": "economy",
+"date": "2026-11-16",
+"title": "Inflation eases to 14.06% in October",
+"summary": "NBS data show headline inflation slowed from 14.63% in September to 14.06% in October. Food inflation stood at 19.13% year on year.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/?p=556203"
+},
+{
+"tab": "economy",
+"date": "2026-11-14",
+"title": "Stock market regains N2.2 trillion in a week",
+"summary": "The NGX All-Share Index rose 1.36% in the week to 13 November, recovering part of the previous week's N3.52 trillion loss. Dangote Cement and Seplat were among the top gainers.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/14/ngx-gains-n2-20-trillion-in-one-week-of-rollercoaster-trades/"
+},
+{
+"tab": "economy",
+"date": "2026-11-04",
+"title": "NNPC plans to sell shares to Nigerians",
+"summary": "NNPC Group CEO Bashir Ojulari told Reuters the company plans to sell part of its shares to Nigerians through an initial public offering.",
+"src": "Legit.ng",
+"url": "https://www.legit.ng/business-economy/money/1739698-nnpcl-reduce-petrol-prices-depots-release-rates/"
+},
+{
+"tab": "education",
+"date": "2026-11-14",
+"title": "NELFUND records 8,397 loan applications in one day",
+"summary": "The student loan fund said it received a record 8,397 applications on 13 November and disbursed N135.54 million to 1,298 students in three institutions.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/?p=556045"
+},
+{
+"tab": "education",
+"date": "2026-11-09",
+"title": "Student loan payouts reach N375 billion",
+"summary": "NELFUND has disbursed N375.28 billion since May 2024: N194.77 billion in fees to 320 institutions and N180.51 billion in upkeep paid directly to students.",
+"src": "Economic Confidential",
+"url": "https://economicconfidential.com/?p=229216"
+},
+{
+"tab": "education",
+"date": "2026-11-29",
+"title": "Fashola dares opposition to promise scrapping student loans",
+"summary": "Former Lagos governor Babatunde Fashola described the interest-free loan scheme as essential relief for families and challenged the opposition to campaign on ending it.",
+"src": "Vanguard (via Streamline Feed)",
+"url": "https://streamlinefeed.co.ke/news/nigeria-student-loan-debate-intensifies-as-disbursements-pass-372-billion"
+},
+{
+"tab": "oilgas",
+"date": "2026-11-13",
+"title": "NNPC cuts petrol prices in four cities",
+"summary": "NNPC reduced pump prices by N52 to N66 per litre in Abuja, Lagos, Kaduna and Sokoto. Lagos is now the cheapest of the four at N1,289 per litre.",
+"src": "Legit.ng",
+"url": "https://www.legit.ng/business-economy/energy/1741457-nnpc-cuts-petrol-prices-abuja-lagos-states/"
+},
+{
+"tab": "oilgas",
+"date": "2026-11-11",
+"title": "Nigeria meets OPEC quota for sixth straight month",
+"summary": "NUPRC data show crude and condensate output averaged 1.69 million bpd in October. Crude alone was 1.51 million bpd, just above the 1.5 million bpd OPEC quota.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/11/nigeria-meets-opec-oil-production-quota-for-sixth-straight-month-despite-october-decline/"
+},
+{
+"tab": "oilgas",
+"date": "2026-11-29",
+"title": "NLNG targets Train 7 start-up by end of 2027",
+"summary": "Nigeria LNG says its $10 billion Train 7 expansion should begin operations by the end of 2027, raising capacity as it works through gas supply constraints.",
+"src": "Arise News",
+"url": "https://www.arise.tv/nlng-10bn-train-7-project-to-start-operations-by-end-of-2027/"
+},
+{
+"tab": "power",
+"date": "2026-11-10",
+"title": "Outages persist despite higher generation",
+"summary": "Power supply remains poor in many areas even as generation improved, with officials saying fixing the sector needs sustained long-term work rather than quick fixes.",
+"src": "AllAfrica (Vanguard)",
+"url": "https://allafrica.com/stories/202611100111.html"
+},
+{
+"tab": "power",
+"date": "2026-11-07",
+"title": "Minister promises better supply within 72 hours",
+"summary": "The government said it was working with TCN, NISO and DisCos to restore normal supply. TCN rejected Ikeja Electric's claim that early-November outages were caused by grid instability.",
+"src": "SaharaReporters",
+"url": "https://saharareporters.com/2026/11/07/minister-speaks-outages-nigeria-says-power-supply-improve-72-hours"
+},
+{
+"tab": "world",
+"date": "2026-11-18",
+"title": "Israel launches first ground push in central Gaza since ceasefire",
+"summary": "Israeli forces moved into central Gaza for the first time since the ceasefire began, with at least three people killed and residents ordered to leave the area.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/18/palestinians-flee-refugee-camp-as-israel-begins-operation-in-central-gaza"
+},
+{
+"tab": "world",
+"date": "2026-11-18",
+"title": "UN: over 2,230 civilians killed in Sudan this year",
+"summary": "The UN Human Rights Office said at least 2,230 civilians were killed in Sudan between January and October 2026, more than 1,630 of them in drone strikes.",
+"src": "AllAfrica",
+"url": "https://allafrica.com/stories/202611180083.html"
+},
+{
+"tab": "world",
+"date": "2026-11-16",
+"title": "Five EU countries plan a migrant hub in Rwanda",
+"summary": "Diplomatic sources say five EU states plan a pilot deportation hub in Rwanda for 2027, starting with about 100 people.",
+"src": "OkayAfrica",
+"url": "https://www.okayafrica.com/today-in-africa-nov-16-2026-five-eu-countries-plan-to-send-migrants-to-rwanda-nigeria-becomes-a-major-fuel-exporter/1441962"
+},
+{
+"tab": "world",
+"date": "2026-11-12",
+"title": "US envoys meet Putin in Moscow",
+"summary": "Steve Witkoff and Jared Kushner met President Putin after US-mediated Russia-Ukraine talks in Abu Dhabi. Kyiv continues to reject Moscow's demand for all of Donbas.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/12/us-envoys-arrive-in-moscow-for-russia-ukraine-talks-with-putin"
+},
+{
+"tab": "world",
+"date": "2026-11-11",
+"title": "Russia and Ukraine agree prisoner swap, but no breakthrough",
+"summary": "The first direct Russia-Ukraine talks in nine months ended in Abu Dhabi with a major prisoner-of-war exchange agreed and little else announced.",
+"src": "Express Tribune (Reuters)",
+"url": "https://tribune.com.pk/story/2639790/russia-and-ukraine-say-some-progress-made-at-talks-us-cites-a-lack-of-trust"
+},
+{
+"tab": "markets",
+"date": "2026-11-29",
+"title": "Gold posts first weekly gain in three weeks",
+"summary": "Gold rose about 3.1% over the week to close near $3,653 after touching a 15-month low midweek. The US dollar index rose for a fifth straight week, to near 104.",
+"src": "1Trader",
+"url": "https://1trader.com/en/forex-weekly-2026-11-27/"
+},
+{
+"tab": "tech",
+"date": "2026-11-29",
+"title": "Nigeria's startup funding hits $635m in nine months",
+"summary": "Nigerian startups raised $635 million from January to September 2026, 2.6 times the same period last year, putting Nigeria back at the top of African venture funding.",
+"src": "MSME Africa",
+"url": "https://msmeafricaonline.com/nigerian-startups-raise-635m-in-nine-months-lead-africas-funding-market/"
+},
+{
+"tab": "energy",
+"date": "2026-11-29",
+"title": "Mozambique approves ExxonMobil's Rovuma LNG plan",
+"summary": "ExxonMobil won government approval for the Rovuma LNG project, a key step toward a final investment decision on Mozambique's biggest gas development.",
+"src": "Energy Connects",
+"url": "https://www.energyconnects.com/news/gas-lng/2026/november/exxon-s-rovuma-lng-plan-wins-mozambique-government-approval/"
+},
+{
+"tab": "energy",
+"date": "2026-11-06",
+"title": "ADNOC to supply India's Gujarat with LNG",
+"summary": "ADNOC will supply up to 4 million tonnes of LNG to Gujarat over 10 years from 2028, the first sale from XRG's international gas portfolio.",
+"src": "World Oil",
+"url": "https://worldoil.com/topics/energy-transition/lng"
+},
+{
+"tab": "energy",
+"date": "2026-11-04",
+"title": "Worley wins EPC work on CP2 LNG expansion",
+"summary": "Worley secured an EPC contract for Venture Global's CP2 LNG expansion project in Louisiana.",
+"src": "LNG Prime",
+"url": "https://lngprime.com/?el_ref=profile_visit"
+},
+{
+"tab": "energy",
+"date": "2026-11-03",
+"title": "Shell sells North West Shelf LNG stake to XRG",
+"summary": "Shell agreed to sell its 16.67% non-operated stake in Australia's North West Shelf LNG project to ADNOC's XRG for $1.45 billion plus a contingent payment.",
+"src": "World Oil",
+"url": "https://worldoil.com/topics/energy-transition/lng"
+},
+{
+"tab": "tech",
+"date": "2026-11-29",
+"title": "Logistics overtakes fintech in African startup funding",
+"summary": "Logistics and transport startups raised $780 million across Africa in the first nine months of 2026, edging past fintech at $760 million.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/?p=1207641"
+},
+{
+"tab": "tech",
+"date": "2026-11-29",
+"title": "Nigeria backs eight startups with $100,000 each",
+"summary": "Eight startups received $100,000 equity awards under the iDICE programme as Nigerian startup funding rebounds.",
+"src": "Dealroom",
+"url": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/"
+}
 ]
 }
