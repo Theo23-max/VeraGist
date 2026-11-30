@@ -56,6 +56,442 @@
 "posts": [
 {
 "tab": "elections",
+"date": "2026-11-30",
+"title": "INEC and APC disown website's 'results' from mock election",
+"summary": "INEC said a site called the Nigeria Election Intelligence System has no link to the commission and that the figures it posted from Saturday's mock exercise are false. The APC campaign also rejected the numbers, which showed one candidate ahead by more than five million votes.",
+"src": "Premium Times",
+"url": "https://premiumtimesng.com/news/top-news/928908-inec-apc-disown-platform-publishing-purported-mock-election-results.html",
+"points": [
+"INEC says the mock exercise tested technology and logistics, not candidates.",
+"Mock ballots used dummy options such as AQUA, BLUE and GOLD, not real parties.",
+"INEC urged the public not to share the figures and says it is reviewing the matter.",
+"APC spokesman Dele Alake alleged, without evidence, that the site is aligned with the NDC."
+],
+"why": "Fake results circulating before an election can mislead voters and erode trust."
+},
+{
+"tab": "elections",
+"date": "2026-11-30",
+"title": "Parties split over INEC's readiness after mock polls",
+"summary": "Parties gave mixed verdicts on Saturday's nationwide mock accreditation. The APC called it a useful test, the ADC and NDC demanded audits, the SDP rated it above average and the APM warned that unresolved lapses could cause trouble.",
+"src": "The Sun",
+"url": "https://thesun.ng/2027-mock-polls-split-parties-stakeholders-over-inecs-readiness/",
+"points": [
+"ADC gave INEC 14 days to publish a reconciled list of polling units and wards.",
+"NDC called the exercise a sham and asked for a forensic audit of the voter register.",
+"APC acknowledged glitches and late starts and urged INEC to act on findings.",
+"INEC chairman Amupitan blamed low turnout in some areas on the sanitation exercise."
+],
+"why": "INEC's response to these demands will shape confidence ahead of the 16 January polls."
+},
+{
+"tab": "elections",
+"date": "2026-11-30",
+"title": "Opposition leaders meet in Abuja today on cooperation",
+"summary": "Atiku Abubakar (ADC), Peter Obi (NDC) and Seyi Makinde (APM) are expected at a Monday summit in Abuja on democratic renewal and opposition cooperation. The APC said such talks are not enough to threaten President Tinubu's re-election.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/928533-2027-politics-watch-140-killed-in-election-related-violence-ipac.html",
+"points": [
+"The deadline for withdrawing or substituting presidential candidates has passed.",
+"The ADC is appealing a 5 November court ruling on its David Mark-led leadership.",
+"Makinde has said he will not step down for another candidate."
+]
+},
+{
+"tab": "elections",
+"date": "2026-11-30",
+"title": "Obi pledges at least 10,000MW of power at Aba town hall",
+"summary": "NDC presidential candidate Peter Obi told a town hall in Aba on Friday evening that he would generate, transmit and distribute at least 10,000 megawatts of electricity if elected.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/928533-2027-politics-watch-140-killed-in-election-related-violence-ipac.html",
+"points": [
+"He also proposed turning Aba into an export hub.",
+"He promised better transport links between Aba and Port Harcourt.",
+"Separately, a faction of the Obi-Kwankwaso Movement said it would back another candidate; the movement and the NDC rejected this."
+]
+},
+{
+"tab": "elections",
+"date": "2026-11-30",
+"title": "Atiku asks APC to prove N450bn farm financing claim",
+"summary": "ADC candidate Atiku Abubakar demanded evidence for the APC campaign's claim of N450 billion in agricultural financing. He also questioned an alleged rice import concession, citing documents whose authenticity has not been verified.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/928533-2027-politics-watch-140-killed-in-election-related-violence-ipac.html",
+"points": [
+"APC says the sum covers a N250bn smallholder fund and a N200bn minimum price scheme.",
+"APC says more than 500,000 farmers in 16 states benefited.",
+"Atiku alleges a firm was allowed to import 150,000 tonnes of brown rice at 10% duty.",
+"No response from the parties named in the rice claim was available."
+]
+},
+{
+"tab": "elections",
+"date": "2026-11-30",
+"title": "Senate Leader Bamidele condemns rising campaign violence",
+"summary": "Senate Leader Opeyemi Bamidele, a deputy director-general in the APC campaign, recalled surviving gunshot wounds at a 2018 rally in Ekiti and urged all parties to campaign within the Electoral Act 2026.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/928901-senate-leader-recounts-gunshot-attack-survival-condemns-rising-violence-ahead-of-2027-polls.html",
+"points": [
+"He issued the statement on Sunday, 29 November.",
+"He called for strict enforcement of laws against political violence.",
+"He said political disagreements should never lead to violence."
+]
+},
+{
+"tab": "elections",
+"date": "2026-11-30",
+"title": "IPAC says about 140 killed in election-related violence",
+"summary": "The Inter-Party Advisory Council said about 140 people have died in election-related violence across 26 states. The figure was given at the launch of a violence-prevention campaign by the National Counter Terrorism Centre.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/928533-2027-politics-watch-140-killed-in-election-related-violence-ipac.html",
+"points": [
+"IPAC Director-General Chinedu Obi gave the figure.",
+"The period covered and method behind the count were not stated.",
+"INEC had earlier named nine states hit by political attacks."
+]
+},
+{
+"tab": "elections",
+"date": "2026-11-30",
+"title": "Adeleke sworn in for second term as Osun APC tension lingers",
+"summary": "Osun Governor Ademola Adeleke of the Accord Party was sworn in on Friday, with Vice-President Shettima representing President Tinubu. Adeleke coordinates Tinubu's campaign in Osun, a role the state APC has resisted.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/928578-can-adelekes-tinubu-campaign-role-resolve-osuns-political-disputes-amid-apc-resentment-at-home.html",
+"points": [
+"Adeleke inaugurated a 344-member Tinubu campaign council in October.",
+"Osun APC set up a rival council, later renamed after national party backlash.",
+"Adeleke says he has no deal with the APC on legislative races."
+]
+},
+{
+"tab": "economy",
+"date": "2026-11-30",
+"title": "Foreign reserves fall $1.18bn in 24 days to $53.99bn",
+"summary": "Nigeria's gross external reserves dropped from $55.17 billion on 2 November to $53.99 billion on 26 November, according to CBN data analysed by Nairametrics.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/29/nigerias-foreign-reserves-lose-1-18-billion-in-24-days-fall-to-53-99-billion/",
+"points": [
+"About 70% of the fall came between 16 and 26 November.",
+"Reserves are now about $4.82bn below the 12 October peak of $58.81bn.",
+"Analysts cite pre-election uncertainty and festive dollar demand."
+],
+"why": "Falling reserves can limit the CBN's room to support the naira."
+},
+{
+"tab": "economy",
+"date": "2026-11-30",
+"title": "NGX equity trades rise to N2.07trn in October",
+"summary": "Total equity transactions on the Nigerian Exchange rose 13.7% to N2.07 trillion in October, the highest monthly value since July.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/29/ngx-equity-transactions-rise-13-7-to-n2-07-trillion-in-october-highest-since-july/",
+"points": [
+"Domestic investors accounted for 94.3% of trades.",
+"Foreign transactions fell 38% to N117.87bn.",
+"Retail investors were the only group with net inflows, at N17.75bn."
+]
+},
+{
+"tab": "economy",
+"date": "2026-11-30",
+"title": "Cardoso: 53% of adults save in banks, only 10% borrow formally",
+"summary": "CBN Governor Olayemi Cardoso told the CIBN Annual Bankers Dinner in Lagos that formal credit use remains low even as savings and digital payments spread.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/29/cardoso-53-of-nigerian-adults-save-through-banks-but-only-10-borrow-formally/",
+"points": [
+"About 64% of adults use digital financial services.",
+"Monthly remittances through IMTOs have reached $1 billion.",
+"The CBN now targets $1.5 billion a month by mid-2027."
+]
+},
+{
+"tab": "economy",
+"date": "2026-11-30",
+"title": "Dangote Group's NGX value to hit N88.9trn as refinery lists Tuesday",
+"summary": "Dangote Petroleum Refinery starts trading on the NGX main board on 1 December at N525 per share. With Dangote Cement and Dangote Sugar, the group would hold about 38.7% of the exchange's projected value.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/markets/article/dangote-groups-ngx-valuation-hits-n88-9trn-as-refinery-lists-dec-1/",
+"points": [
+"The offer price implies a refinery valuation of about N65.2trn.",
+"The IPO was nearly three times oversubscribed, by about 3.8m investors.",
+"Two analyst firms put fair value at N688 to N700 per share."
+]
+},
+{
+"tab": "education",
+"date": "2026-11-30",
+"title": "Tinubu urges South-East students to apply for NELFUND loans",
+"summary": "President Tinubu raised concern over low uptake of student loans in the South-East, which accounted for 108,000 applications or 5.94% of the national total as of 3 October.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/tinubu-decries-low-south-east-participation-in-student-loan-scheme/",
+"points": [
+"He spoke through a representative at AE-FUNAI's convocation in Ebonyi on Saturday.",
+"NELFUND disbursements had reached N372.62bn by 3 October.",
+"Beneficiaries get fees paid plus N20,000 monthly upkeep."
+]
+},
+{
+"tab": "education",
+"date": "2026-11-30",
+"title": "ASUP strike continues in four South-West states' polytechnics",
+"summary": "Polytechnic lecturers in state-owned institutions in Ogun, Oyo, Osun and Ekiti have been on strike since 16 November over unpaid allowances, after a 15-day ultimatum expired.",
+"src": "Peoples Gazette",
+"url": "https://gazettengr.com/unpaid-allowances-asup-declares-strike-in-ogun-oyo-osun-ekiti-polytechnics/",
+"points": [
+"The union wants the CATA and EAA allowances implemented.",
+"It also demands arrears from 1 January 2026.",
+"Ondo State was exempted because it implemented the agreement."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-11-30",
+"title": "Dangote and other depots cut petrol prices ahead of listing",
+"summary": "Dangote Refinery cut its Lagos depot petrol price by N24 to N1,035 per litre, and other depots followed. Average depot diesel prices in Lagos fell about 4.6%.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/dangote-others-cut-petrol-prices-as-refinery-lists-on-ngx-tomorrow/",
+"points": [
+"Average Lagos depot petrol fell from N1,062.71 to N1,040.71.",
+"Warri depot petrol averaged N1,058 after a 4.8% drop.",
+"Retail pump prices remain above N1,200 in Lagos."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-11-30",
+"title": "DR Congo signs preliminary fuel supply deal with Dangote",
+"summary": "DR Congo signed a non-exclusive memorandum of understanding with Dangote Petroleum Refinery in Lagos on Saturday for initial fuel supply operations that could lead to a long-term deal.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/29/dr-congo-signs-preliminary-fuel-supply-agreement-with-dangote-refinery/",
+"points": [
+"The delegation was led by Deputy Prime Minister Daniel Mukoko Samba.",
+"Talks covered technical, commercial and logistics arrangements.",
+"It is not yet a confirmed long-term contract."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-11-30",
+"title": "NCDMB commissions $80m pipe coating plant in Ikorodu",
+"summary": "The Nigerian Content Development and Monitoring Board commissioned Monarch Alloys' concrete weight coating plant in Ikorodu, Lagos. The company says it has invested about $80 million in the industry.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/29/ncdmb-commissions-monarch-alloys-lagos-plant-after-80-million-investment/",
+"points": [
+"It is the second phase after a 3LPE coating plant opened a year ago.",
+"Monarch plans 5LPP coating, API threading and an OCTG plant.",
+"The company notes Nigeria has no pipe mill for the sector yet."
+],
+"why": "Local pipe coating supports in-country content for upcoming pipeline projects."
+},
+{
+"tab": "power",
+"date": "2026-11-30",
+"title": "NERC: grid ran outside frequency and voltage limits in October",
+"summary": "NERC's October factsheet shows the national grid operated outside its prescribed frequency band, with available capacity averaging 4,744MW, down from 5,038MW in September.",
+"src": "Blueprint",
+"url": "https://blueprint.ng/power-grid-operated-outside-frequency-voltages-limits-in-october-2026-nerc",
+"points": [
+"Average hourly generation was 4,047MW.",
+"Frequency ranged from 49.46Hz to 50.66Hz against a 49.75 to 50.25Hz band.",
+"Jebba_1 had the best load factor at 99%."
+]
+},
+{
+"tab": "power",
+"date": "2026-11-30",
+"title": "DisCos collected N222.86bn in September, NERC data shows",
+"summary": "Electricity distribution companies collected N222.86 billion in September, up 0.87% from August, as billing efficiency improved to 79.31%.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/energy/article/discos-generate-n222-86bn-in-september-as-billing-recovery-efficiency-rises/",
+"points": [
+"Collection efficiency fell to 82.39%, leaving N47.63bn unpaid.",
+"Ikeja Electric led collections at 99.9%; Kano DisCo was lowest at 47.75%.",
+"Average tariff collected was N103.68/kWh against N130.15/kWh allowed."
+]
+},
+{
+"tab": "jobs",
+"date": "2026-11-30",
+"title": "ARUA early-career research fellowship open till 15 February 2027",
+"summary": "The African Research Universities Alliance, with Mastercard Foundation funding, is taking applications for 40 six-month fellowships for African PhD holders. The deadline is 15 February 2027.",
+"src": "ARUA",
+"url": "https://arua.org/early-career-research-fellowships/",
+"points": [
+"Applicants must be African nationals with a PhD, aged 35 or under.",
+"At least 70% of fellowships go to women.",
+"Fellows are hosted at an ARUA centre outside their home country.",
+"Apply only through the official ARUA page and never pay anyone to apply."
+]
+},
+{
+"tab": "world",
+"date": "2026-11-30",
+"title": "Spain's PP and Vox win majority as Sanchez concedes",
+"summary": "Spain's conservative Popular Party won 132 seats and far-right Vox 52 in Sunday's snap election, together passing the 176 needed for a majority. Prime Minister Pedro Sanchez conceded defeat.",
+"src": "AP",
+"url": "https://abcnews.com/Business/wireStory/conservative-parties-win-spains-national-election-defeating-snchez-138509485",
+"points": [
+"The Socialists won 116 seats.",
+"Vox rose from 33 seats three years ago.",
+"Turnout was 79.52%, near the 1982 record."
+]
+},
+{
+"tab": "world",
+"date": "2026-11-30",
+"title": "DR Congo Ebola deaths pass 6,000",
+"summary": "Government data put the toll at 6,025 deaths and 12,254 confirmed infections across eight provinces, making it DR Congo's deadliest Ebola outbreak on record.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+"points": [
+"Cases have also been reported in Uganda, Kenya and Nigeria.",
+"There is no approved vaccine for the Bundibugyo strain.",
+"An Oxford and Serum Institute vaccine candidate is due to start trials in DR Congo."
+],
+"why": "Cases linked to Nigeria make regional containment directly relevant."
+},
+{
+"tab": "world",
+"date": "2026-11-30",
+"title": "Saudi-led coalition urges Houthis to accept UN peace roadmap",
+"summary": "Coalition spokesman Turki al-Maliki told Reuters the Yemen war could end quickly if the Houthis accept a UN-backed roadmap, adding that military pressure will continue until they negotiate.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan",
+"points": [
+"The interview was held in Riyadh on 27 November.",
+"The coalition says it will defend the interim capital, Aden."
+]
+},
+{
+"tab": "world",
+"date": "2026-11-30",
+"title": "Iran's rial passes 3 million to the dollar",
+"summary": "Iran's currency crossed 3 million rials per dollar on the open market, down from about 2.6 million a week ago, amid US sanctions and a naval blockade of its southern ports.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar",
+"points": [
+"October inflation was 88.7% year on year.",
+"Food inflation exceeded 113%.",
+"The central bank says it has secured $32bn for essential imports."
+]
+},
+{
+"tab": "markets",
+"date": "2026-11-30",
+"title": "Asian stocks rise after Wall Street's strong week",
+"summary": "Asian markets climbed on Monday, led by South Korea's Kospi, after the S&P 500 gained 5.6% last week.",
+"src": "AP",
+"url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/",
+"points": [
+"Kospi rose 3.6% and Taiwan's Taiex 2.4%.",
+"Japan's Nikkei 225 gained 1.3%.",
+"The dollar traded at 159.54 yen."
+]
+},
+{
+"tab": "markets",
+"date": "2026-11-30",
+"title": "Gold edges up but heads for third monthly fall",
+"summary": "Spot gold rose 0.6% to about $3,674 an ounce early Monday but was down about 5.4% for November, pressured by a firm dollar and expectations of a US rate hike.",
+"src": "Reuters",
+"url": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data?v=GyrF2C3mqYYQ08v5qjGkEgto",
+"points": [
+"The dollar is near a 20-month high.",
+"Markets almost fully expect a Fed hike at next week's meeting.",
+"US jobs data due Friday is the next focus."
+]
+},
+{
+"tab": "markets",
+"date": "2026-11-30",
+"title": "Brent climbs to about $91 after OPEC+ delays 2027 quotas",
+"summary": "Brent crude rose 0.7% to $91.48 a barrel in Asian trade on Monday, and US crude rose 0.8% to $83.78.",
+"src": "AP",
+"url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/",
+"points": [
+"Oil has ranged from $72 to $114 since February.",
+"OPEC+ on Sunday pushed its 2027 quota decision to June."
+]
+},
+{
+"tab": "energy",
+"date": "2026-11-30",
+"title": "OPEC+ puts off 2027 output quotas until June",
+"summary": "OPEC+ ended its Sunday meeting without setting 2027 production targets, deferring the decision to 6 June 2027 or earlier and keeping current output levels, citing market uncertainty.",
+"src": "Washington Post",
+"url": "https://www.spokesman.com/stories/2026/nov/29/opec-fails-to-agree-on-2027-output-targets-amid-in/",
+"points": [
+"An independent capacity review was endorsed, with objections to be settled by end of March.",
+"Iraq disputes a capacity estimate of 4.92m b/d and wants a higher quota.",
+"An Iraqi official said Iraq could leave the group without an increase."
+],
+"why": "OPEC+ quota levels feed directly into Nigeria's oil revenue outlook."
+},
+{
+"tab": "energy",
+"date": "2026-11-30",
+"title": "Iran's IRGC claims two more tankers hit mines in Hormuz",
+"summary": "Iran's Revolutionary Guard navy claimed on Sunday that two more tankers struck mines in the Strait of Hormuz. US Central Command said it destroyed an Iranian vessel trying to lay mines; the tanker claims have not been independently confirmed.",
+"src": "ABC News",
+"url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+"points": [
+"One tanker was said to be north of Oman's Khasab port, the other in the east of the strait.",
+"No ship names or casualties were given.",
+"CENTCOM says shipping continues under US protection."
+]
+},
+{
+"tab": "energy",
+"date": "2026-11-30",
+"title": "Cheniere seeks approval for Sabine Pass Stage 5 site work",
+"summary": "US LNG exporter Cheniere asked the Federal Energy Regulatory Commission for permission to begin initial site preparation for its Sabine Pass Stage 5 expansion in Louisiana.",
+"src": "LNG Prime",
+"url": "https://lngprime.com/americas/cheniere-seeks-ok-to-begin-site-preparation-activities-for-sabine-pass-lng-expansion/200494/",
+"points": [
+"FERC approved the expansion project on 20 November.",
+"No cost or capacity figures were given in the report."
+]
+},
+{
+"tab": "tech",
+"date": "2026-11-30",
+"title": "SpaceX denies report that Iran used Starlink against US forces",
+"summary": "SpaceX called a Washington Post report \"patently false\" and demanded a retraction. The Post had said Elon Musk was told of unauthorised Starlink use linked to Iran.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+"points": [
+"The Post cited two anonymous sources and a classified report.",
+"The Pentagon told Reuters it was not aware of such a report.",
+"SpaceX says it has no evidence Iranian forces used Starlink."
+]
+},
+{
+"tab": "tech",
+"date": "2026-11-30",
+"title": "Nvidia reinstates Jensen Huang as chief executive",
+"summary": "Nvidia's board unanimously restored Jensen Huang as president, CEO and director, saying senior US officials had advised that his return poses no national security risk.",
+"src": "Nvidia (SEC filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+"points": [
+"Interim CEO Colette Kress stays on as CFO.",
+"An independent probe into a reported foreign intelligence effort targeting Huang continues.",
+"A new board committee will oversee export control and security risks."
+]
+},
+{
+"tab": "tech",
+"date": "2026-11-30",
+"title": "CrowdStrike agrees to buy Zscaler in $43.9bn all-stock deal",
+"summary": "Cybersecurity firm CrowdStrike will acquire Zscaler for about $43.9 billion in enterprise value, offering 1.135 CrowdStrike shares per Zscaler share.",
+"src": "Zscaler (SEC filing)",
+"url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+"points": [
+"The offer is about $260.41 per share, a 34% premium.",
+"Zscaler holders would own about 15.9% of the combined company.",
+"Closing is expected in the second half of CrowdStrike's fiscal 2028."
+]
+},
+{
+"tab": "elections",
 "date": "2026-11-29",
 "title": "Tinubu takes APC campaign to Enugu, pledges rail and gas projects",
 "summary": "At Saturday's APC presidential rally in Enugu, President Tinubu promised railway and gas infrastructure, urged South-East voters to collect their PVCs and said opposition parties have no plans for the country. Imo Governor Hope Uzodimma declared the South-East governors' support for his re-election.",
