@@ -56,6 +56,286 @@
 "posts": [
 {
 "tab": "elections",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "APC campaign council hits back at Obasanjo over one-term call",
+"summary": "Tinubu's campaign council on Friday rejected former President Obasanjo's call for the President to drop his re-election bid, calling the remarks political amnesia.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/politics/article/apc-campaign-council-attacks-obasanjo-over-call-for-tinubus-one-term-presidency/",
+"points": [
+"Obasanjo had urged both Tinubu and Atiku to withdraw and floated an Obi and Kwankwaso ticket.",
+"His Friday statement urged Nigerians to back a South-East candidate in 2027.",
+"The APC council said it was ironic for a two-term president to preach a single term.",
+"It cited the 2023 result at Obasanjo's polling unit in Abeokuta North: Tinubu 56, Obi 9."
+],
+"why": "Obasanjo's intervention is now drawing responses from all the main campaigns six weeks before the 16 January vote."
+},
+{
+"tab": "elections",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "ADC tells Obasanjo he cannot force Atiku out of the race",
+"summary": "The ADC presidential campaign council said Obasanjo is free to endorse anyone but has no power to order Atiku to quit the 2027 contest.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/2027-you-cant-force-atiku-out-of-the-race-adc-campaign-replies-obj/",
+"points": [
+"Statement issued by campaign spokesman Phrank Shaibu from Abeokuta on Friday.",
+"The council said Obasanjo is not God's spokesman and that Atiku will not be his pawn.",
+"It told Obasanjo to direct his appeal to Tinubu instead."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Atiku campaigns in Abeokuta, unveils $10bn stimulus fund plan",
+"summary": "ADC candidate Atiku Abubakar took his campaign to Abeokuta, Obasanjo's hometown, on Friday and announced a revolving fund for agriculture, manufacturing and small businesses.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/2027-atiku-takes-campaign-to-obasanjos-town/",
+"points": [
+"The proposed $10bn fund would lend through BOI, DBN, NIRSAL, microfinance banks and the credit guarantee company.",
+"Targets for 2031: manufacturing at 15% of GDP from about 8%, MSME access to credit at 40% from about 20%.",
+"He pledged targeted subsidies for fuel refined in Nigeria."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Obi holds Ekiti town hall, pledges economic recovery",
+"summary": "NDC presidential candidate Peter Obi told stakeholders in Ado-Ekiti on Thursday that jobs, poverty reduction and economic recovery would anchor his government.",
+"src": "Tribune",
+"url": "https://tribuneonlineng.com/2027-peter-obi-storms-ekiti-promises-economic-recovery-poverty-reduction/",
+"points": [
+"Obi urged voters to reject the APC and President Tinubu.",
+"Ekiti NDC chairman Musa Arogundade said the visit was a town hall, not the formal campaign launch.",
+"The party says it will soon publish its Ekiti campaign itinerary."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Court disqualifies Adebayo as SDP candidate; he says mandate intact",
+"summary": "A Federal High Court in Abuja ordered INEC not to recognise any SDP presidential candidate other than the one named by the Gabam-led faction in May. Adebayo has said his mandate remains intact.",
+"src": "Sahara Reporters",
+"url": "https://saharareporters.com/2026/12/01/2027-court-disqualifies-adebayo-sdp-presidential-candidate-orders-inec-recognise-rival",
+"points": [
+"Justice Salim Ibrahim delivered the judgment on Tuesday 1 December.",
+"The suit was filed by the Gabam-led faction against INEC; the faction backing Adebayo was joined as a defendant.",
+"Court reportedly linked the Gabam faction's nomination to Abimbola Atanda Hakeem.",
+"The judge struck out reliefs touching on the party's internal leadership."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "INEC says new upload check will block inconsistent results",
+"summary": "INEC chairman Joash Amupitan said the commission has upgraded its upload system so polling-unit results that fail arithmetic checks are stopped before reaching IReV.",
+"src": "The Eagle Online",
+"url": "https://theeagleonline.com.ng/2027-inec-deploys-system-to-block-election-results-with-inconsistent-figures/",
+"points": [
+"Results showing more votes than accredited voters will also be blocked.",
+"BVAS threshold cut from 1,250 to 850 voters per device; 57,000 new units bought.",
+"Over 1.41 million ad hoc staff to be recruited.",
+"Presidential and NASS polls are on 16 January; governorship polls on 6 February."
+]
+},
+{
+"tab": "economy",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Nigeria's PMI rises to 56.9, strongest growth in nearly five years",
+"summary": "The Stanbic IBTC Nigeria PMI climbed to 56.9 in November from 55.7 in October, its tenth straight month of improvement.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/04/report-economy-record-highest-productivity-growth-since-58-months-in-november/",
+"points": [
+"Output grew at the fastest pace in almost five years.",
+"Input cost inflation quickened for a fourth month, driven by fuel, transport and raw materials.",
+"Stanbic IBTC linked stronger demand to the early festive season."
+],
+"why": "Rising costs alongside stronger demand may feed into December prices."
+},
+{
+"tab": "economy",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "CBN's $4.8bn FX intervention slows naira's fall",
+"summary": "Increased dollar sales by the Central Bank have slowed the naira's depreciation, BusinessDay reports, with the currency up 3.6% so far this year.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/business-economy/article/cbns-4-8bn-intervention-slows-naira-depreciation/",
+"points": [
+"Intervention figure put at $4.8bn.",
+"Naira is 3.6% stronger year to date despite recent weakening."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "NUPRC says 788,000 bpd of oil is shut in across 63 fields",
+"summary": "The upstream regulator said more than 788,000 barrels a day sits shut in across 63 operators, as it pushes toward 2 million bpd by 2027.",
+"src": "Daily Trust via allAfrica",
+"url": "https://allafrica.com/stories/202612020258.html",
+"points": [
+"Oil and condensate output averages 1.78m bpd in 2026 so far, up from 1.38m bpd in 2022.",
+"Nine approved deepwater projects could add about 1m bpd within four to five years.",
+"As of October: 598 well re-entries, 147 new wells approved, 47 of 101 rigs active."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "NNPC backs $20bn in upstream deals to reach 2m bpd",
+"summary": "NNPC chairman Ahmadu Kida said the company has committed about $20bn to new upstream projects aimed at lifting output to 2 million barrels a day.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/nnpc-to-invest-20bn-in-upstream-operations-to-achieve-2mbpd/",
+"points": [
+"Kida spoke at the Valuechain annual lecture in Abuja on 1 December.",
+"NNPC reported profit after tax of N7.2trn for 2025.",
+"Average crude output was about 1.51m bpd in October, meeting the OPEC quota."
+]
+},
+{
+"tab": "power",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "NERC warns businesses may abandon the grid for alternatives",
+"summary": "NERC chairman Musiliu Oseni said persistent grid problems could push businesses to other energy sources, hurting the power market's finances.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/02/nigerias-power-grid-risks-losing-businesses-to-alternative-energy-nerc-warns/",
+"points": [
+"He spoke at the Q4 2026 industry stakeholders' meeting in Abuja.",
+"Called for more grid investment for industrial users and better DisCo customer service.",
+"16 of 17 states with their own regulators have joined the regulators' forum; Ogun is pending."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "US and European advisers hold talks on ending Ukraine war",
+"summary": "National security advisers from Britain, France and Germany met US envoys in Washington on ending the Russia-Ukraine war and postwar security in Europe.",
+"src": "AFP via Malay Mail",
+"url": "https://www.malaymail.com/news/world/2026/12/04/us-hosts-uk-french-and-german-officials-for-talks-on-ending-ukraine-war/245872",
+"points": [
+"Steve Witkoff and Jared Kushner led the US side; Kushner called it very constructive.",
+"The Europeans were due to meet Marco Rubio on Friday, per Axios.",
+"Europe insists it must be represented in security talks."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Trump says Putin unlikely to attend Florida G20 summit",
+"summary": "Trump said on Friday he does not expect Putin at the 14 to 15 December G20 summit at his Doral property, but Russia will send a top official.",
+"src": "AP",
+"url": "https://clickondetroit.com/news/politics/2026/12/04/trump-says-he-doesnt-expect-putin-to-attend-florida-g20-summit-but-russia-will-send-a-top-official",
+"points": [
+"Putin last attended a G20 in 2019.",
+"A bipartisan group of US lawmakers had urged Trump to withdraw the invitation."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Sadr supporters rally in Baghdad as PM pushes anti-corruption drive",
+"summary": "Large crowds gathered in Baghdad's Tahrir Square after Muqtada al-Sadr called for unified prayers backing reform.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad",
+"points": [
+"Sadr's sermon prayed for an Iraq free of smuggling but did not explicitly endorse PM Ali al-Zaidi.",
+"Al-Zaidi called for all weapons to be handed to the state."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Myanmar nationalists protest ICJ Rohingya genocide ruling",
+"summary": "Hundreds marched in Yangon and Mandalay on National Day against last month's International Court of Justice ruling against Myanmar.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling",
+"points": [
+"The ruling concerns the 2017 Rakhine crackdown on Rohingya.",
+"Min Aung Hlaing called it a one-sided accusation.",
+"A Rohingya activist alleged some marchers were paid or coerced."
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "AI chip stocks slide on report OpenAI missed revenue target",
+"summary": "Nvidia, CoreWeave and Nebius fell sharply in Friday trading after a Wall Street Journal report that OpenAI is behind its fourth-quarter revenue targets.",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+"points": [
+"Nvidia fell about 8% in the morning, also hit by a report it will again delay its 10-Q filing.",
+"CoreWeave and Nebius each dropped more than 8%.",
+"Nasdaq was down over 2% in late morning trade; final closing figures were not yet out at time of update."
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "US payrolls unexpectedly fall 6,000 in November",
+"summary": "US employers shed 6,000 jobs in November, well short of forecasts, according to Friday's Labor Department report.",
+"src": "Morningstar",
+"url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts",
+"points": [
+"Economists had expected job gains.",
+"Reports put the unemployment rate at 4.0%."
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "NGX sheds N34bn as decline extends to third session",
+"summary": "The Nigerian stock market closed slightly lower on Friday, with market value down about N34bn.",
+"src": "Investors King",
+"url": "https://investorsking.com/2026/12/04/ngx-investors-lose-n34bn-as-stock-market-extends-decline-for-third-consecutive-session/",
+"points": [
+"Third straight losing session.",
+"Dangote Refinery dominated turnover with N26.25bn traded."
+]
+},
+{
+"tab": "energy",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Hungary reviews Russian-backed Paks nuclear expansion",
+"summary": "Hungary's energy minister said the country has far more flexibility in its energy mix than in 2014 and will decide next year on the Rosatom-built Paks expansion.",
+"src": "Reuters via Arab News",
+"url": "https://www.arabnews.com/world/hungary-reassesses-russian-backed-paks-nuclear-project-amid-energy-shift-3015213",
+"points": [
+"The expansion is valued at 12.5bn euros; first concrete was poured in February.",
+"Existing Paks reactors are to run into the 2050s.",
+"Hungary plans to stop Russian pipeline gas imports from late 2027."
+]
+},
+{
+"tab": "tech",
+"date": "2026-12-04",
+"edition": "evening",
+"title": "Report: OpenAI revenue flat near $50bn annualised, below target",
+"summary": "The Wall Street Journal reported that OpenAI ended November at about $50bn in annualised revenue, roughly unchanged from two months earlier.",
+"src": "Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+"points": [
+"That is nearly 20% below the quarter's internal target, per people familiar.",
+"OpenAI has projected about $750bn of computing spend through 2030.",
+"The company is targeting a 2027 IPO."
+]
+},
+{
+"tab": "elections",
 "date": "2026-12-01",
 "title": "Opposition summit ends without a single presidential candidate",
 "summary": "The second opposition summit in Abuja on 30 November did not settle on one candidate to face President Tinubu. The parties instead agreed a looser coordinated posture and joint election-protection work.",
