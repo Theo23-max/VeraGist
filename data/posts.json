@@ -56,6 +56,448 @@
 "posts": [
 {
 "tab": "elections",
+"date": "2026-12-01",
+"title": "Opposition summit ends without a single presidential candidate",
+"summary": "The second opposition summit in Abuja on 30 November did not settle on one candidate to face President Tinubu. The parties instead agreed a looser coordinated posture and joint election-protection work.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/politics/article/opposition-summit-ends-in-deadlock-over-2027-presidential-candidate/",
+"points": [
+"Atiku (ADC), Obi (NDC), Makinde (APM), Adebayo (SDP) and Donald Duke attended, with ADC, NDC, APM, PDP, NNPP and SDP represented.",
+"Each party keeps acting on its own while cooperating on shared issues.",
+"Agreed a Joint Election Protection Committee to train agents, monitor polls and coordinate legal responses.",
+"Plans at least two nationwide joint rallies; no dates were set."
+],
+"why": "The presidential election is on 16 January 2027, so any opposition consolidation has little time left."
+},
+{
+"tab": "elections",
+"date": "2026-12-01",
+"title": "INEC rejects Obi's 'master rigger' remark about its chairman",
+"summary": "INEC described Peter Obi's comment about Chairman Joash Amupitan at the opposition summit as reckless and unsubstantiated. The NDC candidate had urged the opposition to confront the chairman about election readiness.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/top-news/929144-inec-rejects-peter-obis-master-rigger-remark-against-amupitan.html",
+"points": [
+"Statement issued on 30 November by Adedayo Oketola, spokesperson to the INEC chairman.",
+"INEC cited the Anambra, Ekiti and Osun governorship polls as evidence of impartiality.",
+"It pointed to Section 96 of the Electoral Act 2026, which bars abusive campaign language.",
+"INEC was due to meet political parties on 1 December."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-01",
+"title": "Atiku says court ruling on ADC leadership does not void his candidacy",
+"summary": "Atiku Abubakar said a Federal High Court judgment invalidating the ADC leadership does not stop him from contesting. He said the party has appealed.",
+"src": "Arise News",
+"url": "https://www.arise.tv/atiku-court-ruling-did-not-affect-my-2027-presidential-candidacy/",
+"points": [
+"Justice Peter Lifu nullified the David Mark and Rauf Aregbesola leadership and the processes that produced ADC candidates.",
+"The suit was filed by ADC Deputy National Chairman Nafiu Bala Gombe.",
+"Atiku said the case concerned party leadership, not his nomination.",
+"He alleged, without evidence in the report, that Minister Wike influenced the judiciary."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-01",
+"title": "Lawmakers and civil society question new INEC Form EEC8A",
+"summary": "At a National Assembly stakeholders session, groups and senators asked INEC to explain the legal basis of Form EEC8A, introduced to curb over-voting. INEC said it is an internal guideline already used in Ekiti and Osun.",
+"src": "Nigerian Observer",
+"url": "https://nigerianobservernews.com/2026/12/inec-faces-nass-backlash-over-new-election-form-ahead-of-2027-polls/",
+"points": [
+"The form is meant to verify accredited voter numbers at all 177,299 polling units.",
+"PLAC said the form is not recognised by the Electoral Act; Form EC8A remains the official result sheet.",
+"Senator Abdulaziz Yar’Adua and KDI asked for clarity and a reconciliation mechanism between the two forms.",
+"INEC Commissioner May Agbamuche said it was tested without problems in Ekiti and Osun."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-01",
+"title": "APC campaign in Makurdi as Akume and Gov. Alia reconcile",
+"summary": "At the APC presidential rally in Benue, President Tinubu, represented by VP Shettima, welcomed the truce between SGF George Akume and Governor Hyacinth Alia. Alia listed federal road projects in the state.",
+"src": "People & Politics",
+"url": "https://www.peopleandpolitics.net/2026/12/01/tinubu-campaigns-in-crises-torn-benue-dwells-more-on-economy-political-reunion-between-akume-alia/",
+"points": [
+"Tinubu said the economy is relatively better than when he took office in 2023.",
+"Akume urged Benue voters to back Alia; Alia pledged support for Tinubu.",
+"Alia cited about N955bn in federal road and bridge commitments in Benue."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-01",
+"title": "SDP's Adebayo says poverty and insecurity can end in four years",
+"summary": "SDP presidential candidate Adewole Adebayo told the opposition summit that a committed leadership could tackle poverty and insecurity within one term. He urged opposition leaders to put shared goals above personal ambition.",
+"src": "Punch (via Head Topics)",
+"url": "https://ng.headtopics.com/news/nigeria-can-end-poverty-insecurity-in-four-years-sdp-90319637",
+"points": [
+"Spoke on 30 November at the opposition summit in Abuja.",
+"Said cooperation should aim at improving lives, not only winning power.",
+"Argued other countries solved harder problems in shorter periods."
+]
+},
+{
+"tab": "economy",
+"date": "2026-12-01",
+"title": "Dangote Refinery starts trading on NGX after N2.8trn IPO",
+"summary": "Dangote Petroleum Refinery lists on the Nigerian Exchange main board today after an offer that raised about N2.8 trillion, roughly $2bn. The listing values the company at about N65.2 trillion.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/01/dangote-refinery-begins-trading-on-ngx-today-raises-2bn-from-ipo/",
+"points": [
+"Offer price was N525 per share; about 5.33 billion shares allotted after a 30% overallotment.",
+"125.46 billion ordinary shares admitted to the main board.",
+"About 3.6 million successful applicants from 123 countries.",
+"Applications reached 11.15 billion shares, nearly three times the original offer."
+],
+"why": "At about N65.2trn it would be the largest company on the exchange."
+},
+{
+"tab": "economy",
+"date": "2026-12-01",
+"title": "Tinubu approves new tax reliefs effective 1 January 2027",
+"summary": "Finance Minister Taiwo Oyedele signed three tax instruments approved by the President, covering VAT exemptions, withholding tax and digital services by foreign firms. They take effect from January after gazetting.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/30/tinubu-approves-fresh-tax-reliefs-to-cut-costs-support-businesses/",
+"points": [
+"VAT exemption extended to air, rail and water passenger transport, EVs, CNG and LPG vehicles; over 900 items covered.",
+"Withholding tax threshold for small company suppliers raised from N2m to N8m a month.",
+"Foreign digital firms earning N100m or more a year from Nigerian users brought into the tax net.",
+"Basic food, medicines, school fees and fertiliser remain zero-rated."
+]
+},
+{
+"tab": "economy",
+"date": "2026-12-01",
+"title": "Naira weakens to N1,381/$ at official market",
+"summary": "The naira lost about N13.93 on Monday to close at N1,381.29 per dollar in the official window, citing fresh FX supply strain. The parallel market rate held at about N1,435.",
+"src": "Business Post",
+"url": "https://businesspost.ng/economy/fresh-fx-supply-strain-weakens-naira-to-n1381-1-at-official-market/",
+"points": [
+"Previous close on Friday was N1,367.36/$.",
+"The drop was about 1.02% in one session.",
+"Analysts expect volatility from year-end demand and FX liquidity."
+]
+},
+{
+"tab": "economy",
+"date": "2026-12-01",
+"title": "Diaspora remittances reach $1bn a month, CBN sets $1.5bn goal",
+"summary": "CBN Governor Olayemi Cardoso said formal remittance inflows through money transfer operators have hit $1bn monthly. The bank now targets $1.5bn a month by mid-2027.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/27/nigerias-monthly-remittances-hit-1-billion-cbn-sets-new-1-5-billion-target/",
+"points": [
+"Announced at the CIBN Annual Bankers Dinner in Lagos.",
+"July 2026 inflows were $947m; January to July totalled $3.8bn, up 50.2% year on year.",
+"Cardoso credited FX reforms and wider use of formal channels."
+]
+},
+{
+"tab": "education",
+"date": "2026-12-01",
+"title": "JAMB opens 2027 UTME form sales on 3 December",
+"summary": "JAMB will begin selling 2027 UTME application documents on Thursday, 3 December, with registration at accredited CBT centres from 7 December.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/11/jamb-opens-2027-utme-registration-december-3/",
+"points": [
+"Candidates create a profile by texting their NIN to 55019 or 66019.",
+"An e-PIN follows profile creation.",
+"Biometric capture at a CBT centre is still required.",
+"Check the JAMB website for the closing date and fees."
+]
+},
+{
+"tab": "education",
+"date": "2026-12-01",
+"title": "ASUU Kano zone demands 3.5 months of withheld 2022 salaries",
+"summary": "ASUU in the Kano zone asked the Federal Government to pay salaries withheld after the 2022 strike and warned unresolved disputes could unsettle universities.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/news/article/asuu-demands-payment-of-3-5-months-withheld-salaries-warns-of-fresh-university-crisis/",
+"points": [
+"Zone coordinator Abdulrazaq Ibrahim spoke in Kano on 30 November.",
+"Union wants TETFund money kept for institutions rather than student loans.",
+"Alleged victimisation of lecturers at ADUSTECH Wudil and other state universities."
+]
+},
+{
+"tab": "education",
+"date": "2026-12-01",
+"title": "NASU begins three-day warning strike in Yobe tertiary schools",
+"summary": "Non-academic staff at Yobe State-owned tertiary institutions are on a warning strike from 1 to 3 December over welfare demands.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/nasu-to-begin-three-day-warning-strike-in-yobe",
+"points": [
+"Demands include the 65-year retirement age and a review of the CONTEDISS salary structure.",
+"Union also wants unpaid CONTTA and earned allowances settled.",
+"Led by NASU Yobe chairman Ali Usman."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-12-01",
+"title": "Nigeria pumped 1.68m bpd of crude and condensate in October",
+"summary": "NUPRC data show combined output dipped 1.7% from September but crude alone stayed just above the OPEC quota. The regulator also put 2025 average output at 1.615m bpd.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/11/oil-production-rises-6-2-to-1-615m-bpd-dangote-supply-jumps-25/",
+"points": [
+"October crude excluding condensate was 1.51m bpd, about 101% of the 1.5m bpd quota.",
+"September combined output was 1.71m bpd.",
+"Crude supplied to Dangote Refinery in 2025 rose 25.3% to 94.4 million barrels."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-12-01",
+"title": "NNPC cuts Abuja petrol price to N1,240 per litre",
+"summary": "NNPC retail stations in Abuja dropped petrol to N1,240 per litre, a N60 cut, undercutting MRS and other major marketers.",
+"src": "Legit.ng",
+"url": "https://www.legit.ng/business-economy/energy/1743557-nnpc-slashes-petrol-price-by-n60-litre-undercuts-aa-rano-filling-stations/",
+"points": [
+"Previous NNPC price was N1,300 set on 19 November.",
+"MRS sold at N1,295; AA Rano, Rainoil and Empire at N1,320 to N1,326.",
+"Cut follows a N99 price reduction by Dangote Refinery."
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-12-01",
+"title": "Oando shares hit 10% daily limit on Monday",
+"summary": "Oando Plc rose to the maximum daily gain of 10% to N43.85 in mid-day trading, its best showing in four months.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/11/30/oando-hits-maximum-10-gain-in-mid-day-trading",
+"points": [
+"The stock gained about 35% in a week from N32.50 on 23 November.",
+"Its 2026 low was N31.50 on 5 November.",
+"It opened 2026 at N40.20."
+]
+},
+{
+"tab": "power",
+"date": "2026-12-01",
+"title": "FG says N1.23trn of GenCo debt paid, balance due in 2027",
+"summary": "Power Minister Joseph Tegbe said the government has paid N1.23 trillion to generation companies after renegotiating legacy debt down to N3.3 trillion.",
+"src": "THEWILL",
+"url": "https://thewillnews.com/fg-pays-n1-23trn-gencos-debt-targets-full-settlement-by-2027-tegbe/",
+"points": [
+"Original debt of about N6trn was cut to N3.3trn in talks.",
+"About N2.07trn is still outstanding, targeted for 2027.",
+"Covers verified obligations from February 2015 to March 2025."
+],
+"why": "GenCos say unpaid invoices limit how much power they can supply."
+},
+{
+"tab": "power",
+"date": "2026-12-01",
+"title": "TCN commissions 120MVA Billiri substation and Gombe upgrade",
+"summary": "The Power Minister commissioned a new substation in Billiri, Gombe State, and transformer upgrades at the Gombe transmission station.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/11/24/fg-inaugurates-120mva-gombe-substation-upgrades-transformers/",
+"points": [
+"Billiri has 2x60MVA transformers linked to the Gombe-Zabana-Yola line.",
+"TCN says the Gombe upgrade serves over 70,000 more households in the North-east.",
+"Project was awarded in June 2021 and completed in June 2026."
+]
+},
+{
+"tab": "jobs",
+"date": "2026-12-01",
+"title": "INEC ad-hoc staff portal for 2027 polls closes 2 to 3 December",
+"summary": "INEC is recruiting temporary presiding officers, supervisors and technical staff for the 2027 elections through its INECPRES portal. Reports cite a 2 December deadline, with an extension to 3 December.",
+"src": "MSME Africa",
+"url": "https://msmeafricaonline.com/inec-opens-ad-hoc-recruitment-for-2027-general-elections-requirements-positions-and-how-to-apply/",
+"points": [
+"Deadline: 2 December 2026 on the portal; one report cites 11:59pm on 3 December. Apply early.",
+"Open to serving corps members, ex-corps members from 2024, some students and eligible civil servants.",
+"Applicants must not belong to or publicly support any party.",
+"Registration is free at pres.inecnigeria.org. Do not pay anyone."
+]
+},
+{
+"tab": "jobs",
+"date": "2026-12-01",
+"title": "ICSI Youth Fellowship for justice sector workers, deadline 8 January",
+"summary": "The Innocent Chukwuma Social Impact Youth Fellowship, run with Lagos Business School, is open to young Nigerians working on justice and human rights.",
+"src": "Opportunity Desk",
+"url": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+"points": [
+"Deadline: 8 January 2027.",
+"Ages 18 to 35 with at least two years of impact work in Nigeria.",
+"Includes training, mentoring and N1m seed funding for at least one project.",
+"Apply only at icsi.lbs.edu.ng. It is free; do not pay any agent."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-01",
+"title": "Estonia shuts Russian border crossings for at least six months",
+"summary": "Estonia closed its road and pedestrian crossings with Russia, including at Narva, citing a foiled arson plot it blames on Moscow. Russia denies involvement.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+"points": [
+"PM Kristen Michal said rail traffic could also be suspended.",
+"Interior Minister Igor Taro tied reopening to Russia ending the Ukraine war.",
+"Moscow called it a new Iron Curtain.",
+"About 760,000 crossings occurred at the border this year."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-01",
+"title": "Nine countries sign charter for new defence bank",
+"summary": "Canada, Albania, Belgium, Greece, Latvia, Luxembourg, Romania, Turkiye and Ukraine signed the founding charter of the Defence, Security and Resilience Bank in Luxembourg.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank",
+"points": [
+"Aims to raise about EUR100bn; about EUR4bn committed so far.",
+"Will offer cheap loans and guarantees for defence projects and suppliers.",
+"Headquarters in Canada with an office in Luxembourg; the UK has opted out."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-01",
+"title": "Poland's president vetoes bills easing abortion limits",
+"summary": "President Karol Nawrocki vetoed two bills that would have widened access to abortion and decriminalised helping someone obtain one. PM Donald Tusk said his government would seek another route.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion",
+"points": [
+"Nawrocki cited the constitutional right to life.",
+"Tusk's coalition lacks the three-fifths majority to override.",
+"The Sejm speaker plans to refer the issue to the Constitutional Tribunal."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-01",
+"title": "Bolivia deploys army as transport strike over diesel begins",
+"summary": "Bolivia sent troops nationwide to guard key infrastructure as transport unions began an open-ended strike over higher diesel prices.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike",
+"points": [
+"Unions say diesel rose from 17.95 to 20.57 bolivianos a litre.",
+"Defence Minister Ernesto Justiniano called the deployment preventative and urged dialogue.",
+"Blockades were expected in La Paz, El Alto and Cochabamba."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-01",
+"title": "US warns firms of worsening investment risks in China",
+"summary": "The State Department, Homeland Security and USTR issued a joint advisory on 30 November warning US companies about new Chinese rules affecting foreign businesses.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate",
+"points": [
+"Cites six Chinese decrees issued since April.",
+"Warns of possible asset seizures, exit bans and limits on moving supply chains.",
+"Comes two weeks before Trump is due to host Xi Jinping in Miami."
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-01",
+"title": "Wall Street rises Monday as tech stocks lead",
+"summary": "US stocks gained on Monday with the Nasdaq up 1.4%, the S&P 500 up 0.6% and the Dow up 0.1%, according to AP.",
+"src": "AP",
+"url": "https://www.clickondetroit.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/",
+"points": [
+"Broadcom and Micron led chip gains; Nvidia recovered to close up 1.4%.",
+"Anthropic shares rose 15.9%.",
+"Most investors expect the Fed to resume raising rates at next week’s meeting."
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-01",
+"title": "Asian shares mixed; Kospi jumps on record Korean exports",
+"summary": "Seoul's Kospi climbed 2.9% on Tuesday after South Korea reported record November exports, while Hong Kong and Shanghai slipped.",
+"src": "AP",
+"url": "https://www.clickondetroit.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/",
+"points": [
+"Korean November exports hit a record $121.64bn.",
+"Nikkei 225 rose 0.6%; Hang Seng fell 0.8%.",
+"US 10-year Treasury yield held at 4.94%."
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-01",
+"title": "Gold ends November with a third straight monthly fall",
+"summary": "Spot gold slipped 0.7% to about $3,628 an ounce on the last day of November as traders priced in a Fed rate hike.",
+"src": "Bloomberg via TradingView",
+"url": "https://www.tradingview.com/news/moneycontrol:235e8daec094b:0-gold-notches-another-monthly-loss-ahead-of-expected-rate-hike/",
+"points": [
+"Biggest November drop since 2016 and down about 15% this year.",
+"Markets price a quarter-point hike at the 9 December Fed meeting.",
+"Bloomberg Dollar Spot Index rose 0.2%."
+]
+},
+{
+"tab": "energy",
+"date": "2026-12-01",
+"title": "Eni, YPF and XRG take FID on $51bn Argentina LNG project",
+"summary": "ADNOC's XRG, Argentina's YPF and Italy's Eni approved the Argentina LNG project, which will use two floating liquefaction units off Rio Negro.",
+"src": "The National",
+"url": "https://www.thenationalnews.com/business/energy/2026/11/30/adnocs-xrg-moves-ahead-with-51-billion-argentina-lng-project/",
+"points": [
+"Capacity of 12 mtpa from two 6 mtpa FLNG units in the Gulf of San Matias.",
+"Gas comes from the Vaca Muerta basin through a corridor over 520 km long.",
+"Lenders are discussing up to $10bn of debt."
+]
+},
+{
+"tab": "energy",
+"date": "2026-12-01",
+"title": "Houthi drone hits Saudi gas plant, coalition reports limited fire",
+"summary": "The Saudi-led coalition said a Houthi drone struck a civilian gas plant in Khamis Mushait on Monday, causing a limited fire without affecting operations.",
+"src": "Gulf News",
+"url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886",
+"points": [
+"Coalition spokesman Maj. Gen. Turki Al Maliki gave the details on X.",
+"No civilian injuries were reported.",
+"Oil prices edged higher early Tuesday after ending November lower."
+]
+},
+{
+"tab": "tech",
+"date": "2026-12-01",
+"title": "Anthropic delays its next AI model by at least six weeks",
+"summary": "Anthropic said it will hold back its next model to strengthen security, saying it found and fixed over 18,000 internal security issues.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology",
+"points": [
+"Announced in a blog post on 30 November.",
+"Adds a two-week wait after training before a model is used to train others.",
+"CEO Dario Amodei urged Congress to allow halting models that become too powerful to contain."
+]
+},
+{
+"tab": "tech",
+"date": "2026-12-01",
+"title": "Nvidia unveils export compliance steps before Huang hearings",
+"summary": "Nvidia announced new national security and export compliance programmes as CEO Jensen Huang prepares for congressional hearings.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings",
+"points": [
+"Cloud resellers must verify the identity and location of users of its advanced chips.",
+"Nvidia says it will support congressional limits on chip transfers to countries of concern.",
+"Huang faces closed House hearings and a public Senate Banking hearing this week."
+]
+},
+{
+"tab": "tech",
+"date": "2026-12-01",
+"title": "Cursor is renamed Grok Build under SpaceX ownership",
+"summary": "SpaceX's AI unit merged Cursor's coding tools into a new brand, Grok Build, and released a rebuilt agents window in open beta.",
+"src": "Grok (company announcement)",
+"url": "https://grok.com/news/cursor-is-now-grok-build",
+"points": [
+"Follows the SpaceX acquisition of Cursor completed in August.",
+"Users must switch @Cursor mentions to @Build in Slack, GitHub and Jira from 7 December.",
+"New features include an Agents SDK and agents that keep running over SSH."
+]
+},
+{
+"tab": "elections",
 "date": "2026-11-30",
 "title": "INEC and APC disown website's 'results' from mock election",
 "summary": "INEC said a site called the Nigeria Election Intelligence System has no link to the commission and that the figures it posted from Saturday's mock exercise are false. The APC campaign also rejected the numbers, which showed one candidate ahead by more than five million votes.",
