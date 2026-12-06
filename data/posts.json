@@ -55,6 +55,197 @@
 ],
 "posts": [
 {
+"tab": "tech",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Nvidia delays quarterly filing amid board probe",
+"summary": "Nvidia said it cannot file its quarterly report on time while an independent board investigation continues, and flagged earlier internal-control conclusions as unreliable.",
+"src": "Investing.com via Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html",
+"points": [
+"The probe, begun November 8, covers CEO Jensen Huang and a former executive and includes possible export-control issues.",
+"Nvidia said it plans to file within the allowed extension period.",
+"Shares fell 7.81% on Friday."
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Fed expected to raise rates on Wednesday, testing stock rebound",
+"summary": "Futures pricing points to a near-certain quarter-point Fed hike at its final 2026 meeting this week, Reuters reports.",
+"src": "Reuters via BusinessDay",
+"url": "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/",
+"points": [
+"The Fed held rates at 3.75%-4% in October after a September hike.",
+"October core PCE inflation was 3.3% year on year.",
+"US CPI is due Thursday and Broadcom reports Wednesday."
+],
+"why": "Higher US rates tend to pull capital from emerging markets like Nigeria."
+},
+{
+"tab": "markets",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Wall Street falls on Friday as Nvidia drags; S&P 500 at 7,297",
+"summary": "US stocks closed lower on Friday, led by AI shares, while bond yields eased after a weak jobs report.",
+"src": "AP via Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+"points": [
+"S&P 500 fell 1.5% to 7,297.07; Dow fell 0.8% to 50,760.79.",
+"Nasdaq dropped 2.4% to 24,186.78.",
+"For the week the S&P 500 was nearly flat and the Nasdaq up 0.2%."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Ukraine reaches deal with IMF on $1.6bn tranche",
+"summary": "Ukraine and the IMF agreed a $1.6 billion disbursement after a month of talks on its $8.1 billion programme, pending board approval.",
+"src": "Kyiv Independent",
+"url": "https://kyivindependent.com/ukraine-reaches-deal-on-1-6-billion-imf-tranche-as-negotiations-conclude/",
+"points": [
+"PM Serhii Koretskyi said board approval is expected in the coming weeks.",
+"Ukraine has received about $2.2bn under the programme so far.",
+"Bloomberg cited IMF estimates of a $30-35bn funding gap in 2027."
+]
+},
+{
+"tab": "world",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Iran says five oil tankers caught fire in Strait of Hormuz",
+"summary": "Iran's IRGC navy said five tankers caught fire in the eastern Strait of Hormuz on Saturday, accusing them of route and cargo violations, according to Iranian state media.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+"points": [
+"UKMTO reported four incidents off the UAE on Friday and Saturday.",
+"One tanker was hit by an unknown projectile 18 nautical miles east of Fujairah; the fire was put out and crew were safe.",
+"Iran's foreign minister said negotiations were the only way forward."
+],
+"why": "Hormuz disruption feeds directly into oil prices and Nigeria's crude revenue."
+},
+{
+"tab": "jobs",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Atiku unveils plan targeting 5 million jobs a year",
+"summary": "ADC candidate Atiku Abubakar presented a jobs and enterprise agenda titled From Potential to Paycheque at a rally in Ibadan.",
+"src": "ThisDay via allAfrica",
+"url": "https://allafrica.com/stories/202612040021.html",
+"points": [
+"It targets up to 5 million jobs yearly, at least 55% for women and youth.",
+"Funding includes a $250m venture fund and $1bn in affordable credit.",
+"A revived apprenticeship scheme would take 800,000 to 1 million people a year."
+]
+},
+{
+"tab": "power",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Osogbo-Ikeja West line restored, to add 300-350MW to Lagos",
+"summary": "Power Minister Joseph Tegbe said the Osogbo-Ikeja West transmission line, down since an April tower collapse, was restored on December 1.",
+"src": "Daily Trust via allAfrica",
+"url": "https://allafrica.com/stories/202612040020.html",
+"points": [
+"Tegbe said Lagos residents should see the impact within days.",
+"He reported over 1,400MW of transmission capacity via Bauchi, Gombe, Kano and Katsina substations.",
+"Another 480MW is planned through the New Abeokuta substation.",
+"A 660MW coal plant was flagged off in Enugu on December 1."
+],
+"why": "More transmission into Lagos could ease outages in the country's biggest load centre."
+},
+{
+"tab": "economy",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Naira weakens to N1,391/$ as FX turnover jumps 172%",
+"summary": "The naira lost N7 on Thursday to close at N1,391 per dollar at the official window, its biggest one-day fall since November 19, per CBN data.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/04/naira-weakens-to-n1391-despite-172-jump-in-fx-turnover/",
+"points": [
+"Interbank turnover rose to $241.11m from $88.66m a day earlier.",
+"The naira lost 2.53% in November, its worst month of 2026.",
+"CBN Governor Cardoso linked some pressure to seasonal and election spending."
+]
+},
+{
+"tab": "economy",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "NESG: business activity slows for second month in November",
+"summary": "The NESG Business Confidence Monitor shows Nigeria's current business performance index fell to 112.2 in November from 115.4 in October, though all sectors stayed in expansion.",
+"src": "THEWILL",
+"url": "https://thewillnews.com/nigerias-business-activity-slows-for-second-month-as-operating-costs-weigh-on-firms/",
+"points": [
+"Agriculture fell to 101.7 and manufacturing to 101.9.",
+"Cost of doing business index was 51.9, improving from October but below 100.",
+"Future expectations index eased to 129.9 from 130.8.",
+"Firms cited finance access, power supply, rents and insecurity as constraints."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "NDI warns of credibility risks ahead of January 16 polls",
+"summary": "The US-based National Democratic Institute ended a five-day pre-election mission saying the 2027 elections face credibility risks and calling for urgent, transparent action.",
+"src": "P.M. News",
+"url": "https://pmnewsnigeria.com/2026/12/05/ndi-warns-of-credibility-risks-qhead-of-nigerias-2027-elections/",
+"points": [
+"The mission ran December 1 to 5, led by former Mozambique President Joaquim Chissano.",
+"It said insecurity now affects all six geopolitical zones and confidence in INEC is very low.",
+"It flagged voter registrations with AI-generated photos; INEC has purged about four million names and suspended 54 staff."
+],
+"why": "Observer findings shape public trust in the vote six weeks out."
+},
+{
+"tab": "elections",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Obi and Kwankwaso take NDC campaign to Kebbi",
+"summary": "NDC presidential candidate Peter Obi and running mate Rabiu Kwankwaso held a town hall in Birnin Kebbi, pledging action on insecurity and education.",
+"src": "Arise News",
+"url": "https://www.arise.tv/obi-kwankwaso-take-2027-campaign-to-kebbi-promise-action-on-insecurity-education/",
+"points": [
+"The town hall held on Wednesday, December 2, in Birnin Kebbi.",
+"Obi said tackling insecurity in the North and elsewhere would be a priority.",
+"Kwankwaso said an NDC government would put education first.",
+"They asked residents to back NDC governorship candidate Faruku Mukhtar Hippo."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Atiku urges Ibadan supporters to reject violence and guard their votes",
+"summary": "ADC presidential candidate Atiku Abubakar told a rally at Mapo Hall, Ibadan, that Nigerians should choose their leaders without force or threats.",
+"src": "The Sun",
+"url": "https://thesun.ng/2027-atiku-in-ibadan-warns-against-political-violence/",
+"points": [
+"The rally held on Thursday at Mapo Hall, Ibadan.",
+"Atiku asked supporters to stay at polling units and follow collation at LGA and state centres.",
+"He thanked Governor Makinde, the APM candidate, for allowing ADC use of the hall."
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-06",
+"edition": "evening",
+"title": "Tinubu pledges to revive Delta seaports at Asaba rally",
+"summary": "Speaking through Vice President Shettima at the APC presidential rally in Asaba on Saturday, President Tinubu promised quick action on Delta State's seaports if re-elected.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/life/article/tinubu-pledges-expedited-attention-to-reviving-seaports-in-delta-if-re-elected/",
+"points": [
+"The pledge covers ports at Warri, Sapele, Koko and Burutu.",
+"The rally held at Stephen Keshi Stadium, Asaba.",
+"He linked the plan to completing the Lagos-Calabar Coastal Highway.",
+"He urged Nigerians to keep the peace before, during and after the polls."
+],
+"why": "Ports revival is a key economic promise for the Niger Delta in the APC campaign."
+},
+{
 "tab": "elections",
 "date": "2026-12-04",
 "edition": "evening",
