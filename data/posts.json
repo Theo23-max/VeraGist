@@ -2604,6 +2604,232 @@
 "Amodei said a global slowdown is more realistic",
 "He pointed to export controls, anti-distillation efforts and lab security as tools"
 ]
+},
+{
+"tab": "elections",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Crowds welcome Atiku in Benin ahead of ADC presidential rally in Edo",
+"summary": "ADC supporters thronged Benin Airport on Tuesday as presidential candidate Atiku Abubakar arrived for the party's campaign in Edo State.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/regional/south-south-regional/931032-supporters-besiege-benin-airport-as-atiku-arrives-for-adc-presidential-rally.html",
+"points": [
+"Atiku landed at about 2:18 p.m. and was received by former Edo governor John Odigie-Oyegun and state party leaders",
+"The ADC state campaign DG Kenneth Imansuangbon and state chairman Tony Alile were present",
+"From the airport, Atiku went to the palace of the Oba of Benin, Ewuare II"
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "At Umuahia rally, Shettima says Obi has no path to victory",
+"summary": "Vice President Kashim Shettima, speaking at the APC presidential rally in Umuahia, Abia State, said NDC candidate Peter Obi cannot win in 2027 and accused ADC's Atiku Abubakar of running for personal gain.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/08/shettima-no-path-way-to-presidency-for-obi-atiku-is-contesting-to-sustain-lifestyle/",
+"points": [
+"Shettima claimed the NDC has no candidates in 40 constituencies",
+"He noted the APC won only 8,914 votes (2.4%) in Abia in 2023",
+"He said work on the Tinubu-approved Southeast Gas Pipeline would start in March 2027"
+],
+"why": "Opposition parties have not yet responded in the report; claims are Shettima's own."
+},
+{
+"tab": "elections",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Obi and Kwankwaso release NDC manifesto, keep one-term pledge",
+"summary": "NDC presidential candidate Peter Obi and running mate Rabiu Kwankwaso unveiled an 80-page manifesto and repeated their promise to serve only one four-year term if elected.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/931011-2027-peter-obi-kwankwaso-unveil-manifesto-maintain-one-term-pledge.html",
+"points": [
+"The document is titled 'The Obi-Kwankwaso Plan for Government, 2027-2031'",
+"It is built on 12 pillars and 10 guiding convictions",
+"The NDC had earlier said it delayed release over fears rivals would copy its proposals"
+]
+},
+{
+"tab": "elections",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "SDP faction forms committee to pick a presidential candidate",
+"summary": "A faction of the SDP led by Alfa Mohammed set up a committee to recommend a presidential candidate, saying the party has none for 2027 and warning Adewole Adebayo to stop presenting himself as its flagbearer.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/sdp-crisis-faction-sets-up-cttee-to-endorse-presidential-candidate/",
+"points": [
+"The committee is chaired by Lawan Funtua, with Aniekan Obot as secretary",
+"The faction's communique accused five opposition figures, including Atiku and Obi, of undermining the election",
+"Adebayo's camp has been campaigning as the SDP candidate"
+]
+},
+{
+"tab": "economy",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Business activity grows for sixth month as CBN PMI rises to 54.3",
+"summary": "The CBN composite PMI rose to 54.3 points in November from 53.2 in October, showing expansion for a sixth straight month.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/08/nigerias-business-activity-expands-for-sixth-straight-month-as-pmi-rises-to-54-3-points/",
+"points": [
+"Industry and agriculture each scored 55.1; services rose to 52.9",
+"26 of 32 subsectors grew, six contracted",
+"Input price index rose to 64.9 and output prices to 59.9"
+],
+"why": "A reading above 50 signals expansion, though rising input prices point to cost pressure."
+},
+{
+"tab": "economy",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Naira posts first December gain, closes at N1,389/$",
+"summary": "The naira firmed slightly to N1,389 per dollar at the official market on Monday, its first gain this month after three days of losses.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/08/naira-records-first-december-appreciation-after-weakening-on-three-trading-days/",
+"points": [
+"The gain was N2 (about 0.14%) from N1,391/$ on December 4",
+"The naira is still about N9 weaker than its November close of N1,380/$",
+"The day's range was N1,386.80 to N1,395"
+]
+},
+{
+"tab": "economy",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Nigeria's Q3 trade hits N44.93tn as exports rise 19%",
+"summary": "NBS data show Nigeria's merchandise trade reached N44.93 trillion in Q3 2026, with exports of N27.25 trillion making up about 61% of the total.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/08/spain-togo-lead-nigerias-n27-trillion-export-trade-in-q3-2026/",
+"points": [
+"Total trade rose 12.98% from N39.77 trillion a year earlier",
+"Imports were N17.68 trillion",
+"Spain (N3.31tn, mostly crude) and Togo (N2.75tn, all non-crude) were the top export destinations"
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Petrol import bill rises to N1.35tn in Q3, up 4.55%",
+"summary": "Nigeria spent about N1.35 trillion importing petrol in Q3 2026, up 4.55% on the same quarter of 2025, according to NBS trade data.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/08/nigeria-spends-n1-35-trillion-on-petrol-imports-in-q3-2026-up-4-55-year-on-year/",
+"points": [
+"Spending jumped about 41% from N952 billion in Q2 2026",
+"Dangote Refinery raised daily petrol supply 12% to 31.89 million litres in October",
+"Petrol imports rose 47% to 15 million litres per day in the same month"
+]
+},
+{
+"tab": "oilgas",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Dangote Refinery signs fuel supply deal with DR Congo",
+"summary": "Dangote Refinery agreed to supply petroleum products to the Democratic Republic of Congo, in a deal worth over $60 million at the start.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/dangote-refinery-signs-oil-supply-deal-with-dr-congo/",
+"points": [
+"The deal could grow to about $200 million under a proposed long-term pact covering southern DRC",
+"Aliko Dangote said the group plans a mining investment of about $15 billion",
+"DRC Vice Prime Minister Daniel Mukoko Samba welcomed the agreement"
+]
+},
+{
+"tab": "power",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Nigeria readies for West African power market Phase II in 2027",
+"summary": "TCN and NISO said Nigeria is prepared for the early-2027 launch of Phase II of the West African regional electricity market, which could open new export revenue.",
+"src": "BusinessDay",
+"url": "https://businessday.ng/energy/power/article/nigeria-eyes-export-revenue-as-tcn-niso-signal-readiness-for-west-african-power-market/",
+"points": [
+"Nigeria accounts for about a third of regional power transactions, TCN said",
+"Nigeria, Niger and parts of Benin and Togo are targeted for grid synchronisation by Q1 2027",
+"A second Lagos-Sakete line is listed as a priority"
+]
+},
+{
+"tab": "jobs",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Unions set Friday deadline over unpaid N70,000 transport allowance",
+"summary": "The NLC, JNPSNC trade union side and JOHESU gave the federal government until Friday, December 11 to start paying the N70,000 transport allowance to federal workers, threatening a nationwide shutdown.",
+"src": "The Sun",
+"url": "https://thesun.ng/labour-threatens-nationwide-strike-over-unpaid-%E2%82%A670000-allowance",
+"points": [
+"The unions say four months of arrears fall due in December",
+"They also want 19 months of health workers' allowance arrears paid in three instalments",
+"The bulletin was issued on Sunday, December 6"
+]
+},
+{
+"tab": "world",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Trump says US no longer needs to deal with Iran; Tehran seeks 'real peace' deal",
+"summary": "US President Donald Trump said Washington does not need to deal with Iran anymore, while Iran's foreign minister Abbas Araghchi called for a deal that ensures lasting peace.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+"points": [
+"Iran says the Strait of Hormuz could reopen within two days if the US meets seven conditions",
+"The UN Security Council voted 11 to 2 to hold a meeting on Iran's nuclear programme",
+"The US has tightened sanctions and extended its blockade to Iran's land supply routes"
+]
+},
+{
+"tab": "markets",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Wall Street edges up early as tech recovers before Fed decision",
+"summary": "US stocks opened slightly higher on Tuesday as large tech firms recovered, with markets expecting a 25-basis-point Fed rate hike on Wednesday.",
+"src": "Reuters via Investing.com",
+"url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098",
+"points": [
+"At 10:07 a.m. ET the S&P 500 was at 7,235.49 (+0.18%) and Nasdaq at 23,914.91 (+0.37%)",
+"The Dow was up 0.15% at 50,494.79",
+"Nvidia had fallen more than 16% over the previous four sessions"
+],
+"why": "Closing US figures were not yet available at the time of this update."
+},
+{
+"tab": "markets",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "NGX falls 0.45% as investors lose N1.02tn; Dangote Refinery dips",
+"summary": "The NGX All-Share Index fell 0.45% to 235,347.49 on Tuesday, a second day of losses, cutting market value by N1.02 trillion.",
+"src": "Okay News",
+"url": "https://www.okaynews.com/ngx-nigerian-stocks-december-8-2026-market-close/",
+"points": [
+"Market capitalisation closed at N228.64 trillion",
+"Dangote Refinery fell 2.93% to N563.20 while MTN Nigeria rose 9.58% to N789",
+"UPDC REIT led gainers (+9.85%); Academy Press led losers (-9.78%)"
+]
+},
+{
+"tab": "energy",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "Oil falls for fourth day as surplus worries outweigh Hormuz risk",
+"summary": "Oil prices slipped for a fourth straight session, with Brent at $89.59 a barrel and WTI at $81.22, their lowest in nearly two weeks.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+"points": [
+"Brent was down 0.33% and WTI down 0.44%",
+"Concerns about a supply surplus are weighing on prices despite Gulf shipping disruptions"
+]
+},
+{
+"tab": "tech",
+"date": "2026-12-08",
+"edition": "evening",
+"title": "OpenAI, Microsoft and Nvidia back standards to make AI agents portable",
+"summary": "OpenAI, Microsoft, Nvidia and Notion backed an open letter on letting businesses move AI agent 'context' between platforms more easily.",
+"src": "CIO",
+"url": "https://www.cio.com/article/4257901/openai-microsoft-nvidia-push-standards-to-let-enterprises-switch-ai-agents-more-easily.html",
+"points": [
+"The effort builds on existing standards such as Model Context Protocol, AGENTS.md and Agent Skills",
+"No timeline for new standards was given",
+"Some context, such as past conversations and memories, may not be transferable"
+]
 }
 ]
 }
