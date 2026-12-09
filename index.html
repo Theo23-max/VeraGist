@@ -83,6 +83,8 @@ details[open] .tap::after{transform:rotate(-135deg) translateY(-1px)}
 .read{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;font:700 14px "Plus Jakarta Sans",sans-serif;padding:11px 16px;border-radius:10px;margin-bottom:10px;min-height:44px}
 @media (prefers-reduced-motion:reduce){.tap::after{transition:none}}
 .ed{margin:18px 0 2px;display:flex;align-items:center;gap:10px;font:700 13px "Plus Jakarta Sans",sans-serif;color:var(--red)}.ed::after{content:"";flex:1;height:1px;background:var(--line)}
+.older{display:block;width:100%;margin:22px 0 8px;min-height:44px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--red);font:700 14px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.older:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 footer{border-top:1px solid var(--line);padding:22px max(5vw,16px) 40px;font-size:13px;color:var(--mut)}
 footer p{max-width:860px;margin:0 auto 8px}
 @media(max-width:600px){.date{text-align:left}.right{align-items:flex-start}.story{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}.pic{width:52px;height:52px}details.story summary{grid-template-columns:52px minmax(0,1fr);gap:4px 12px}.panel{margin-left:0}.pic svg{width:28px;height:28px}}
@@ -109,6 +111,8 @@ footer p{max-width:860px;margin:0 auto 8px}
 <script>
 {
 let data = null;
+const RECENT_DAYS = 2;
+let showAll = false;
 const root = document.documentElement;
 const sun = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
 const moon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
@@ -173,17 +177,23 @@ function renderList(cur){
         (u ? '<a class="read" href="'+esc(u)+'" target="_blank" rel="noopener">Read the full story on '+esc(p.src)+'</a>' : '')+
         '<div class="src">'+src+'</div></div></details>';
 };
-  $('list').innerHTML = Object.keys(days).sort().reverse().map(d => {
+  const allDays = Object.keys(days).sort().reverse();
+  const shown = (q || showAll) ? allDays : allDays.slice(0, RECENT_DAYS);
+  const hidden = allDays.length - shown.length;
+  $('list').innerHTML = shown.map(d => {
     const groups = ['evening','morning'].map(ed => [ed, days[d].filter(p => edOf(p) === ed)]).filter(g => g[1].length);
     return '<section class="day"><div class="dayhead"><h2>'+esc(fmtDate(d))+'</h2>'+(d===lagosISO()?'<span class="today">Today</span>':'')+'</div>'+
       groups.map(([ed, list]) => '<div class="ed"><span>'+(ed === 'evening' ? 'Evening update' : 'Morning update')+'</span></div>'+list.map(card).join('')).join('')+
       '</section>';
-  }).join('');
+  }).join('') + (hidden > 0
+    ? '<button class="older" id="older" type="button">Show earlier days ('+hidden+' more)</button>'
+    : (showAll && !q && allDays.length > RECENT_DAYS ? '<button class="older" id="older" type="button">Show recent days only</button>' : ''));
 }
 
 $('sections').addEventListener('click', e => { const b = e.target.closest('[data-sec]'); if(!b) return; const s = data.sections.find(x => x.id === b.dataset.sec); location.hash = s.tabs[0].id; });
 $('tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if(!b) return; location.hash = b.dataset.tab; });
-window.addEventListener('hashchange', () => { $('q').value = ''; render(); });
+window.addEventListener('hashchange', () => { $('q').value = ''; showAll = false; render(); });
+$('list').addEventListener('click', e => { if(!e.target.closest('#older')) return; showAll = !showAll; renderList(); if(!showAll) window.scrollTo({top:0}); });
 $('q').addEventListener('input', () => renderList());
 
 fetch('data/posts.json?v=' + Date.now())
