@@ -3508,6 +3508,147 @@
 "The SEC, Justice Department, Commerce Department and state authorities are investigating.",
 "The disclosures came in Nvidia's delayed quarterly report."
 ]
+},
+{
+"tab": "elections",
+"title": "ADC alleges blocked roads and gunfire ahead of Atiku's Port Harcourt rally",
+"summary": "The ADC presidential campaign council alleged that allies of FCT Minister Nyesom Wike barricaded roads to its Port Harcourt rally on Saturday. The claims are the party's and were not independently verified in the report.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/rivers-rally-adc-alleges-plot-to-stop-atiku-amaechi-cries-out-over-gunfire/",
+"points": [
+"Campaign spokesman Phrank Shaibu alleged gunfire, intimidation of supporters and damage to vehicles, and said local government chairmen were involved.",
+"The party questioned an emergency sanitation exercise declared for the rally day, saying it was used to restrict movement.",
+"ADC asked the Inspector-General of Police to remove the barricades and investigate, and said the rally for Atiku Abubakar and Rotimi Amaechi would go ahead."
+],
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "Shettima leads APC presidential campaign rally in Ilorin",
+"summary": "Vice President Kashim Shettima led the APC's presidential campaign rally at Metropolitan Square, Ilorin, on Saturday alongside Kwara Governor AbdulRahman AbdulRazaq.",
+"src": "Nigerian Eye",
+"url": "https://www.nigerianeye.com/2026/12/2027-apc-holds-presidential-campaign.html",
+"points": [
+"Shettima headed the Renewed Hope campaign delegation to Kwara State.",
+"Kwara APC chairman Sunday Fagbemi urged supporters to vote APC at all levels and to shun violence.",
+"Fagbemi argued that electing opposition lawmakers alongside an APC president could slow the administration's agenda."
+],
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "INEC lists 311 observer groups for the 2027 elections",
+"summary": "INEC released a list of 311 domestic and foreign groups recommended for accreditation to observe the 2027 general elections.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/11/inec-unveils-311-accredited-observers-ahead-of-2027-elections/",
+"points": [
+"The list, released on December 10, has 290 domestic and 21 international groups.",
+"Domestic groups include Yiaga Africa, TMG, CDD, CLEEN Foundation and the Situation Room; foreign ones include the EU, IFES, NDI and IRI.",
+"Presidential and National Assembly polls hold on January 16, 2027, with governorship and state assembly polls on February 6."
+],
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "Naira slides to N1,530/$ at parallel market on festive demand",
+"summary": "The naira weakened past N1,500 to N1,530 per dollar at the parallel market, from N1,480 a week earlier, as year-end FX demand rose.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/12/naira-depreciates-to-n1530-1-at-parallel-market-as-festive-fx-demand-mounts/",
+"points": [
+"The official NFEM weighted average was N1,396.49/$ on Friday, against N1,395.29 on Thursday.",
+"The gap between official and parallel rates widened to N133.50, about 9.6%.",
+"The official rate has moved from N1,380.55 on December 1 to N1,396.49 on December 11."
+],
+"why": "A wider gap between official and street rates raises import and living costs for many households.",
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "oilgas",
+"title": "NNPC report puts October crude output at 1.44m bpd as sales rise",
+"summary": "NNPC's October monthly report shows crude output of 1.44 million barrels per day, slightly down from September, while total oil sales climbed.",
+"src": "OilPrice.com",
+"url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
+"points": [
+"Crude output was 1.44m bpd in October versus 1.45m bpd in September; condensate fell to 230,000 bpd from 240,000 bpd.",
+"Combined crude, condensate and NGL sales rose to 26.86m barrels of oil equivalent from 25.38m.",
+"NNPC executive VP Udy Ntia said Nigeria aims to reach 2m bpd of crude output by 2027."
+],
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Netanyahu urged Eisenkot to strike Iran at handover, Israeli TV reports",
+"summary": "Israel's Channel 12 reported that outgoing prime minister Benjamin Netanyahu pressed his successor Gadi Eisenkot to attack Iran immediately during a two-hour handover meeting on Friday.",
+"src": "Middle East Eye",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately",
+"points": [
+"Per the report, Netanyahu offered political backing for a strike but presented no new intelligence that changed Eisenkot's view.",
+"National Security Council chief Shmuel Ben-Ezra also attended the meeting.",
+"Eisenkot has called Iran a strategic threat but criticised Netanyahu's lack of strategy."
+],
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "US ties Saudi nuclear deal to Abraham Accords, WSJ reports",
+"summary": "The Wall Street Journal reported that President Trump is holding off on a civil nuclear deal with Saudi Arabia until the kingdom joins the Abraham Accords.",
+"src": "Times of Israel",
+"url": "https://www.timesofisrael.com/liveblog-december-12-2026/",
+"points": [
+"A senior US official was quoted as saying finalising the deal depends on Saudi Arabia joining the accords.",
+"The report comes days after Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister."
+],
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "markets",
+"title": "Wall Street ends rough week mixed; Nasdaq up 1.1% Friday",
+"summary": "US stocks closed mixed on Friday after Thursday's sell-off, with chip stocks lifting the Nasdaq while all main indexes posted weekly losses.",
+"src": "AP via Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+"points": [
+"S&P 500 rose 0.3% to 7,066.17; the Dow fell 0.3% to 48,993.88; the Nasdaq gained 1.1% to 23,587.96.",
+"For the week the S&P 500 lost 3.2%, the Dow 3.5%, the Nasdaq 2.5% and the Russell 2000 4.6%.",
+"Airlines led gains as Brent crude fell to a four-month low."
+],
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "energy",
+"title": "Brent ends week down 7.5% at $84.77, lowest since August",
+"summary": "Oil prices closed Friday sharply lower, with both benchmarks losing more than 7% for the week on hopes of de-escalation over Iran.",
+"src": "EnergyNow",
+"url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+"points": [
+"Brent settled at $84.77, down 6% on the day; WTI closed at $77.20, down 5.75%.",
+"US commercial crude stocks rose 2.4m barrels and gasoline stocks 4.4m barrels.",
+"The IEA now sees a 2027 supply surplus of about 2.5m bpd, down from 3.8m."
+],
+"why": "Brent's price feeds directly into Nigeria's oil revenue and budget assumptions.",
+"date": "2026-12-12",
+"edition": "evening"
+},
+{
+"tab": "tech",
+"title": "Broadcom jumps 8.7% on strong Q4 results and higher AI guidance",
+"summary": "Broadcom shares rose 8.7% on Friday after fiscal fourth-quarter revenue nearly doubled and the company guided higher for the next quarter.",
+"src": "The Motley Fool via Yahoo Finance",
+"url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-225002037.html",
+"points": [
+"Q4 revenue rose 97% year on year to $35.4bn for the quarter ended November 1.",
+"Broadcom guided Q1 revenue of $38.7bn, about double a year earlier.",
+"The quarterly dividend was raised 11% to $0.72 per share; the stock closed at $350.80."
+],
+"date": "2026-12-12",
+"edition": "evening"
 }
 ]
 }
