@@ -55,6 +55,93 @@
 ],
 "posts": [
 {
+"tab": "elections",
+"title": "Rivers police say they found no evidence of attack on Atiku at ADC rally",
+"summary": "Rivers State police said their enquiries found nothing to back the ADC's claim of an attempt on Atiku Abubakar's life during Saturday's rally in the state. The ADC had alleged the attack after road obstructions disrupted access to the venue.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/932123-2027-politics-watch-barricades-in-rivers-polling-agent-shortfalls-apcs-coalition-limits.html",
+"points": [
+"The ADC alleged an attempt on its presidential candidate's life at the Rivers rally; this remains an allegation.",
+"Police gave their response in a statement on Sunday.",
+"The ADC also reported two supporters died on the way to the venue; police did not address those deaths and neither claim has been independently confirmed."
+],
+"date": "2026-12-13",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "INEC portal for presidential polling agents closed on December 10",
+"summary": "INEC's platform for parties to submit polling agents for the presidential and National Assembly polls closed at 11:59 p.m. on Thursday, December 10, with no extension known to the commission's spokesperson.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/932123-2027-politics-watch-barricades-in-rivers-polling-agent-shortfalls-apcs-coalition-limits.html",
+"points": [
+"INEC's Victoria Etta-Messi said she was not aware of any extension.",
+"Submissions for governorship and State Assembly polls remain open until January 6, 2027.",
+"An unnamed ADC official told Sunday PUNCH the party had 211 polling units outstanding across Kaduna, Ebonyi, Rivers and Plateau.",
+"APC chairman Nentawe Yilwatda said the party's Rainbow Coalition covers only the presidential election."
+],
+"date": "2026-12-13",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "Nigerian firms raise at least N1.76trn via commercial papers in 2026",
+"summary": "Companies have turned to commercial paper to raise short-term funds this year amid high borrowing costs, with documented issuance reaching at least N1.76 trillion.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/12/nigerian-firms-raise-n1-76-trillion-from-commercial-papers-amid-high-borrowing-costs/",
+"points": [
+"NGX data show 60 issuers raised N1.51 trillion through 131 series from January to September.",
+"In Q3, 28 firms raised N506.4 billion; agriculture led with N226.2 billion, about 45%.",
+"Sunbeth Global Concepts raised about N227.63 billion in October; United Nigeria Airlines raised N22 billion in its first issue."
+],
+"date": "2026-12-13",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "Does the naira always weaken in December? Nairametrics reviews past years",
+"summary": "A Nairametrics review finds the naira's December record is mixed: it fell sharply in December 2023 but ended both 2024 and 2025 stronger than it began those months.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/13/does-the-naira-depreciate-every-december-we-went-back-in-history-to-find-out/",
+"points": [
+"The official rate opened December 2026 at N1,382/$ and was N1,395.50/$ by December 10.",
+"In December 2023 the rate weakened about 10.2%, from N832.32/$ to as low as N927.19/$.",
+"CBN raised each BDC's weekly FX purchase limit from $150,000 to $1 million from November 25.",
+"External reserves fell from $54.02bn on November 17 to $52.44bn on December 10."
+],
+"date": "2026-12-13",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Blasts at Serbian explosives plant kill 11, injure over 1,700",
+"summary": "A chain of explosions tore through the state-owned Prva Iskra complex in Baric, southwest of Belgrade, early on Saturday. Serbia has declared three days of national mourning.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
+"points": [
+"The blasts began around 3:30 a.m. local time; a firefighter was among the dead and 41 children were hospitalised.",
+"Authorities ordered the evacuation of Baric, a town of about 6,000 people.",
+"The acting defence minister said sabotage has not been ruled out; no evidence of a deliberate attack has been presented.",
+"China's state TV said 14 Chinese nationals were among the injured."
+],
+"date": "2026-12-13",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "EU's Costa welcomes possible Christmas truce in Ukraine",
+"summary": "European Council President Antonio Costa called a possible Christmas and New Year truce in Ukraine an opportunity for diplomacy after a call with President Zelensky.",
+"src": "AFP via Arab News",
+"url": "https://arabnews.com/world/eu-chief-says-ukraine-holiday-truce-an-opportunity-for-diplomacy-3016222",
+"points": [
+"Costa said the chance should be used to work towards a permanent ceasefire.",
+"He invited Zelensky to Brussels next Thursday to meet him and Ursula von der Leyen.",
+"The report did not say who proposed the truce or whether both sides have agreed to it."
+],
+"date": "2026-12-13",
+"edition": "evening"
+},
+{
 "tab": "tech",
 "date": "2026-12-06",
 "edition": "evening",
