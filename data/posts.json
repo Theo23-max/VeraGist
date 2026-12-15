@@ -3739,6 +3739,288 @@
 },
 {
 "tab": "elections",
+"title": "INEC presents final 2027 register of 100.68m voters, cites 4m invalid entries",
+"summary": "INEC chairman Joash Amupitan handed the final verified register to party leaders in Abuja on Tuesday. He put the number of invalid registrations removed at just over 4 million.",
+"src": "Premium Times",
+"url": "https://premiumtimesng.com/news/top-news/932621-inec-removes-4m-invalid-voters-total-now-100m-voters.html",
+"points": [
+"INEC had earlier announced 103,428,715 registered voters.",
+"Complaints covered multiple registrations, AI-generated photos and fictitious names; the clean-up used biometric and facial recognition checks.",
+"Voters aged 35 to 49 are the largest group at about 42 million, or 42%.",
+"A nationwide revalidation planned for February 2026 was moved to after the 2027 elections."
+],
+"why": "This is the register to be used for the January 16 presidential and National Assembly polls.",
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "INEC warns a fresh audit of the voter register could jeopardise 2027 polls",
+"summary": "While presenting the register, INEC's chairman cautioned that an independent audit at this stage could put the elections at risk, with just over a month to go.",
+"src": "Vanguard via allAfrica",
+"url": "https://allafrica.com/stories/202612150372.html",
+"points": [
+"Amupitan said time constraints prevented the planned revalidation of the old register.",
+"Women make up 51.75% of registered voters and men 48.25%.",
+"The notice of poll is due on December 29."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "NDC challenges Tinubu to a live one-on-one debate with Peter Obi",
+"summary": "The NDC campaign council asked the APC candidate, President Tinubu, to face Peter Obi in an unscripted live debate before the January 16 election.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/15/ndc-dares-tinubu-to-debate-obi-says-apc-candidate-hiding-behind-surrogates/",
+"points": [
+"The challenge came in a statement by council spokesperson Chiogo Constance Ikokwu.",
+"The NDC accused Tinubu of avoiding direct questions and relying on surrogates; this is the party's claim."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "Shettima and Fintiri seek Adamawa votes for Tinubu at APC rally in Yola",
+"summary": "Vice President Kashim Shettima and Governor Ahmadu Fintiri asked supporters at Monday's APC rally in Yola to back President Tinubu's re-election.",
+"src": "Premium Times via allAfrica",
+"url": "https://allafrica.com/stories/202612150365.html",
+"points": [
+"Shettima cited more than 440 ongoing road projects and over 2,700km of superhighways under construction.",
+"He also said student loans have reached more than 300,000 people.",
+"APC chairman Nentawe Yilwatda and the governors of Taraba, Borno and Yobe attended."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "Atiku due in Owerri on Wednesday as Imo ADC mobilises members",
+"summary": "ADC presidential candidate Atiku Abubakar is expected in Owerri, Imo State, on December 16, the party's state chairman James Okoroma said.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/15/atiku-storms-imo-today-to-preach-adcs-liberation-party-members-mobilise-ahead/",
+"points": [
+"Okoroma announced the visit at a briefing and described Atiku's message as one of liberation.",
+"He also criticised the government's use of savings from fuel subsidy removal; these are his allegations."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "Inflation eases to 13.92% in November, but monthly price growth quickens",
+"summary": "Headline inflation slowed from 14.06% in October, the National Bureau of Statistics said on Tuesday, while prices rose faster month on month.",
+"src": "Daily Trust",
+"url": "https://dailytrust.com/inflation-drops-to-13-92-nbs/",
+"points": [
+"The rate was 17.33% in November 2025.",
+"Month-on-month inflation was 1.10%, up from 0.43% in October.",
+"Food inflation stood at 17.94% year on year, against 14.21% a year earlier."
+],
+"why": "The annual rate is slowing, yet food costs are rising faster than a year ago.",
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "NGX falls for sixth straight session as investors lose N544bn",
+"summary": "The Nigerian Exchange opened the week lower on Monday, with the All-Share Index slipping 0.25% to 225,958.05.",
+"src": "Leadership",
+"url": "https://leadership.ng/investors-lose-n544bn-as-ngx-records-6th-consecutive-loss/",
+"points": [
+"Market capitalisation fell to N219.53 trillion.",
+"There were 36 losers against 13 gainers.",
+"Trading volume dropped 26.2% to 309.16 million units, worth N20.55bn."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "Naira closes Monday at N1,397.25/$, 25 kobo stronger than Friday",
+"summary": "The naira gained slightly at the official market on Monday, according to CBN data, but remains weaker than at the end of November.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/15/naira-edges-up-to-n1397-25-ahead-of-november-inflation-data/",
+"points": [
+"Monday's trades ranged from N1,396 to N1,399.50 per dollar.",
+"Interbank turnover was $80.51m across 76 deals.",
+"The currency is N17.25 weaker than its end-November rate of N1,380."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "education",
+"title": "NUC delists two private universities over expired provisional licences",
+"summary": "The National Universities Commission removed The Duke Medical University, Calabar and AMAJ University, Kwali from its list, in a statement issued on Tuesday.",
+"src": "Tribune",
+"url": "https://tribuneonlineng.com/nuc-delists-two-universities-over-expired-provisional-licences",
+"points": [
+"Both got three-year provisional licences in 2023, which lapsed on May 15, 2026.",
+"Neither had started academic activities.",
+"The licences cannot be renewed; the owners would have to apply afresh.",
+"Parents and students were told not to seek admission or make payments there."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "education",
+"title": "TETFund to start commissioning new campus projects on December 19",
+"summary": "TETFund will commission completed projects at tertiary institutions from December 19 to 28, Executive Secretary Sonny Echono said.",
+"src": "Leadership",
+"url": "https://leadership.ng/tetfund-to-begin-commissioning-of-university-projects-december-19/",
+"points": [
+"President Tinubu is due to commission a multipurpose laboratory at Bayero University, Kano on December 19.",
+"It is the first of six zonal laboratories.",
+"Echono spoke while inspecting projects in Makurdi and Otukpo, Benue State."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "oilgas",
+"title": "Nigeria's base oil output seen rising to 1.91m barrels a day in 2027",
+"summary": "NUPRC chief executive Oritsemeyiwa Eyesan told Reuters that output should climb from about 1.7 million barrels a day now, helped by local producers.",
+"src": "Reuters via Engineering News",
+"url": "https://www.engineeringnews.co.za/article/nigeria-expects-increases-in-oil-output-and-investment-led-by-locals-regulator-says-2026-12-15",
+"points": [
+"Domestic companies now account for 60% of output.",
+"The regulator expects 2.1 million barrels a day in 2028.",
+"Eyesan wants Nigeria's 1.5 million barrel OPEC crude quota reviewed upward.",
+"Local refineries have taken 169 million barrels of Nigerian oil this year, 98% of it by Dangote."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "oilgas",
+"title": "Dangote and Pinnacle trim Lagos depot petrol prices",
+"summary": "Dangote cut its Lagos depot petrol price by N8 to N1,082 a litre on Monday, and Pinnacle lowered its own by N7 to N1,084.",
+"src": "Vanguard via allAfrica",
+"url": "https://allafrica.com/stories/202612150195.html",
+"points": [
+"Dangote diesel fell to N1,487 a litre from N1,500.",
+"Moves were mixed: Masters raised petrol in Lagos to N1,090, and some Calabar depots also increased prices."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "US and India sign interim trade deal at G20 summit",
+"summary": "The two countries signed the agreement on Monday on the sidelines of the G20 near Miami, after almost two years of talks.",
+"src": "AP via KSL",
+"url": "https://www.ksl.com/article/51652089/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs",
+"points": [
+"US tariffs drop to zero on a range of Indian goods, including generic medicines, gems and aircraft parts.",
+"India's pledge to buy $500bn of US goods over five years was repeated.",
+"Neither side disclosed the overall tariff rate."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "At least 50 miners trapped after blast in Indian coal mine",
+"summary": "Rescuers in West Bengal are trying to reach at least 50 miners trapped at the Chinakuri No 3 Colliery since an explosion late on Sunday.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
+"points": [
+"A state minister said five workers had been brought out, two of them dead.",
+"Rescuers had advanced 1,190 metres and had no contact with those trapped.",
+"The operator's preliminary findings point to a methane build-up."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Senegal's president enacts 2027 budget by decree to support IMF deal",
+"summary": "President Bassirou Diomaye Faye brought the 2027 finance bill into force on Monday without a vote in the National Assembly.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
+"points": [
+"The step supports a three-year, $2.2bn IMF programme agreed at staff level in September.",
+"Senegal's public debt was estimated at 132% of GDP at the end of 2024.",
+"The Pastef party, led by Speaker Ousmane Sonko, opposed the measures."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "markets",
+"title": "Asian and European shares slip after Wall Street's Monday losses",
+"summary": "Most major markets fell on Tuesday after the S&P 500 lost 1.2% on Monday. European figures are from early trading, not the close.",
+"src": "AP via CP24",
+"url": "https://www.cp24.com/news/money/2026/12/15/world-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+"points": [
+"Nikkei 225 down 0.8% to 58,198.21; Hang Seng down 0.9% to 22,126.36; Kospi down 2.4% to 5,010.04.",
+"FTSE 100 down 0.2% to 10,738.26 and DAX down 0.2% to 25,317.55 in early trading.",
+"On Monday the Dow fell 1.0% and the Nasdaq 1.2%."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "energy",
+"title": "Brent touches lowest since early August on oversupply concerns",
+"summary": "Brent crude fell about 1.2% to $83.80 a barrel by late morning in London on Tuesday, after dipping to $83.26.",
+"src": "Invezz",
+"url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/",
+"points": [
+"US benchmark WTI was down 0.7% at $76.96.",
+"The IEA now sees 2027 supply exceeding demand by 2.5 million barrels a day, down from its earlier 3.8 million estimate.",
+"Gulf oil exports in November were 28% below pre-war levels."
+],
+"why": "Crude prices feed directly into Nigeria's oil revenue and fuel costs.",
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "energy",
+"title": "Qatari LNG carrier struck by unidentified object in Strait of Hormuz",
+"summary": "Shipping company Nakilat said its LNG carrier Al Kharsaah was hit on Monday while passing through the strait. No crew were hurt.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+"points": [
+"Nakilat is assessing any possible pollution.",
+"It is the third incident involving a Qatari gas carrier in the Gulf in recent weeks."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "tech",
+"title": "Nvidia reportedly pauses some AI chip shipments to China",
+"summary": "Nvidia is suspending China sales of four chips that US export rules still allow, Reuters reported, citing unnamed sources.",
+"src": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+"points": [
+"The chips reportedly include the L20, RTX Pro 5000 and RTX Pro 6000D.",
+"Planned small December shipments of the RTX Pro 5500 were also reportedly cancelled.",
+"Nvidia did not immediately respond to TechCrunch's request for comment."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "tech",
+"title": "OpenAI launches Skydive, a voice tool for controlling computers",
+"summary": "OpenAI introduced Skydive, which lets users direct a computer by voice in real time through the ChatGPT desktop app for macOS.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
+"points": [
+"OpenAI says it is over 10 times faster than ChatGPT's existing computer-use feature.",
+"It is open first to Pro users outside the EEA, UK and Switzerland, and to Business Premium users worldwide.",
+"A Windows version is promised soon."
+],
+"date": "2026-12-15",
+"edition": "evening"
+},
+{
+"tab": "elections",
 "title": "Kano APC council reports N8.5bn in pledges; final voters' register due Tuesday",
 "summary": "Premium Times' weekly politics roundup says the Kano APC campaign council published pledges worth N8.5bn, while INEC is due to release the final voters' register on Tuesday.",
 "src": "Premium Times",
