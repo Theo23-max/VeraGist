@@ -56,6 +56,279 @@
 "posts": [
 {
 "tab": "elections",
+"title": "Parties and civil groups press INEC over scrutiny of final voter register",
+"summary": "A day after INEC handed over its 100.68 million-name register, several parties and civil society groups called for outside checks or said they would examine their copies. INEC maintains that an independent audit at this stage could endanger the election timetable.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/inec-parties-csos-clash-over-scrutiny-of-voters-register/",
+"points": [
+"APM wants a forensic examination, PDP rejects INEC's stance on an audit, and NDC questioned why the commission is resisting one.",
+"ADC and Labour Party said they are reviewing or will review the copies they received.",
+"CISLAC asked INEC to account for the 4,026,443 records it removed.",
+"INEC says 11 of its 14 timetable milestones are complete, with the notice of poll due on 29 December."
+],
+"why": "Presidential and National Assembly elections are scheduled for 16 January 2027.",
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "INEC adds 453 polling units, but says only 193 will host voting",
+"summary": "Nigeria now has 177,299 polling units, up from 176,846, after a new delineation in Warri Federal Constituency, Delta State. INEC chairman Joash Amupitan said most of the added units have no registered voters for now.",
+"src": "Naija News",
+"url": "https://www.naijanews.com/2026/12/16/inec-453-polling-units-2027-elections-193/",
+"points": [
+"The exercise follows a December 2022 Supreme Court judgment that voided the previous wards and units in the constituency.",
+"Amupitan told INEC's ICT department to publish a list separating active units from those without voters.",
+"Media counts differ: Premium Times notes some outlets put the number of usable new units at 133."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "Atiku promises review of fuel subsidy removal at ADC rally in Umuahia",
+"summary": "ADC presidential candidate Atiku Abubakar told supporters in Abia State on Wednesday that he would review the removal of fuel subsidy. He also pledged an overhaul of the power sector.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/atiku-vows-to-review-fuel-subsidy-removal/",
+"points": [
+"He said the review is meant to ease pressure on citizens and businesses.",
+"Other pledges include reviving rail and maritime links in the South-East and incentives for manufacturers.",
+"Running mate Rotimi Amaechi faulted the government for not cushioning the effects of the subsidy removal."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "NDC opens public fundraising drive for Obi, Kwankwaso and other candidates",
+"summary": "The NDC launched a crowdfunding campaign at its Abuja headquarters on Tuesday to support its candidates in the 2027 polls. Party chairman Moses Cleopas said more than N1bn has already gone to state chapters.",
+"src": "The Sun",
+"url": "https://thesun.ng/ndc-rallies-obi-kwankwaso-supporters-raises-funds-for-polls/",
+"points": [
+"Senator Seriake Dickson said he personally donated N5m.",
+"The party announced two official election accounts, at Zenith Bank and FCMB.",
+"Dickson said about N150m was spent on deploying National Assembly agents."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "APC holds trainer sessions for 187,229 polling agents",
+"summary": "The APC presidential campaign council organised a two-day training of trainers in Abuja for the agents it plans to deploy in 2027. Participants came from all 36 states and the FCT.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/16/apc-trains-187229-polling-agents-ahead-of-2027-elections/",
+"points": [
+"Directorate secretary Stella Okotete warned trainers not to teach personal interpretations of the Electoral Act.",
+"She said the party's identity on the ballot is its name and logo, not the candidate's name.",
+"National chairman Nentawe Yilwatda urged lawful, vigilant and peaceful conduct in a message to participants."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "Appeal Court restores Uzodimma as APC candidate for Imo West senate seat",
+"summary": "The Court of Appeal overturned a 29 October Federal High Court judgment that had recognised Rochas Okorocha as the APC candidate. Okorocha said he will go to the Supreme Court.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/news/headlines/932950-2027-politics-watch-new-voterless-polling-units-uzodimma-wins-back-ticket-chinese-refinery-deal.html",
+"points": [
+"The appeal court held that Okorocha's suit was filed outside the 14-day limit.",
+"Hope Uzodimma is the sitting governor of Imo State."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "Naira closes at N1,405/$, its weakest official level in nine months",
+"summary": "The naira lost N7.75, or 0.55%, at the official market on Tuesday, from N1,397.25 on Monday. It was the weakest close since 9 March, when the rate was N1,425.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/16/naira-tumbles-to-n1405-lowest-level-in-nine-months/",
+"points": [
+"The currency is down about 1.81% so far in December, from N1,380 at the end of November.",
+"It is still about 1.82% stronger than at the start of the year.",
+"Nairametrics reports that external reserves fell by about $1.06bn in the first ten days of December."
+],
+"why": "A weaker official rate raises the naira cost of imports.",
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "NGX ends six-session losing run with 0.1% gain",
+"summary": "The All-Share Index closed at 226,114.53 points on Tuesday, its first rise after six straight falls. The index is down 7.9% for the month but up 45.3% for the year.",
+"src": "Tribune",
+"url": "https://tribuneonlineng.com/equities-market-rebounds-after-6th-losses-asi-gains-0-1/",
+"points": [
+"Investors traded 331.5m shares worth N18.85bn in 34,656 deals.",
+"International Breweries and Jaiz Bank led gainers at 9.6% each; Custodian Investment lost 10%.",
+"Breadth was close, with 28 gainers against 26 decliners."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "education",
+"title": "WAEC private exam results out: 45.68% get five credits with English, Maths",
+"summary": "WAEC said 24,414 of 53,446 candidates in the 2026 second-series WASSCE earned at least five credits including English and Mathematics. That is up from 42.17% in 2025.",
+"src": "Edugist",
+"url": "https://edugist.org/waec-announces-2026-private-wassce-results-records-45-68-credit-pass-rate/",
+"points": [
+"Results of 2,057 candidates (3.85%) are withheld over suspected malpractice.",
+"Another 3,788 results are not fully processed, which WAEC attributes to candidate errors.",
+"Registrations fell 18.65% to 56,625.",
+"Candidates can check results at waecdirect.org."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "education",
+"title": "FG urges campuses to fund and sustain graduate entrepreneurship scheme",
+"summary": "Education Minister Tunji Alausa warned on Wednesday that weak commitment by institutions could undermine the government's entrepreneurship certification programme. Fourteen institutions were picked for the pilot.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/fg-urges-universities-to-sustain-graduate-entrepreneurship-programme/",
+"points": [
+"Institutions were asked to set up independent funding, add the scheme to academic calendars and provide incubation space.",
+"Students would earn an entrepreneurship certificate alongside their degrees.",
+"The lead facilitator said 1.5 to 2 million people graduate yearly against just over 400,000 available jobs."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "education",
+"title": "FG plans 20 more CNG conversion centres on campuses by end of 2027",
+"summary": "Education Minister Tunji Alausa told heads of tertiary institutions that 20 more CNG conversion and refuelling centres will be built, taking the total to 40. First deliveries are targeted for mid-2027.",
+"src": "The Authority",
+"url": "https://authorityngr.com/2026/12/16/fg-to-establish-20-more-cng-conversion-centres-in-universities-polytechnics/",
+"points": [
+"Interested institutions must provide at least 2,000 square metres of land with supporting documents.",
+"The centres are to serve students, staff and host communities.",
+"About 30 tertiary institutions already have solar mini-grids, according to the report."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "oilgas",
+"title": "NNPC to give Chinese consortium 51% of Warri and Port Harcourt refineries",
+"summary": "NNPC said it will keep 49% of the two refineries while the Sanjiang-New Future consortium takes 51% along with technical and operational management. Framework agreements were signed in Jiaxing, China, on 4 December.",
+"src": "Premium Times",
+"url": "https://www.premiumtimesng.com/business/business-news/932731-nnpc-cedes-51-share-of-warri-port-harcourt-refineries-to-chinese-firm.html",
+"points": [
+"Rehabilitation is due to start in the first quarter of 2027, with Daewoo and Tecnimont returning to site.",
+"Warri has capacity of 125,000 barrels a day and the Port Harcourt pair 210,000.",
+"A methanol plant of 2.4 million tonnes a year is targeted by 2030."
+],
+"why": "The two complexes hold 335,000 of the 445,000 barrels a day of state refining capacity.",
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "power",
+"title": "National grid suffers major disturbance, output falls to 0.5MW",
+"summary": "Grid generation dropped from about 2,831MW to 0.5MW within an hour on Wednesday afternoon. The system operator NISO said lines tripped at 1:05pm and that restoration had begun.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/nationwide-blackout-as-national-grid-collapses-again-drops-to-0-5mw/",
+"points": [
+"NISO said tripped 330kV lines cut off 408.9MW at the Delta complex, and the loss of the Okpai-Onitsha lines removed another 429MW.",
+"By 4:41pm, 300MW was allocated to five DisCos: Abuja, Benin, Eko, Ibadan and Ikeja. Six others had none.",
+"The cause is still under investigation."
+],
+"why": "Earlier grid collapses this year include those of 23 and 27 January.",
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Russian missiles kill at least seven in Kyiv during major prisoner swap",
+"summary": "A ballistic missile attack on Tuesday night killed at least seven people in the Ukrainian capital, officials said. It came as both sides began a two-day prisoner exchange in Belarus.",
+"src": "RFE/RL",
+"url": "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html",
+"points": [
+"Ukrainian officials said 20 people were injured, including four children.",
+"Russia said it struck defence and energy facilities.",
+"Each side freed about 500 prisoners on Tuesday, described as the largest swap since the full-scale invasion began.",
+"US envoys told CNN about 3,400 prisoners in total would be exchanged."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Israeli shell hits UN post in southern Syria; UN sources say two killed",
+"summary": "Israel's military said an artillery shell inadvertently struck a UN facility during operations in southern Syria. UN sources told Al Jazeera that two people were killed and others injured.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+"points": [
+"The sources said the site belongs to UNDOF, the UN observer force.",
+"Israel's military expressed regret, and its chief of staff ordered an investigation.",
+"The story was still developing when published."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Saudi Arabia says it intercepted Houthi cruise missile aimed at Riyadh",
+"summary": "A spokesman for the Saudi-led coalition said the missile was destroyed. A day earlier the kingdom reported stopping another missile and three drones fired at the capital.",
+"src": "AP via CP24",
+"url": "https://www.cp24.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
+"points": [
+"The Houthis say strikes in Yemen killed 13 people; Saudi Arabia had not commented on that claim.",
+"Iran's security council secretary said steps to break the US naval blockade of Iranian ports were under way."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "markets",
+"title": "World shares slip after US tech losses; Hang Seng at lowest in over a year",
+"summary": "European and most Asian markets fell on Wednesday after the S&P 500 lost 1.3% on Tuesday. US futures pointed higher before Wednesday's open.",
+"src": "AP via CP24",
+"url": "https://www.cp24.com/news/money/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/",
+"points": [
+"Tuesday in New York: Dow down 1.6%, Nasdaq down 0.9%, Nvidia down 3.6%.",
+"Asia: Nikkei 225 down 0.3% to 58,033.11, Hang Seng down 0.8% to 21,956.81, Kospi up 0.6% to 5,039.69.",
+"Early Europe: FTSE 100 down 0.6% to 10,546.18, DAX down 0.6% to 25,005.24.",
+"The S&P 500 is up 0.7% for the year, while the Nasdaq is now negative."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "energy",
+"title": "Brent rebounds to about $84 as US crude stocks fall and tankers face attacks",
+"summary": "Brent rose 1% to $84.01 a barrel and WTI gained 0.8% to $76.68 in early Wednesday trade. Both had dropped about 2% on Tuesday to four-month lows.",
+"src": "Reuters via Arab News",
+"url": "https://www.arabnews.com/energy/oil-rebounds-on-us-inventory-draw-shipping-tensions-3016659",
+"points": [
+"Industry data showed US crude stocks down 1.43 million barrels last week, against forecasts of a rise.",
+"Iraq confirmed that a drone hit a tanker loading fuel near Basra; the attacker is not known.",
+"ING still expects ample supply, and Chinese refinery throughput fell in November from a year earlier."
+],
+"why": "Crude oil is a major source of Nigeria's export earnings.",
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "tech",
+"title": "Four US states sue AI firms, seeking to halt high-risk models",
+"summary": "Kentucky, New Hampshire, New Mexico and Rhode Island filed a federal lawsuit on Wednesday against leading AI developers. They want development and release of high-risk models stopped until an independent monitor finds them safe.",
+"src": "CBS News",
+"url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+"points": [
+"Defendants include OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+"The states allege the companies are exposing residents to catastrophic risk.",
+"OpenAI described safety measures it has taken; the other companies had not responded to CBS."
+],
+"date": "2026-12-16",
+"edition": "evening"
+},
+{
+"tab": "elections",
 "title": "Rivers police say they found no evidence of attack on Atiku at ADC rally",
 "summary": "Rivers State police said their enquiries found nothing to back the ADC's claim of an attempt on Atiku Abubakar's life during Saturday's rally in the state. The ADC had alleged the attack after road obstructions disrupted access to the venue.",
 "src": "Premium Times",
