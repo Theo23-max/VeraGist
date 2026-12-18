@@ -56,6 +56,222 @@
 "posts": [
 {
 "tab": "elections",
+"title": "Supreme Court upholds NDC registration, clearing party for 2027 polls",
+"summary": "In a split 3-2 decision on Friday, the Supreme Court affirmed the Nigeria Democratic Congress as a registered party, ending a challenge to its place on the 2027 ballot.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/supreme-court-clears-ndc-for-2027-polls-upholds-registration/",
+"points": [
+"The majority held the appeal was incompetent because the appellant had not obtained leave to file it.",
+"The ruling affirms a September Court of Appeal decision that set aside the NDC's deregistration by a Lokoja Federal High Court in July.",
+"The case was brought on behalf of a group under the Peace Movement Party, which had claimed the NDC's logo.",
+"Two justices dissented, one of them backing the deregistration."
+],
+"why": "The NDC fields Peter Obi as its presidential candidate for the 16 January election.",
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "ADC, NDC, SDP, APM and three other parties plan joint unity rally in Kano",
+"summary": "Seven opposition parties under the Coalition for Democracy say they will hold their first joint rally in Kano on Tuesday, 22 December, with later rallies planned for Ibadan and Abuja.",
+"src": "Vanguard",
+"url": "https://www.vanguardngr.com/2026/12/2027-adc-ndc-sdp-four-others-to-hold-joint-rally-in-kano/",
+"points": [
+"The parties are AA, ADC, APM, NDC, a PDP faction, PRP and SDP.",
+"The plan came out of a steering committee meeting on 15 December and a 30 November summit in Abuja.",
+"Coalition secretary Salihu Lukman said the venue and time would be announced shortly and that the rally is not for any single party or candidate.",
+"A joint election protection committee is also part of the coalition's commitments."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "INEC chairman says no plan to move ICT director before 2027 elections",
+"summary": "INEC chairman Joash Amupitan on Friday dismissed reports that the commission's ICT director would be redeployed ahead of the polls, saying he knew of no such move.",
+"src": "Channels TV",
+"url": "https://www.channelstv.com/2026/12/18/no-plan-to-redeploy-inec-ict-director-ahead-of-2027-elections-amupitan/",
+"points": [
+"He spoke at an 'In Conversation with INEC' event in Abuja organised by the Situation Room.",
+"He questioned why any change would be needed so close to the election.",
+"He voiced concern about insecurity and said INEC is working with law enforcement to prosecute electoral offences.",
+"He described the e-EC8A as the electronic copy of the polling unit result sheet sent to the IReV portal."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "elections",
+"title": "NDC starts its own audit of voter register, alleges uneven deletions",
+"summary": "The NDC says it has begun auditing INEC's final voter register and alleges that removals fell more heavily on areas it considers its strongholds. INEC has not been quoted responding in the report.",
+"src": "Naija News",
+"url": "https://www.naijanews.com/2026/12/17/2027-election-ndc-begins-audit-voters-register-accuses-inec-uneven-deletions/",
+"points": [
+"The party claims about 853,000 names were removed in its strongholds, against 238,000 in APC areas and 185,000 in ADC areas.",
+"It says only 873 names were removed as deceased from a register of over 100.7 million.",
+"It is demanding the full digital register, lists of deleted and transferred voters and an independent audit."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "economy",
+"title": "Naira weakens to N1,397.50/$, extending December losses",
+"summary": "The naira closed Thursday at N1,397.50 per dollar on the official market, down N4.49 from the previous session, according to CBN data reported by Nairametrics.",
+"src": "Nairametrics",
+"url": "https://nairametrics.com/2026/12/18/naira-slides-to-n1397-50-as-december-losses-widen/",
+"points": [
+"Losses for December now stand at N15.50, or about 1.1%, from N1,382/$ on 1 December.",
+"The currency is still about 2.3% stronger than at the start of 2026.",
+"Interbank trades totalled $78.7m across 85 deals.",
+"External reserves fell by about $1.06bn in the first ten days of December."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "education",
+"title": "FG says over 1 million out-of-school children returned to classes",
+"summary": "A government education reform document presented by Education Minister Maruf Alausa says more than one million out-of-school children have been reintegrated and millions of girls reached through targeted programmes.",
+"src": "ThisDay",
+"url": "https://www.thisdaylive.com/2026/12/17/alausa-fg-has-reintegrated-over-1-million-out-of-school-children-reached-7-19m-girls/",
+"points": [
+"7.19 million girls benefited from direct interventions in 21 states under the AGILE project.",
+"NELFUND has processed 1,659,853 student loan applications and paid out N372.62bn.",
+"The TVET programme has 250,000 verified trainees and has paid N65.7bn in stipends."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "power",
+"title": "Grid collapses again on Thursday, second failure in 24 hours",
+"summary": "Nigeria's grid failed again on Thursday afternoon, with generation falling from about 3,517MW to around 16MW within hours, according to NISO data cited by The Guardian.",
+"src": "Guardian Nigeria",
+"url": "https://guardian.ng/news/power-grid-suffers-second-collapse-in-24-hours-generation-plunges-to-15-8mw/",
+"points": [
+"NISO said the disturbance began at 1:26pm when key 330kV lines from Ughelli tripped at the same time, followed by the Okpai-Onitsha lines.",
+"The system operator said sabotage or external interference could not be fully ruled out.",
+"By 4pm the 11 distribution companies had a combined allocation of only 85MW."
+],
+"why": "It follows Wednesday's collapse, leaving much of the country with little or no grid supply.",
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Romania says it foiled several Russian-linked sabotage plots",
+"summary": "Romania's Defence Ministry said on Thursday it had stopped multiple sabotage attempts coordinated from Russia since late November. Moscow denies waging hybrid attacks on Europe.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
+"points": [
+"Targets included the Mihail Kogalniceanu NATO airbase, drone and explosives makers, and energy sites in Bucharest and three counties.",
+"Recruits were mostly foreigners in financial trouble, approached through Telegram job ads and paid in crypto."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Egypt signs deal to train new Gaza police force",
+"summary": "Egypt signed an agreement in Cairo on Thursday with the US-backed Board of Peace and the Gaza administration committee to train a new police force for Gaza.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+"points": [
+"Egypt's Interior Ministry will host the training.",
+"About 400 Palestinians are expected to join a 10-week programme starting in January, according to reports cited by Al Jazeera.",
+"No deployment date has been given."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Cuba revises defence plans as US pressure grows",
+"summary": "A senior Cuban military officer told the National Assembly on Thursday that emergency plans have been updated to prepare for possible US air strikes.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+"points": [
+"He said US reconnaissance flights increased between February and mid-December and Cuba has held over 1,700 local defence drills.",
+"Parliament warned of heavy losses on both sides in any intervention while calling for dialogue.",
+"The Pentagon declined to confirm or deny reports of more troops at Guantanamo."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "world",
+"title": "Qatar says it is still mediating between the US and Iran",
+"summary": "Qatar's prime minister said on Friday that Doha, working with Pakistan, is continuing mediation between Washington and Tehran and urged all sides to show maximum restraint.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
+"points": [
+"Sheikh Mohammed bin Abdulrahman Al Thani said Qatar wants a comprehensive deal that protects shipping and energy supplies.",
+"Iran's foreign minister said Tehran will not back down until it reaches a dignified agreement with the US."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "markets",
+"title": "ECB raises rates by a quarter point; European shares steady",
+"summary": "European stocks held steady on Friday morning after the European Central Bank delivered an expected quarter-point rate rise and left room for another early next year.",
+"src": "Reuters (via KELO)",
+"url": "https://kelo.com/2026/12/18/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains/",
+"points": [
+"The STOXX 600 was up 0.17% at 637.61 in early trade, led by healthcare.",
+"Novo Nordisk rose 3.4% after US approval of its new obesity treatment.",
+"The ECB also raised its 2027 inflation forecast.",
+"Nasdaq futures slipped after Micron's results disappointed some investors."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "energy",
+"title": "Oil set for over 5% weekly gain after wave of tanker attacks",
+"summary": "Brent traded near $89.50 a barrel on Friday and was on course for a weekly rise of more than 5% after Iran struck at least eight tankers across the Middle East on Thursday, Reuters reported.",
+"src": "Reuters (via BOE Report)",
+"url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/",
+"points": [
+"Brent was at $89.49 and WTI at $81.30 in Asian trade, slightly lower on the day.",
+"Prices had climbed about 4% on Thursday and 3% on Wednesday from four-month lows.",
+"Thursday's attacks were the most in a single day since the war with Iran began in February; six of the eight ships carried crude."
+],
+"why": "Higher crude prices raise Nigeria's oil revenue but also feed into local fuel costs.",
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "tech",
+"title": "US says chip export policy unchanged after Beijing's Trump-Xi readout",
+"summary": "A US official said there is no change to chip export rules after Chinese state media reported that President Trump told Xi Jinping the US is willing to sell more chips to China.",
+"src": "ABC News",
+"url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+"points": [
+"China's account followed a dinner between the two leaders in Florida on 15 December.",
+"The White House has not issued its own readout of the meeting.",
+"Beijing said the two sides agreed to cooperate in the chip sector."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "tech",
+"title": "OpenAI's smart speaker reportedly delayed to spring 2027",
+"summary": "OpenAI's first smart speaker, developed with Jony Ive, may not ship before March or April 2027, Digital Trends reported, citing The Information.",
+"src": "Digital Trends",
+"url": "https://www.digitaltrends.com/home-theater/openais-smart-speaker-launch-delays-are-already-causing-more-drama",
+"points": [
+"The device had been widely expected in February 2027.",
+"The report describes internal friction as the product shifts toward business use.",
+"Legal disputes with Apple have reportedly led some suppliers to pause work."
+],
+"date": "2026-12-18",
+"edition": "evening"
+},
+{
+"tab": "elections",
 "title": "Parties and civil groups press INEC over scrutiny of final voter register",
 "summary": "A day after INEC handed over its 100.68 million-name register, several parties and civil society groups called for outside checks or said they would examine their copies. INEC maintains that an independent audit at this stage could endanger the election timetable.",
 "src": "Vanguard",
