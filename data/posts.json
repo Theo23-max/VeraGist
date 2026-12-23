@@ -5652,6 +5652,240 @@
         "The White House has not said whether President Trump will sign it."
       ],
       "why": "New development: the bill reported last night has now cleared both chambers."
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Appeal Court upholds Bala Gombe's right to sue in ADC leadership case",
+      "summary": "The Court of Appeal on Wednesday rejected the ADC's objection to the standing of former deputy national chairman Nafiu Bala Gombe in the suit that voided David Mark's leadership. The main appeal has not yet been decided.",
+      "src": "P.M. News",
+      "url": "https://pmnewsnigeria.com/2026/12/23/breaking-court-deals-fresh-blow-to-atiku-adc-rules-in-balas-favour/",
+      "points": [
+        "The court said Gombe showed a direct interest through his membership card and proof of election to the NWC.",
+        "It upheld the lower court's rejection of a May 2025 resignation letter that Gombe says he never signed.",
+        "The 5 November Federal High Court judgment also voided Atiku's nomination; the ADC's 17-ground appeal is still pending."
+      ],
+      "why": "The final appeal ruling decides whether Atiku stays on the ballot."
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "NDC says town halls are over and nationwide Obi rallies will begin",
+      "summary": "NDC leader Seriake Dickson said after meeting Peter Obi and running mate Rabiu Kwankwaso that the party will now move to formal presidential rallies across the country.",
+      "src": "TheCable",
+      "url": "https://www.thecable.ng/ndc-to-begin-nationwide-presidential-rallies-as-town-hall-phase-ends/",
+      "points": [
+        "Dickson said the party has uploaded all its polling agents, funded by the party alone.",
+        "Training of polling agents is due to end between Christmas and early January.",
+        "Supporters were asked to donate only through the party's official campaign accounts."
+      ]
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Oshiomhole tells Yobe APC rally that Obi and Atiku keep switching parties",
+      "summary": "APC campaign deputy director-general Adams Oshiomhole told a rally in Yobe State that NDC candidate Peter Obi and ADC candidate Atiku Abubakar lack a stable party home.",
+      "src": "The Sun",
+      "url": "https://thesun.ng/2027-obi-atiku-lack-permanent-political-addresses-oshiomhole/",
+      "points": [
+        "He said both men move between parties after each election, citing the PDP, APC, ADC and Labour Party.",
+        "He urged Yobe voters to remain with the APC and President Tinubu."
+      ]
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "INEC launches campaign saying it backs no party and does not pick winners",
+      "summary": "INEC began a public awareness series on X on Wednesday explaining its role, stating that it belongs to no political party and does not determine who wins.",
+      "src": "Channels TV",
+      "url": "https://www.channelstv.com/2026/12/23/2027-we-dont-belong-to-any-political-party-inec-tells-nigerians/",
+      "points": [
+        "The posts list its duties, including voter registration, party monitoring and voter education.",
+        "Presidential and National Assembly polls hold on 16 January 2027; governorship and state assembly polls on 6 February."
+      ]
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "INEC chairman seeks intelligence sharing to curb illegal arms before polls",
+      "summary": "INEC Chairman Joash Amupitan asked the national small arms control centre to work with the commission against weapons that could fuel election violence.",
+      "src": "TVC News",
+      "url": "https://www.tvcnews.tv/2027-elections-amupitan-seeks-intelligence-sharing-to-curb-illegal-arms-electoral-violence/",
+      "points": [
+        "He proposed joint risk assessment, coordination through the ICCES security committee, public sensitisation and weapon recovery operations.",
+        "Centre DG Johnson Kokumo cited porous borders, local production and diverted government stock as sources of illegal guns."
+      ]
+    },
+    {
+      "tab": "economy",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Naira slips to N1,403/$, down N21 so far in December",
+      "summary": "The naira closed at N1,403 per dollar at the official market on Tuesday, weaker than N1,399.50 a day earlier, Nairametrics reported from CBN data.",
+      "src": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/23/naira-depreciates-to-n1403-as-currency-loses-n21-in-december/",
+      "points": [
+        "The currency has lost about 1.5% since 1 December, when it stood at N1,382.",
+        "Interbank dollar turnover jumped to $297.26m from $66.51m the day before."
+      ]
+    },
+    {
+      "tab": "economy",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "CBN PMI edges up to 54.6 in December, seventh month of growth",
+      "summary": "The CBN's composite Purchasing Managers' Index rose to 54.6 points in December from 54.3 in November, showing business activity still expanding.",
+      "src": "Vanguard",
+      "url": "https://www.vanguardngr.com/2026/12/economic-activity-sustains-expansion-as-pmi-hits-54-6pts-cbn/",
+      "points": [
+        "28 of 32 subsectors grew while four contracted.",
+        "Industry stood at 55.3, agriculture 54.9 and services 53.1.",
+        "The input price index fell 0.6 points; the output price index rose 0.1 points."
+      ],
+      "why": "A reading above 50 signals expansion in business activity."
+    },
+    {
+      "tab": "economy",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "NGX gains N219bn as stocks rise for a third straight day",
+      "summary": "The NGX All-Share Index closed 0.10% higher at 226,831.47 points on Wednesday, adding N219.28bn to market value.",
+      "src": "OkayNews",
+      "url": "https://www.okaynews.com/ngx-market-close-december-23-2026/",
+      "points": [
+        "Market capitalisation ended at N220.32trn.",
+        "33 stocks gained and 15 fell; Sunu Assurances and Fidson rose 10% each.",
+        "Union Dicon Salt was the biggest loser, down 9.89%."
+      ]
+    },
+    {
+      "tab": "education",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "UI, UNILAG and Covenant top new federal ranking of universities",
+      "summary": "A committee set up by Education Minister Tunji Alausa ranked 136 Nigerian universities, placing the University of Ibadan first, Premium Times reported.",
+      "src": "Premium Times",
+      "url": "https://www.premiumtimesng.com/news/top-news/934089-ui-unilag-covenant-top-list-of-nigerian-govts-ranking-of-universities.html",
+      "points": [
+        "UNILAG was second with 70.55 points and Covenant third with 69.70; Afe Babalola and ABU followed.",
+        "No state university made the top 10; LASU was the best state school at 14th.",
+        "The exercise used 22 indicators, up from 16 in 2022."
+      ]
+    },
+    {
+      "tab": "oilgas",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "NMDPRA to reconcile $185m gap in crude supplied to Warri, PH refineries",
+      "summary": "The NMDPRA says it will meet NNPC and NUPRC to settle conflicting records on crude delivered to the state refineries, after NEITI's 2024 audit flagged a gap.",
+      "src": "Leadership",
+      "url": "https://leadership.ng/nmdpra-plans-reconciliation-of-crude-delivered-to-warri-port-harcourt-refineries/",
+      "points": [
+        "The gap is about 2.25 million barrels, valued at $184.81m.",
+        "NNPC reported supplying Warri 949,670 barrels; NMDPRA records show Warri received none.",
+        "The audit says Dangote took 94.3% of the 91.21m barrels delivered to refineries in 2024."
+      ]
+    },
+    {
+      "tab": "jobs",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "NLC labour summit pushes for a living wage ahead of 2027 polls",
+      "summary": "At the 11th National Labour Summit in Abuja on Tuesday, labour leaders said decent work and pay matching living costs top the NLC's demands to parties.",
+      "src": "ThisDay",
+      "url": "https://www.thisdaylive.com/2026/12/23/2027-decent-work-workers-welfare-top-nlcs-charter-of-demand/",
+      "points": [
+        "NLC deputy president Kabiru Minjibir spoke on the charter already presented to the APC campaign.",
+        "Labour Institute DG Isa Aremu said the goal now is moving from minimum wage to a living wage.",
+        "A labour ministry official said AI and specialisation are reshaping work."
+      ],
+      "why": "New: the summit follows Monday's handover of demands to the APC campaign."
+    },
+    {
+      "tab": "world",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Trump says no immediate plan for new action against Iran",
+      "summary": "After talks in Florida with Israeli Prime Minister Gadi Eisenkot, President Trump said there is no immediate plan for fresh strikes on Iran, while warning of a decision in January.",
+      "src": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324",
+      "points": [
+        "Trump said he would back Israeli action if Hamas refuses to disarm.",
+        "Saudi Arabia said it intercepted a Houthi missile and drones on Tuesday.",
+        "Reuters reported at least four tankers struck off Iraq and the UAE this week, with responsibility unclear."
+      ]
+    },
+    {
+      "tab": "world",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Iran says tankers hit mines in Hormuz and claims it seized a US drone",
+      "summary": "Iran said four oil tankers hit sea mines and caught fire in the Strait of Hormuz on Wednesday, Al Jazeera reported. The claims had not been independently confirmed.",
+      "src": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+      "points": [
+        "The IRGC Navy said two of the tankers were escorted by US aircraft.",
+        "The IRGC also said it downed and seized a US MQM-170 drone near Qeshm Island."
+      ]
+    },
+    {
+      "tab": "markets",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Wall Street mixed in quiet pre-holiday trade; S&P 500 slips 0.1%",
+      "summary": "US stocks drifted on the last full trading day of a holiday-shortened week, AP reported, with chip stocks falling again.",
+      "src": "AP via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-in-quiet-mixed-trading-in-its-last-full-day-of-the-week/",
+      "points": [
+        "Midday: S&P 500 down 0.1%, Dow up 75 points, Nasdaq down 0.2%.",
+        "Treasury yields held steady after data showed inflation still above target.",
+        "US markets close early on 24 December and are shut on Christmas Day."
+      ]
+    },
+    {
+      "tab": "markets",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "European shares rise as banks and defence stocks lead",
+      "summary": "The STOXX 600 rose 0.57% to 654.22 in morning trade, Reuters reported, with banks up 1.2%.",
+      "src": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40454975/european-shares-rise-on-strength-in-banks-defence-stocks",
+      "points": [
+        "BNP Paribas, Societe Generale, Commerzbank and Deutsche Bank each gained over 1%.",
+        "Tech stocks recovered 0.5% after Tuesday's chip-led slide."
+      ]
+    },
+    {
+      "tab": "energy",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Brent drops about 2.7% toward $91 after Trump's Iran remarks",
+      "summary": "Oil fell on Wednesday after Trump said there was no immediate plan to strike Iran, with Brent trading near $91.35 by early afternoon UK time.",
+      "src": "Invezz",
+      "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/",
+      "points": [
+        "Brent was down $2.55 from Tuesday's $93.90 settlement; WTI near $82.04.",
+        "The API reported US crude stocks rose 2.48 million barrels last week.",
+        "Reports of tankers hit by mines in Hormuz kept supply worries alive."
+      ]
+    },
+    {
+      "tab": "tech",
+      "date": "2026-12-23",
+      "edition": "evening",
+      "title": "Anthropic says its open-source scanner has led to 21,000 patched flaws",
+      "summary": "Anthropic reported that its OSS Scanner programme has enrolled 594 open-source projects and sent over 85,000 vulnerability reports to maintainers.",
+      "src": "Anthropic",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "points": [
+        "Maintainers have patched 21,337 of the reported issues, the company said.",
+        "The figures were published on 23 December."
+      ]
     }
   ]
 }
