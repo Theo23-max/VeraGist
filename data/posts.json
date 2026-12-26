@@ -6222,6 +6222,136 @@
       "why": "Gulf supply disruption keeps crude near $90, which affects Nigeria's oil revenue and import costs.",
       "date": "2026-12-25",
       "edition": "evening"
+    },
+    {
+      "tab": "elections",
+      "title": "NDC appeals to Nigerians for donations to fund its 2027 campaigns",
+      "summary": "The Nigeria Democratic Congress asked supporters at home and abroad to give to its election support fund, naming official bank accounts and warning against unofficial channels.",
+      "src": "Guardian Nigeria",
+      "url": "https://guardian.ng/politics/ndc-seeks-nigerians-donations-to-fund-2027-election-campaigns",
+      "points": [
+        "The fund was launched on 16 December by National Chairman Moses Cleopas, with accounts at Zenith Bank and FCMB.",
+        "National Leader Seriake Dickson gave N5 million.",
+        "Peter Obi is the NDC presidential candidate with Rabiu Kwankwaso as running mate.",
+        "The party plans a January protest at Police headquarters and INEC over alleged attacks on its candidates."
+      ],
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "elections",
+      "title": "APC moves North East mobilisation rally for Tinubu to 30 December in Bauchi",
+      "summary": "The APC campaign's parliamentary mobilisation directorate rescheduled its North East town hall and rally for Tinubu's re-election.",
+      "src": "Tribune Online",
+      "url": "https://tribuneonlineng.com/2027-apc-lawmakers-shift-north-east-mobilisation-rally-for-tinubu-to-december-30/amp",
+      "points": [
+        "The event now holds at 12 noon on 30 December at Bajahuni Hall, Bauchi.",
+        "Serving and former lawmakers and legislative candidates from all six North East states are invited.",
+        "Former Speaker Yakubu Dogara is listed as chief host."
+      ],
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "elections",
+      "title": "APC South-West directorate holds Abeokuta town hall and rally on 26 December",
+      "summary": "The APC campaign's South-West parliamentary mobilisation directorate scheduled a town hall and rally in Abeokuta for Tinubu's re-election on Saturday.",
+      "src": "The Sun",
+      "url": "https://thesun.ng/apc-south-west-mobilisation-directorate-holds-abeokuta-rally-december-26/",
+      "points": [
+        "The event was set for 11am at the Cultural Centre, Kuto, with Ogun Governor Dapo Abiodun as host.",
+        "Former Senate President Anyim Pius Anyim was billed to give the keynote.",
+        "Governors of Ekiti, Lagos and Ondo were expected to attend."
+      ],
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "elections",
+      "title": "ADC blames Tinubu's policies after Calabar stampede; Presidency sends condolences",
+      "summary": "Police said 19 people died and 12 were injured in a crush during a Christmas Day rice distribution in Calabar, and the incident has drawn political reactions.",
+      "src": "ThisDay",
+      "url": "https://www.thisdaylive.com/2026/12/26/calabar-stampede-death-toll-rises-to-20-tinubu-mourns-falana-demands-probe/",
+      "points": [
+        "The crush happened at the City Boy Movement office on Marian Road; the group denied organising any event there.",
+        "President Tinubu, through Bayo Onanuga, mourned the victims and called for better-organised relief distribution.",
+        "ADC campaign spokesman Kola Ologbondiyan blamed the government's economic policies and asked for an independent probe.",
+        "Police have invited people linked to the event for questioning."
+      ],
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "economy",
+      "title": "Naira posts its weakest month of 2026 as reserves slip, Nairametrics reports",
+      "summary": "The naira fell 2.53% in November and stayed under pressure in December even as the CBN raised its dollar sales.",
+      "src": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/26/why-the-naira-is-depreciating-despite-cbn-interventions/",
+      "points": [
+        "The official rate moved from N1,346/$ at end-October to N1,380/$ at end-November, then N1,399.50/$ on 21 December.",
+        "Gross reserves fell from $53.49bn to about $51.50bn between early and 20 December.",
+        "The CBN sold $2.9bn in November, up 18%; Governor Cardoso described the year-end pressure as seasonal."
+      ],
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "power",
+      "title": "Truck crash topples two TCN towers, cutting power to parts of Lagos",
+      "summary": "TCN said a truck hit a tower on the Badagry Expressway on Christmas morning, bringing down two towers on the Agbara-Ojo 132kV line.",
+      "src": "Channels TV",
+      "url": "https://www.channelstv.com/2026/12/26/two-tcn-towers-collapse-after-truck-collision-in-lagos/",
+      "points": [
+        "Towers T58 and T57 fell near the LASU gate at about 4:16am on 25 December.",
+        "Both Agbara-Ojo 132kV circuits were taken out of service.",
+        "Supply to parts of Ojo, Amuwo and Apapa Road, served by Eko and Ikeja DisCos, was disrupted."
+      ],
+      "why": "Residents and businesses in the affected areas face outages until the line is restored.",
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "world",
+      "title": "Russian missiles hit Kyiv shortly after 48-hour Christmas truce ends",
+      "summary": "Kyiv's mayor reported a ballistic missile attack about an hour after the holiday ceasefire expired late on Friday.",
+      "src": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+      "points": [
+        "Mayor Vitali Klitschko said an infrastructure facility was hit; power and water outages were reported.",
+        "Each side accused the other of truce violations; Ukraine said two people were killed in Donetsk during the pause.",
+        "Moscow turned down Kyiv's request to extend the pause to 8 January."
+      ],
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "world",
+      "title": "Pakistan orders Al Jazeera's Islamabad office closed; network calls it escalation",
+      "summary": "Pakistan's government ordered the closure citing missing approvals, and Al Jazeera urged Islamabad to reverse the move.",
+      "src": "Arab News",
+      "url": "https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096",
+      "points": [
+        "The Board of Investment said the office lacked necessary approval despite reminders.",
+        "The information ministry also objected to Al Jazeera's wording in coverage of an attack on the Reko Diq mine.",
+        "Al Jazeera said the closure undermines press freedom."
+      ],
+      "date": "2026-12-26",
+      "edition": "evening"
+    },
+    {
+      "tab": "energy",
+      "title": "Air strike hits fuel vessel at Yemen's Ras Isa port",
+      "summary": "A vessel unloading fuel at the Houthi-held Ras Isa port was struck on Friday, Reuters reported via Al Jazeera.",
+      "src": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+      "points": [
+        "Houthi media blamed Saudi Arabia and reported two killed and 10 wounded; this toll is preliminary.",
+        "The Saudi-led coalition denied targeting civilians.",
+        "The UN warned about 900,000 people in Taiz face severe water shortages."
+      ],
+      "why": "Attacks on Red Sea fuel infrastructure add to regional supply risk already weighing on oil markets.",
+      "date": "2026-12-26",
+      "edition": "evening"
     }
   ]
 }
