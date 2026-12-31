@@ -7064,6 +7064,167 @@
         "First unit expected online in late 2029, full capacity in early 2030",
         "NRG is in talks with the same customer for another 2.4 GW"
       ]
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "INEC extends PVC collection deadline to 7 January 2027",
+      "summary": "INEC moved the end of nationwide PVC collection from 31 December to Thursday, 7 January 2027, citing requests from stakeholders for more time.",
+      "src": "Nairametrics",
+      "url": "https://nairametrics.com/2026/12/30/2027-election-inec-extends-pvc-collection-deadline-to-january-7/",
+      "points": [
+        "Collection continues at LGA and FCT Area Council offices, except on public holidays",
+        "Printable PVC download portal stays open until 15 January 2027",
+        "New registrants must collect in person by 7 January; proxy collection is not allowed",
+        "Presidential and National Assembly polls hold on 16 January; governorship on 6 February"
+      ],
+      "why": "Voters still without cards have one more week to collect them."
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "INEC says 99% of non-sensitive materials are in states; ECOWAS sends 150 observers",
+      "summary": "INEC Chairman Joash Amupitan told an ECOWAS delegation on Wednesday that the commission is ready, with almost all non-sensitive materials already delivered to states.",
+      "src": "The Nigeria Lawyer",
+      "url": "https://thenigerialawyer.com/16-days-to-presidential-election-inec-declares-readiness-extends-pvc-collection-as-akufo-addo-leads-150-ecowas-observers/",
+      "points": [
+        "Distribution of sensitive materials through the CBN has begun; about 1.4 million ad hoc staff to be deployed",
+        "Register stands at 100,679,324 voters after about 4 million invalid entries were removed",
+        "ECOWAS mission of 150 observers, led by ex-Ghana president Nana Akufo-Addo, runs 10 to 18 January",
+        "NDC asked INEC to publish any directive on fresh BVAS reconfiguration in 11 states within 24 hours"
+      ]
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "Tinubu tells Peace Committee there is no alternative to peaceful polls",
+      "summary": "Receiving the National Peace Committee led by Gen. Abdulsalami Abubakar (rtd) on Wednesday, President Tinubu blamed greed for power and selfishness for electoral violence. ADC candidate Atiku Abubakar responded through his media adviser.",
+      "src": "ThisDay (via allAfrica)",
+      "url": "https://allafrica.com/stories/202612310059.html",
+      "points": [
+        "Committee says it has recorded 258 violations of the peace accord, including 81 cases of violence and thuggery",
+        "Abubakar said the violations have been linked to 23 deaths since the accord was signed",
+        "Atiku's adviser Paul Ibe urged Tinubu to back his appeal for peace with action"
+      ],
+      "why": "Both the ruling party and the main opposition are publicly committing to peaceful polls 16 days out."
+    },
+    {
+      "tab": "elections",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "Tinubu asks voters to judge his government by projects, not opposition claims",
+      "summary": "At the opening of an Abuja interchange on Wednesday, performed by SGF George Akume on his behalf, Tinubu urged Nigerians to assess his record by completed infrastructure as he seeks re-election under the APC.",
+      "src": "Naija News",
+      "url": "https://www.naijanews.com/2026/12/30/2027-election-tinubu-urges-nigerians-judge-his-government-projects/",
+      "points": [
+        "Interchange links Arterial Road S20, Oladipo Diya Way and the Inner Southern Expressway near Games Village",
+        "Tinubu said the project was begun by a previous administration and pledged to finish other stalled works",
+        "He thanked FCT Minister Nyesom Wike for the work"
+      ]
+    },
+    {
+      "tab": "economy",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "NGX All-Share closes 2026 at 237,048 after N1.31trn final-day gain",
+      "summary": "Nigerian equities ended the year on a high on Thursday as the All-Share Index rose 0.57% in the final session of 2026.",
+      "src": "THEWILL",
+      "url": "https://thewillnews.com/ngx-gains-n1-31-trillion-as-all-share-index-advances-0-57-percent-in-final-2026-session/",
+      "points": [
+        "Index gained 1,348.10 points to close at 237,048.03",
+        "Market value rose from N228.93trn to N230.24trn",
+        "36 stocks gained and 22 declined; Academy Press led gainers, Conoil and Okomu Oil led losers"
+      ]
+    },
+    {
+      "tab": "economy",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "CBN projects 5.13% growth and $58.49bn reserves for 2027",
+      "summary": "The CBN's Macroeconomic Outlook for 2027 expects faster growth, lower inflation and higher external reserves next year.",
+      "src": "The Sun",
+      "url": "https://thesun.ng/cbn-forecasts-58-49bn-external-reserves-in-2027/",
+      "points": [
+        "Reserves estimated at $50.57bn at end-2026, projected at $58.49bn by end-2027",
+        "Real GDP growth projected at 5.13% (2026 estimate: 4.63%)",
+        "Average inflation forecast to ease to 12.64% from 15.25%",
+        "Fiscal deficit projected at 3.20% of GDP; public debt near 31.7% of GDP"
+      ]
+    },
+    {
+      "tab": "education",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "2026 review: ASUU deal, TVET push and BTech for polytechnics",
+      "summary": "TheCable's year review lists the education reforms of 2026, led by the renegotiated FG-ASUU agreement signed in January.",
+      "src": "TheCable",
+      "url": "https://www.thecable.ng/no-major-strikes-tvet-revival-polytechnics-upgrade-the-education-reforms-that-defined-2026/",
+      "points": [
+        "FG-ASUU agreement of 14 January ended a 16-year dispute; academic allowance rose 40%",
+        "N95.9bn disbursed under TVET, with over 2.8 million applications and 250,000 trainees verified",
+        "NELFUND loans reached N435.73bn for 2,082,701 students in 331 institutions",
+        "Polytechnics can now award BTech degrees; strikes still hit over 20 state universities"
+      ]
+    },
+    {
+      "tab": "power",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "World Bank: $439m grid project closed with 300MW line unbuilt",
+      "summary": "A World Bank completion report says the 137km Lokoja-Okeagbe line was not installed before the Nigeria Electricity Transmission Project closed in June 2026, leaving about 300MW stranded.",
+      "src": "The Sun",
+      "url": "https://thesun.ng/300mw-power-stranded-as-439m-grid-project-misses-target/",
+      "points": [
+        "Compensation costs rose from about $4m to about $134m and stalled the line",
+        "World Bank disbursed $438.71m and cancelled $39.31m",
+        "Transformer capacity hit 9.92 million kVA, above target; 53 of 56 substations commissioned"
+      ]
+    },
+    {
+      "tab": "world",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "Trump sets 15% tariff on refined copper imports from 1 January",
+      "summary": "President Trump signed a Section 232 proclamation on Wednesday placing a 15% duty on refined copper imports from 1 January 2027, rising to 30% in 2028.",
+      "src": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40456142/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1",
+      "points": [
+        "Duty doubles to 30% from 1 January 2028",
+        "Proclamation also directs talks with trading partners on copper imports",
+        "Follows a national security probe into copper launched in February 2025"
+      ]
+    },
+    {
+      "tab": "markets",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "Wall Street falls about 1% on 2026's last trading day as oil jumps",
+      "summary": "US stocks traded lower on Thursday morning after a report that Washington is weighing new strikes on Iran lifted oil prices. Closing figures were not yet available at the time of this update.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+      "points": [
+        "S&P 500 near 7,246.58 (-1.16%), Dow near 49,431 (-1.06%), Nasdaq near 24,383 (-1.40%) intraday",
+        "10-year Treasury yield near 5.18%; gold and bitcoin higher",
+        "Fed minutes released Wednesday flagged upside inflation risk for 2027"
+      ]
+    },
+    {
+      "tab": "energy",
+      "date": "2026-12-31",
+      "edition": "evening",
+      "title": "Oil jumps 6% on report US is weighing new Iran strikes",
+      "summary": "Oil prices surged on Thursday after The New York Times reported President Trump is considering a fresh round of strikes on Iran, Reuters said.",
+      "src": "Reuters (via Euronext)",
+      "url": "https://live.euronext.com/en/financial-news/oil-prices-6-after-report-us-weighing-new-iran-strikes",
+      "points": [
+        "Brent rose $5.14 to $89.46 and WTI rose $4.76 to $81.12 by 1130 GMT",
+        "Report says no final decision has been made; Brent is up 47% for 2026",
+        "US crude stocks rose 5 million barrels to 428.3 million, against an expected draw"
+      ],
+      "why": "Higher crude prices raise Nigeria's oil revenue but also feed into imported and local fuel costs."
     }
   ]
 }
